@@ -1,0 +1,6008 @@
+{
+  "seed": "verigraph-phase-a-v1",
+  "selected_file_sha256": "988b33b393dded4ba3f5f159455f4523af1f1782fc5277c775f61cd6e694be5e",
+  "selected_works": 1200,
+  "snapshot_id": "verigraph-phase-a-20261215T180352Z",
+  "works": [
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2021.12.013",
+      "openalex_id": "https://openalex.org/W4206536784",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.11591/ijece.v8i5.pp3976-3983",
+      "openalex_id": "https://openalex.org/W2806605003",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.22158/se.v9n3p92",
+      "openalex_id": "https://openalex.org/W4401236883",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.53469/jtpes.2023.03(10).06",
+      "openalex_id": "https://openalex.org/W4388043519",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18535/ijecs/v7i06.4148",
+      "openalex_id": "https://openalex.org/W4400609736",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.31695/ijasre.2019.33254",
+      "openalex_id": "https://openalex.org/W2954257304",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3517337",
+      "openalex_id": "https://openalex.org/W4214634229",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/aitest62860.2024.00023",
+      "openalex_id": "https://openalex.org/W4402835391",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.dcn.2020.100834",
+      "openalex_id": "https://openalex.org/W3047082426",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.14445/22312803/ijctt-v71i6p109",
+      "openalex_id": "https://openalex.org/W4384301970",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1017/pds.2024.49",
+      "openalex_id": "https://openalex.org/W4396956008",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/data4020052",
+      "openalex_id": "https://openalex.org/W2940034907",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.33140/jsndc.04.03.09",
+      "openalex_id": "https://openalex.org/W4406031431",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.future.2024.03.039",
+      "openalex_id": "https://openalex.org/W4393237783",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tbdata.2019.2907588",
+      "openalex_id": "https://openalex.org/W2944134933",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1111/tgis.12987",
+      "openalex_id": "https://openalex.org/W4307562659",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.metip.2023.100115",
+      "openalex_id": "https://openalex.org/W4321487196",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1093/database/bax100",
+      "openalex_id": "https://openalex.org/W2951975758",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/sym12010084",
+      "openalex_id": "https://openalex.org/W2998099376",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.15439/2019f168",
+      "openalex_id": "https://openalex.org/W2974416124",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.62225/2583049x.2024.4.6.4253",
+      "openalex_id": "https://openalex.org/W4410588779",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3603707",
+      "openalex_id": "https://openalex.org/W4380447145",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.36909/jer.15477",
+      "openalex_id": "https://openalex.org/W4281848215",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/fi10030024",
+      "openalex_id": "https://openalex.org/W2790840305",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2018.2821445",
+      "openalex_id": "https://openalex.org/W2802249969",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.47191/etj/v10i09.12",
+      "openalex_id": "https://openalex.org/W4414242912",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3490234",
+      "openalex_id": "https://openalex.org/W4206629261",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220225437",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18535/ijsrm/v12i03.ec19",
+      "openalex_id": "https://openalex.org/W4404349726",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.15662/ijrai.2025.0801006",
+      "openalex_id": "https://openalex.org/W7123934887",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icekim55072.2022.00170",
+      "openalex_id": "https://openalex.org/W4318812056",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.infsof.2023.107378",
+      "openalex_id": "https://openalex.org/W4389060475",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jss.2023.111855",
+      "openalex_id": "https://openalex.org/W4386797617",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.25124/ijait.v7i02.5979",
+      "openalex_id": "https://openalex.org/W4386028661",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3897/arphapreprints.e81207",
+      "openalex_id": "https://openalex.org/W4210435898",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.geosus.2021.11.003",
+      "openalex_id": "https://openalex.org/W3216489666",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13753-025-00644-3",
+      "openalex_id": "https://openalex.org/W4411575348",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1117/12.2589178",
+      "openalex_id": "https://openalex.org/W3186464308",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fninf.2018.00091",
+      "openalex_id": "https://openalex.org/W2904260762",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1371/journal.pcbi.1010718",
+      "openalex_id": "https://openalex.org/W4311557029",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202243796",
+      "openalex_id": "https://openalex.org/W4281940355",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.71097/ijsat.v16.i1.2438",
+      "openalex_id": "https://openalex.org/W4408584060",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/computers12020029",
+      "openalex_id": "https://openalex.org/W4318478149",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/indin41052.2019.8972322",
+      "openalex_id": "https://openalex.org/W3004012016",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.70767/jcter.v2i6.683",
+      "openalex_id": "https://openalex.org/W4417312129",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.29322/ijsrp.14.06.2024.p15014",
+      "openalex_id": "https://openalex.org/W4405652073",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.6106472",
+      "openalex_id": "https://openalex.org/W4391800331",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.14293/pr2199.002687.v1",
+      "openalex_id": "https://openalex.org/W7124164294",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5334/johd.178",
+      "openalex_id": "https://openalex.org/W4392307859",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1186/s13059-023-03091-9",
+      "openalex_id": "https://openalex.org/W4387966354",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220616503",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/su17083727",
+      "openalex_id": "https://openalex.org/W4409606300",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.62225/2583049x.2025.5.1.3749",
+      "openalex_id": "https://openalex.org/W4407591383",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239687628",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.62225/2583049x.2024.4.6.4263",
+      "openalex_id": "https://openalex.org/W4410588787",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219972455",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48175/ijarsct-23375",
+      "openalex_id": "https://openalex.org/W4407952536",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.engfailanal.2024.108259",
+      "openalex_id": "https://openalex.org/W4393203660",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.renene.2025.123270",
+      "openalex_id": "https://openalex.org/W4409829302",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2023.3317354",
+      "openalex_id": "https://openalex.org/W4386903020",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5194/isprs-annals-x-3-2024-1-2024",
+      "openalex_id": "https://openalex.org/W4404022023",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.35629/5252-07023947",
+      "openalex_id": "https://openalex.org/W4407592168",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.techfore.2021.120766",
+      "openalex_id": "https://openalex.org/W3147424989",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3589302",
+      "openalex_id": "https://openalex.org/W4381329328",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.32604/cmes.2022.017967",
+      "openalex_id": "https://openalex.org/W4220782506",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1162/99608f92.fc14bf2d",
+      "openalex_id": "https://openalex.org/W2988699795",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2404.07503",
+      "openalex_id": "https://openalex.org/W4394781039",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7116597698",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/challe12010002",
+      "openalex_id": "https://openalex.org/W3035679185",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1757-899x/1284/1/012013",
+      "openalex_id": "https://openalex.org/W4380988355",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18494/sam5570",
+      "openalex_id": "https://openalex.org/W4411443582",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2018.2882240",
+      "openalex_id": "https://openalex.org/W2896152542",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216617794",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijgi10070470",
+      "openalex_id": "https://openalex.org/W3182909766",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s11704-023-2691-y",
+      "openalex_id": "https://openalex.org/W4380049515",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.21817/indjcse/2023/v14i4/231404086",
+      "openalex_id": "https://openalex.org/W4386011164",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1111/ddi.13255",
+      "openalex_id": "https://openalex.org/W3134555218",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.4018/jgim.315646",
+      "openalex_id": "https://openalex.org/W4312589500",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216934071",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3551349.3556925",
+      "openalex_id": "https://openalex.org/W4313563595",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/s21093104",
+      "openalex_id": "https://openalex.org/W3158553606",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1155/2022/9087983",
+      "openalex_id": "https://openalex.org/W4283261783",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.2166/wst.2020.377",
+      "openalex_id": "https://openalex.org/W3048800105",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1755-1315/588/5/052051",
+      "openalex_id": "https://openalex.org/W3107680351",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2019.2957024",
+      "openalex_id": "https://openalex.org/W2992000078",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220158390",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220445806",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/su172411183",
+      "openalex_id": "https://openalex.org/W4417315948",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.15662/ijaesit.2025.0805008",
+      "openalex_id": "https://openalex.org/W7155094791",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/info16080701",
+      "openalex_id": "https://openalex.org/W4413279817",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.36676/urr.v9.i4.1392",
+      "openalex_id": "https://openalex.org/W4403035712",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00778-022-00775-9",
+      "openalex_id": "https://openalex.org/W4226251359",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2110.02026",
+      "openalex_id": "https://openalex.org/W2729764243",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1371/journal.pbio.3000125",
+      "openalex_id": "https://openalex.org/W2912934285",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/ccat56798.2022.00021",
+      "openalex_id": "https://openalex.org/W4316658948",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/bioengineering6010025",
+      "openalex_id": "https://openalex.org/W2922160418",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.46799/ajesh.v4i11.708",
+      "openalex_id": "https://openalex.org/W7118619218",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.crmeth.2025.101211",
+      "openalex_id": "https://openalex.org/W4415614088",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.28945/4127",
+      "openalex_id": "https://openalex.org/W3048820920",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/info16110927",
+      "openalex_id": "https://openalex.org/W4415456721",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fbioe.2021.612893",
+      "openalex_id": "https://openalex.org/W3129102067",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.12759/hsr.45.2020.3.314-341",
+      "openalex_id": "https://openalex.org/W3082092060",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/designs3030044",
+      "openalex_id": "https://openalex.org/W2969598557",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3359313",
+      "openalex_id": "https://openalex.org/W4288086169",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.21512/commit.v17i1.8330",
+      "openalex_id": "https://openalex.org/W4379932535",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.51594/csitrj.v5i7.1352",
+      "openalex_id": "https://openalex.org/W4400999643",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1055/s-0038-1651497",
+      "openalex_id": "https://openalex.org/W2805149630",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1111/jbi.13633",
+      "openalex_id": "https://openalex.org/W2963817317",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tbdata.2020.2972564",
+      "openalex_id": "https://openalex.org/W3006487372",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.58496/mjbd/2023/010",
+      "openalex_id": "https://openalex.org/W4379981393",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1186/s40537-019-0260-x",
+      "openalex_id": "https://openalex.org/W2987794387",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1111/1467-8551.12332",
+      "openalex_id": "https://openalex.org/W2899547993",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ani15030329",
+      "openalex_id": "https://openalex.org/W4406781896",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2407.00036",
+      "openalex_id": "https://openalex.org/W4400266998",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41467-021-23576-0",
+      "openalex_id": "https://openalex.org/W3194399644",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1021/acs.jced.1c00778",
+      "openalex_id": "https://openalex.org/W4200358096",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/s21041395",
+      "openalex_id": "https://openalex.org/W3130610301",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/logistics8020043",
+      "openalex_id": "https://openalex.org/W4394748599",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procir.2021.03.047",
+      "openalex_id": "https://openalex.org/W3158862403",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jss.2021.110938",
+      "openalex_id": "https://openalex.org/W3131568357",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5281/zenodo.2483184",
+      "openalex_id": "https://openalex.org/W2951624260",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.30574/wjaets.2025.15.3.1190",
+      "openalex_id": "https://openalex.org/W4411758969",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/agriculture12030329",
+      "openalex_id": "https://openalex.org/W4214636621",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2102.07750",
+      "openalex_id": "https://openalex.org/W3158187300",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.21105/joss.03021",
+      "openalex_id": "https://openalex.org/W3128261063",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3726122.3726233",
+      "openalex_id": "https://openalex.org/W4411936847",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.51200/lbibf.v23i1.5612",
+      "openalex_id": "https://openalex.org/W4413962247",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/978/1/012026",
+      "openalex_id": "https://openalex.org/W2793413678",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/cist49399.2021.9357200",
+      "openalex_id": "https://openalex.org/W3145769087",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.37745/ejcsit.2013/vol13n117986",
+      "openalex_id": "https://openalex.org/W4410061880",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18260/1-2--35431",
+      "openalex_id": "https://openalex.org/W3153713537",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.55248/gengpi.6.0225.0919",
+      "openalex_id": "https://openalex.org/W4408125661",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216093977",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2022.3195338",
+      "openalex_id": "https://openalex.org/W4289822262",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.compind.2021.103447",
+      "openalex_id": "https://openalex.org/W3141706753",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18686/cle.v2i2.3841",
+      "openalex_id": "https://openalex.org/W4404172153",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.future.2020.02.022",
+      "openalex_id": "https://openalex.org/W3005657599",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.4102/sajim.v20i1.894",
+      "openalex_id": "https://openalex.org/W2796906304",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.30574/wjarr.2025.26.2.1824",
+      "openalex_id": "https://openalex.org/W4410748105",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239545387",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3711875.3729123",
+      "openalex_id": "https://openalex.org/W4414760883",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.58578/alsystech.v2i1.2361",
+      "openalex_id": "https://openalex.org/W4389941758",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1080/1369183x.2025.2600050",
+      "openalex_id": "https://openalex.org/W4417197016",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1162/99608f92.4e03a698",
+      "openalex_id": "https://openalex.org/W4387399411",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijgi7080307",
+      "openalex_id": "https://openalex.org/W2886998832",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218139995",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1557/s43580-024-00874-5",
+      "openalex_id": "https://openalex.org/W4399106105",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.38035/sijse.v3i2.246",
+      "openalex_id": "https://openalex.org/W7217623805",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/su17010256",
+      "openalex_id": "https://openalex.org/W4405993102",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.apenergy.2020.115981",
+      "openalex_id": "https://openalex.org/W3092134547",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procir.2020.01.027",
+      "openalex_id": "https://openalex.org/W3008273671",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fpubh.2024.1350743",
+      "openalex_id": "https://openalex.org/W4392559794",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.28945/5409",
+      "openalex_id": "https://openalex.org/W4405409157",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218003678",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41586-024-08167-5",
+      "openalex_id": "https://openalex.org/W4404105438",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/su16135677",
+      "openalex_id": "https://openalex.org/W4400286707",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.59141/comserva.v4i8.2743",
+      "openalex_id": "https://openalex.org/W4405475667",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.ifacol.2020.12.103",
+      "openalex_id": "https://openalex.org/W3154298566",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2022.104500",
+      "openalex_id": "https://openalex.org/W4292947908",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.71465/csb43",
+      "openalex_id": "https://openalex.org/W7142261624",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/ms.2020.2995125",
+      "openalex_id": "https://openalex.org/W3024434753",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fdata.2021.663410",
+      "openalex_id": "https://openalex.org/W3199855769",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/fie61694.2024.10893340",
+      "openalex_id": "https://openalex.org/W4407951454",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1108/imds-09-2023-0653",
+      "openalex_id": "https://openalex.org/W4399229972",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.23919/icn.2022.0026",
+      "openalex_id": "https://openalex.org/W4320030233",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3442381.3450066",
+      "openalex_id": "https://openalex.org/W3154572656",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.55544/ijrah.4.6.20",
+      "openalex_id": "https://openalex.org/W4405860856",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics14153038",
+      "openalex_id": "https://openalex.org/W4412751024",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.67228/30713315/ijaidt-2018piipqr",
+      "openalex_id": "https://openalex.org/W7171258189",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.5027147",
+      "openalex_id": "https://openalex.org/W4404553700",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-60328-0_37",
+      "openalex_id": "https://openalex.org/W4396919625",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/seaa64295.2024.00025",
+      "openalex_id": "https://openalex.org/W4405846604",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1080/03043797.2025.2573223",
+      "openalex_id": "https://openalex.org/W4416719789",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.21275/es22106103914",
+      "openalex_id": "https://openalex.org/W4401224996",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5281/zenodo.4015201",
+      "openalex_id": "https://openalex.org/W3115788969",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7233648664",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2912880250",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/data10040055",
+      "openalex_id": "https://openalex.org/W4409607268",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18260/1-2--18824",
+      "openalex_id": "https://openalex.org/W2618801446",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2103.05233",
+      "openalex_id": "https://openalex.org/W3134810478",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2024.findings-acl.658",
+      "openalex_id": "https://openalex.org/W4402684073",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.compchemeng.2025.109536",
+      "openalex_id": "https://openalex.org/W4417527100",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.63282/3050-9246.ijetcsit-v3i2p108",
+      "openalex_id": "https://openalex.org/W4413456143",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fsysb.2022.998048",
+      "openalex_id": "https://openalex.org/W4303984713",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216447436",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/1069/1/012101",
+      "openalex_id": "https://openalex.org/W2888911865",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2021.104081",
+      "openalex_id": "https://openalex.org/W4200546130",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1051/e3sconf/202124803069",
+      "openalex_id": "https://openalex.org/W3153497195",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7168450076",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2025.01.088",
+      "openalex_id": "https://openalex.org/W4407920002",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3448016.3457250",
+      "openalex_id": "https://openalex.org/W3166632383",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/2834/1/012192",
+      "openalex_id": "https://openalex.org/W4404299811",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-62466-8_28",
+      "openalex_id": "https://openalex.org/W3027132030",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7234660660",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5220/0011092800003179",
+      "openalex_id": "https://openalex.org/W4285236924",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/bigdata66926.2025.11400991",
+      "openalex_id": "https://openalex.org/W7134198316",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics14071288",
+      "openalex_id": "https://openalex.org/W4408812027",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5753/sbbd.2021.17878",
+      "openalex_id": "https://openalex.org/W4200128024",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2811097925",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/2767/9/092073",
+      "openalex_id": "https://openalex.org/W4399489795",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18260/1-2--34167",
+      "openalex_id": "https://openalex.org/W3083437361",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.9734/jerr/2025/v27i21391",
+      "openalex_id": "https://openalex.org/W4406764237",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.2523/iptc-20127-ms",
+      "openalex_id": "https://openalex.org/W3000579893",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijgi11070399",
+      "openalex_id": "https://openalex.org/W4285496395",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1111/1559-8918.2018.01197",
+      "openalex_id": "https://openalex.org/W2911946241",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1808.01624",
+      "openalex_id": "https://openalex.org/W2887315219",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics14081650",
+      "openalex_id": "https://openalex.org/W4409606425",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icde60146.2024.00269",
+      "openalex_id": "https://openalex.org/W4400910545",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239479109",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.31219/osf.io/ruawm",
+      "openalex_id": "https://openalex.org/W4403967978",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijerph17041130",
+      "openalex_id": "https://openalex.org/W3006005129",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tkde.2022.3222538",
+      "openalex_id": "https://openalex.org/W4313195842",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijerph17155596",
+      "openalex_id": "https://openalex.org/W3046810235",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.24251/hicss.2022.254",
+      "openalex_id": "https://openalex.org/W4206137396",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1051/e3sconf/202340203013",
+      "openalex_id": "https://openalex.org/W4385671811",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217343941",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3764206.3764337",
+      "openalex_id": "https://openalex.org/W4416844166",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-94484-0_32",
+      "openalex_id": "https://openalex.org/W4411172016",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1177/8755293020926190",
+      "openalex_id": "https://openalex.org/W3039164877",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2020.2994115",
+      "openalex_id": "https://openalex.org/W3024601883",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217305511",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5220/0006777701330144",
+      "openalex_id": "https://openalex.org/W2794817059",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/isai-nlp66160.2025.11320518",
+      "openalex_id": "https://openalex.org/W7123343958",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.59490/dgo.2025.925",
+      "openalex_id": "https://openalex.org/W4410479693",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215657631",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-15740-0_9",
+      "openalex_id": "https://openalex.org/W4293657808",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/fie63693.2025.11328661",
+      "openalex_id": "https://openalex.org/W7123464347",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215724268",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2503.02115",
+      "openalex_id": "https://openalex.org/W7131191203",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1115/detc2023-114696",
+      "openalex_id": "https://openalex.org/W4388873788",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.5190570",
+      "openalex_id": "https://openalex.org/W4410112505",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2406.04995",
+      "openalex_id": "https://openalex.org/W7124748721",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.18260/1-2--2277",
+      "openalex_id": "https://openalex.org/W2605812309",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/aiea66061.2025.11160540",
+      "openalex_id": "https://openalex.org/W4414433390",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2811367565",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.5220/0007718803990406",
+      "openalex_id": "https://openalex.org/W2947393239",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1051/e3sconf/202341201063",
+      "openalex_id": "https://openalex.org/W4385957682",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2811488946",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/cscwd64889.2025.11033572",
+      "openalex_id": "https://openalex.org/W4411552214",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3175652825",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3095754126",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2502.15795",
+      "openalex_id": "https://openalex.org/W4414834781",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2306.07209",
+      "openalex_id": "https://openalex.org/W4380559178",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.24251/hicss.2023.085",
+      "openalex_id": "https://openalex.org/W4391903732",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1609/aaai.v37i2.25302",
+      "openalex_id": "https://openalex.org/W4382450052",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/works49585.2019.00006",
+      "openalex_id": "https://openalex.org/W2980099728",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.3384/ecp17142776",
+      "openalex_id": "https://openalex.org/W2903999327",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3613372.3613380",
+      "openalex_id": "https://openalex.org/W4387007153",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-319-93375-7_4",
+      "openalex_id": "https://openalex.org/W2807862701",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2509.18710",
+      "openalex_id": "https://openalex.org/W4414968481",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215753210",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1910.11040",
+      "openalex_id": "https://openalex.org/W2981854079",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2306.11740",
+      "openalex_id": "https://openalex.org/W4381712515",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2947539341",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2212.11854",
+      "openalex_id": "https://openalex.org/W4312122703",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217304348",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3297280.3297400",
+      "openalex_id": "https://openalex.org/W2932758746",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1109/pvsc40753.2019.8981211",
+      "openalex_id": "https://openalex.org/W3004563489",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7222862422",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3164371579",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2310.18541",
+      "openalex_id": "https://openalex.org/W4388092586",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.36227/techrxiv.24470032",
+      "openalex_id": "https://openalex.org/W4388450589",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2308.16361",
+      "openalex_id": "https://openalex.org/W4386395478",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3216257891",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2202.10337",
+      "openalex_id": "https://openalex.org/W4223522428",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2918292131",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217699357",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2108.05935",
+      "openalex_id": "https://openalex.org/W3194545044",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219609325",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4296549544",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2982732002",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217689461",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2007.06540",
+      "openalex_id": "https://openalex.org/W2892504669",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239667083",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219290409",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1908.10754",
+      "openalex_id": "https://openalex.org/W2970828624",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7250286532",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.20944/preprints202011.0323.v1",
+      "openalex_id": "https://openalex.org/W3105610505",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2208.03105",
+      "openalex_id": "https://openalex.org/W4303108558",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3004320674",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216790346",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1901.06208",
+      "openalex_id": "https://openalex.org/W2798218576",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216424580",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217829778",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216352038",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1808.01620",
+      "openalex_id": "https://openalex.org/W2886856814",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215866339",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.1101/806547",
+      "openalex_id": "https://openalex.org/W2980500617",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239477057",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7238588823",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220265068",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239486326",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217233670",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220070647",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2004.12929",
+      "openalex_id": "https://openalex.org/W3023201182",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217113423",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219197024",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239653169",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217935662",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239467433",
+      "stratum": "data_engineering_integration"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1801.02911",
+      "openalex_id": "https://openalex.org/W2784308500",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.5753/sbbd_estendido.2022.21870",
+      "openalex_id": "https://openalex.org/W4296988775",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s40031-022-00781-z",
+      "openalex_id": "https://openalex.org/W4292002729",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/s21248460",
+      "openalex_id": "https://openalex.org/W4200422007",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2020.103248",
+      "openalex_id": "https://openalex.org/W3021502786",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.14778/3407790.3407797",
+      "openalex_id": "https://openalex.org/W3094660140",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3450263",
+      "openalex_id": "https://openalex.org/W2903736371",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2025.08.268",
+      "openalex_id": "https://openalex.org/W4415972084",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3209978.3210191",
+      "openalex_id": "https://openalex.org/W2811486667",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-96753-6_19",
+      "openalex_id": "https://openalex.org/W4214582635",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1155/2020/8819083",
+      "openalex_id": "https://openalex.org/W3110428842",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icde48307.2020.00073",
+      "openalex_id": "https://openalex.org/W3030530392",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10278-022-00727-3",
+      "openalex_id": "https://openalex.org/W4309748764",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.55640/ijmcsit-v02i02-02",
+      "openalex_id": "https://openalex.org/W4411757680",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/globecom46510.2021.9685052",
+      "openalex_id": "https://openalex.org/W4210630632",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s12518-020-00334-3",
+      "openalex_id": "https://openalex.org/W3080091908",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.18509/gbp.2019.64",
+      "openalex_id": "https://openalex.org/W2971607462",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.5281/zenodo.17990595",
+      "openalex_id": "https://openalex.org/W7118937761",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2021.3077916",
+      "openalex_id": "https://openalex.org/W3159062288",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2512.11067",
+      "openalex_id": "https://openalex.org/W7115564526",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.5281/zenodo.17952866",
+      "openalex_id": "https://openalex.org/W7115722900",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3448016.3457545",
+      "openalex_id": "https://openalex.org/W3175812295",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41592-020-0761-8",
+      "openalex_id": "https://openalex.org/W2949858588",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-83472-1_24",
+      "openalex_id": "https://openalex.org/W4408472270",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2944831983",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.cogsys.2024.101216",
+      "openalex_id": "https://openalex.org/W4391849320",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7154194313",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2019.12.056",
+      "openalex_id": "https://openalex.org/W2997774071",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2502.02495",
+      "openalex_id": "https://openalex.org/W4407186971",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.9717/kmms.2019.22.2.210",
+      "openalex_id": "https://openalex.org/W3192001726",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/csit65290.2024.10982623",
+      "openalex_id": "https://openalex.org/W4410204537",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3588948",
+      "openalex_id": "https://openalex.org/W4380433180",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icrest51555.2021.9331044",
+      "openalex_id": "https://openalex.org/W3129716553",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2019.2957346",
+      "openalex_id": "https://openalex.org/W2982048959",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2018.2869198",
+      "openalex_id": "https://openalex.org/W2891486768",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3929/ethz-b-000566074",
+      "openalex_id": "https://openalex.org/W4292958535",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics10243131",
+      "openalex_id": "https://openalex.org/W4200021034",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2201.04899",
+      "openalex_id": "https://openalex.org/W4225919097",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1186/s40537-020-00340-7",
+      "openalex_id": "https://openalex.org/W3048712648",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.59890/ijatss.v2i4.1813",
+      "openalex_id": "https://openalex.org/W4396864597",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.30574/ijsra.2024.11.2.0652",
+      "openalex_id": "https://openalex.org/W4395007225",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.23977/jaip.2024.070205",
+      "openalex_id": "https://openalex.org/W4396648162",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/iri.2019.00045",
+      "openalex_id": "https://openalex.org/W2973645979",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1117/12.2317741",
+      "openalex_id": "https://openalex.org/W2799483910",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jhydrol.2025.134047",
+      "openalex_id": "https://openalex.org/W4413147490",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tkde.2025.3597399",
+      "openalex_id": "https://openalex.org/W4413213166",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.36676/urr.v8.i4.1386",
+      "openalex_id": "https://openalex.org/W4403037325",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1093/nar/gkad986",
+      "openalex_id": "https://openalex.org/W4390621251",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s41019-018-0061-9",
+      "openalex_id": "https://openalex.org/W2794345047",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/otcon60325.2024.10688336",
+      "openalex_id": "https://openalex.org/W4402981011",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10796-020-09999-y",
+      "openalex_id": "https://openalex.org/W3005969452",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.54254/2755-2721/38/20230527",
+      "openalex_id": "https://openalex.org/W4391572390",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1093/nar/gky901",
+      "openalex_id": "https://openalex.org/W2895532240",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2019.2904720",
+      "openalex_id": "https://openalex.org/W2922266198",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.22214/ijraset.2021.38654",
+      "openalex_id": "https://openalex.org/W3209675898",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3318464.3389784",
+      "openalex_id": "https://openalex.org/W3032617209",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2408.00884",
+      "openalex_id": "https://openalex.org/W4403241641",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/iaeac54830.2022.9929535",
+      "openalex_id": "https://openalex.org/W4308823829",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10115-023-01917-3",
+      "openalex_id": "https://openalex.org/W4382798653",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2403.05821",
+      "openalex_id": "https://openalex.org/W4392736881",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.25195/ijci.v46i2.258",
+      "openalex_id": "https://openalex.org/W3148469292",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2019.2924550",
+      "openalex_id": "https://openalex.org/W2954528301",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1811.06224",
+      "openalex_id": "https://openalex.org/W2900783379",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3769818",
+      "openalex_id": "https://openalex.org/W4417070498",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/ocit56763.2022.00091",
+      "openalex_id": "https://openalex.org/W4323520798",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3615896.3628418",
+      "openalex_id": "https://openalex.org/W4389080132",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-981-96-5318-8_40",
+      "openalex_id": "https://openalex.org/W4410251815",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-319-96655-7_3",
+      "openalex_id": "https://openalex.org/W2884270003",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239597612",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.18146/2213-7653.2018.364",
+      "openalex_id": "https://openalex.org/W2898669435",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics12204317",
+      "openalex_id": "https://openalex.org/W4387743883",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2005.12873",
+      "openalex_id": "https://openalex.org/W3029775137",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216556197",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3489048.3522644",
+      "openalex_id": "https://openalex.org/W4281741895",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.12785/ijcds/140149",
+      "openalex_id": "https://openalex.org/W4385362448",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/1732/1/012032",
+      "openalex_id": "https://openalex.org/W3120782861",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.15625/2525-2518/18222",
+      "openalex_id": "https://openalex.org/W4392109798",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10844-020-00608-7",
+      "openalex_id": "https://openalex.org/W3037921969",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.31410/itema.2020.39",
+      "openalex_id": "https://openalex.org/W3155487715",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1002/aisy.202000141",
+      "openalex_id": "https://openalex.org/W3093475241",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.33050/italic.v3i2.801",
+      "openalex_id": "https://openalex.org/W4413957398",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7224988265",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.62527/joiv.9.4.2850",
+      "openalex_id": "https://openalex.org/W4413459007",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-3234847/v1",
+      "openalex_id": "https://openalex.org/W4385717627",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3181654500",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/e-science58273.2023.10254872",
+      "openalex_id": "https://openalex.org/W4387005584",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jclepro.2023.136344",
+      "openalex_id": "https://openalex.org/W4319163402",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3356999.3365467",
+      "openalex_id": "https://openalex.org/W2986778641",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.11591/ijeecs.v39.i2.pp1299-1309",
+      "openalex_id": "https://openalex.org/W4413152563",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.aei.2022.101728",
+      "openalex_id": "https://openalex.org/W4304091445",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-319-99987-6_10",
+      "openalex_id": "https://openalex.org/W2889456810",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.5121/csit.2018.80102",
+      "openalex_id": "https://openalex.org/W2783875249",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/ic_aset58101.2023.10151190",
+      "openalex_id": "https://openalex.org/W4381332012",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.63282/3050-9262.ijaidsml-v3i1p103",
+      "openalex_id": "https://openalex.org/W4411655338",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.32604/jbd.2023.046223",
+      "openalex_id": "https://openalex.org/W4391116573",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3615833.3628592",
+      "openalex_id": "https://openalex.org/W4388176900",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3725343",
+      "openalex_id": "https://openalex.org/W4411403349",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.56038/oprd.v5i1.586",
+      "openalex_id": "https://openalex.org/W4406433840",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3709690",
+      "openalex_id": "https://openalex.org/W4407367597",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3013575027",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/bigdata59044.2023.10386866",
+      "openalex_id": "https://openalex.org/W4391094350",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.future.2019.07.037",
+      "openalex_id": "https://openalex.org/W2963591109",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.25046/aj040636",
+      "openalex_id": "https://openalex.org/W2996978745",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3181853",
+      "openalex_id": "https://openalex.org/W2888350430",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/1550/5/052001",
+      "openalex_id": "https://openalex.org/W3036211616",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3745/pkips.y2018m10a.561",
+      "openalex_id": "https://openalex.org/W3128704784",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3233/sw-212888",
+      "openalex_id": "https://openalex.org/W4206927384",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.5121/csit.2021.111601",
+      "openalex_id": "https://openalex.org/W3208570799",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1051/e3sconf/202346004005",
+      "openalex_id": "https://openalex.org/W4389691219",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.14746/quageo-2025-0032",
+      "openalex_id": "https://openalex.org/W4414288150",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.4018/jcit.324113",
+      "openalex_id": "https://openalex.org/W4380077936",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.56553/popets-2024-0131",
+      "openalex_id": "https://openalex.org/W4400381948",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13740-021-00122-1",
+      "openalex_id": "https://openalex.org/W3031960460",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.21256/zhaw-20042",
+      "openalex_id": "https://openalex.org/W3027834788",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.25916/sut.26244071",
+      "openalex_id": "https://openalex.org/W2156987057",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13222-025-00516-6",
+      "openalex_id": "https://openalex.org/W4416337944",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.31767/nasoa.3-4-2021.11",
+      "openalex_id": "https://openalex.org/W4386974815",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.fsidi.2023.301503",
+      "openalex_id": "https://openalex.org/W4327939520",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.23947/2687-1653-2023-23-1-76-84",
+      "openalex_id": "https://openalex.org/W4366085176",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.47760/ijcsmc.2020.v09i09.012",
+      "openalex_id": "https://openalex.org/W3094097298",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.32628/cseit25112531",
+      "openalex_id": "https://openalex.org/W4408656484",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220250277",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1093/nar/gky1106",
+      "openalex_id": "https://openalex.org/W2899760200",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3318464.3389732",
+      "openalex_id": "https://openalex.org/W3022878348",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3335409.3335411",
+      "openalex_id": "https://openalex.org/W2945002491",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1371/journal.pdig.0000825",
+      "openalex_id": "https://openalex.org/W4409641966",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.30574/wjaets.2025.15.2.0524",
+      "openalex_id": "https://openalex.org/W4410075596",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.26438/ijcse/v6i9.780785",
+      "openalex_id": "https://openalex.org/W2901568480",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.32604/cmc.2022.021714",
+      "openalex_id": "https://openalex.org/W3207210110",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2009.10331",
+      "openalex_id": "https://openalex.org/W4286799596",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.33050/italic.v3i2.799",
+      "openalex_id": "https://openalex.org/W4414752393",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.5194/isprs-annals-x-4-w6-2025-241-2025",
+      "openalex_id": "https://openalex.org/W4414317455",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.55606/nusantara.v5i3.6312",
+      "openalex_id": "https://openalex.org/W4413088421",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3929/ethz-b-000542552",
+      "openalex_id": "https://openalex.org/W4412280681",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.14311/mad.2019.03.03",
+      "openalex_id": "https://openalex.org/W2970986120",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10707-019-00361-2",
+      "openalex_id": "https://openalex.org/W2955411671",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3089768585",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1021/acs.jcim.0c01280",
+      "openalex_id": "https://openalex.org/W3124917080",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1107/s2052252525007432",
+      "openalex_id": "https://openalex.org/W4414035703",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.62951/epsilon.v3i1.125",
+      "openalex_id": "https://openalex.org/W4415168238",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.17559/tv-20191123110408",
+      "openalex_id": "https://openalex.org/W4244109134",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s42979-023-01862-6",
+      "openalex_id": "https://openalex.org/W4380150612",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2020.2967436",
+      "openalex_id": "https://openalex.org/W2999891794",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7248370333",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3409963.3410494",
+      "openalex_id": "https://openalex.org/W3081341788",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3503221.3508412",
+      "openalex_id": "https://openalex.org/W4221045847",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.22214/ijraset.2024.63708",
+      "openalex_id": "https://openalex.org/W4400957963",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10619-023-07430-4",
+      "openalex_id": "https://openalex.org/W4376254136",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2955633488",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icde48307.2020.00127",
+      "openalex_id": "https://openalex.org/W3029616492",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2022.3215525",
+      "openalex_id": "https://openalex.org/W4309041833",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00170-025-15951-8",
+      "openalex_id": "https://openalex.org/W4411615794",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218096440",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-23387-6_11",
+      "openalex_id": "https://openalex.org/W4320151449",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1613/jair.1.11229",
+      "openalex_id": "https://openalex.org/W2600455691",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.53486/tids2025.22",
+      "openalex_id": "https://openalex.org/W7225094152",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3733723.3733744",
+      "openalex_id": "https://openalex.org/W4411469298",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/bigdata.2018.8622050",
+      "openalex_id": "https://openalex.org/W2912390524",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/s20010207",
+      "openalex_id": "https://openalex.org/W2998539612",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icde.2019.00041",
+      "openalex_id": "https://openalex.org/W2914275818",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/agriculture11111027",
+      "openalex_id": "https://openalex.org/W3207218473",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/cybermatics_2018.2018.00258",
+      "openalex_id": "https://openalex.org/W2920536455",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2018.03.071",
+      "openalex_id": "https://openalex.org/W2801431388",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-14135-5_16",
+      "openalex_id": "https://openalex.org/W4292794679",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48346/imist.prsm/ajlp-gs.v8i7.53591",
+      "openalex_id": "https://openalex.org/W7105902466",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/dsis67228.2025.11390573",
+      "openalex_id": "https://openalex.org/W7131217582",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2507.16089",
+      "openalex_id": "https://openalex.org/W4417438389",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00778-023-00819-8",
+      "openalex_id": "https://openalex.org/W3048826825",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3709702",
+      "openalex_id": "https://openalex.org/W4407357334",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1538-3873/ad917d",
+      "openalex_id": "https://openalex.org/W4404966158",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jbi.2022.104272",
+      "openalex_id": "https://openalex.org/W4313340404",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1017/qua.2017.105",
+      "openalex_id": "https://openalex.org/W2785210185",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00778-022-00753-1",
+      "openalex_id": "https://openalex.org/W4284698415",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2505.19872",
+      "openalex_id": "https://openalex.org/W4414587731",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10270-018-0664-7",
+      "openalex_id": "https://openalex.org/W2499681946",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s41060-018-0163-5",
+      "openalex_id": "https://openalex.org/W2904194741",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/hnicem69498.2025.11569304",
+      "openalex_id": "https://openalex.org/W7165529221",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tnb.2019.2930494",
+      "openalex_id": "https://openalex.org/W2964035877",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.30574/wjarr.2025.26.1.1112",
+      "openalex_id": "https://openalex.org/W4409381153",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1808.08355",
+      "openalex_id": "https://openalex.org/W2888281506",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/mic.2023.3319152",
+      "openalex_id": "https://openalex.org/W4391892602",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-29962-0_17",
+      "openalex_id": "https://openalex.org/W2760015015",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.4103/nrr.nrr-d-24-01201",
+      "openalex_id": "https://openalex.org/W4406537011",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.54097/hset.v7i.1025",
+      "openalex_id": "https://openalex.org/W4290987917",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.54097/4yafsk85",
+      "openalex_id": "https://openalex.org/W4405040295",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1757-899x/917/1/012052",
+      "openalex_id": "https://openalex.org/W3088861689",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.14778/3749646.3749706",
+      "openalex_id": "https://openalex.org/W4414078184",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-319-74730-9_24",
+      "openalex_id": "https://openalex.org/W2785587935",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1155/2022/6570922",
+      "openalex_id": "https://openalex.org/W4289812717",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.6007/ijarbss/v11-i2/9206",
+      "openalex_id": "https://openalex.org/W3160401273",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3341105.3375770",
+      "openalex_id": "https://openalex.org/W3015162355",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.11591/ijece.v11i2.pp1780-1795",
+      "openalex_id": "https://openalex.org/W3093177083",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/engproc2023038008",
+      "openalex_id": "https://openalex.org/W4381429379",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3555041.3589394",
+      "openalex_id": "https://openalex.org/W4379390655",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.24312/ucp-jeit.01.01.165",
+      "openalex_id": "https://openalex.org/W4414717624",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2019.12.047",
+      "openalex_id": "https://openalex.org/W2997573260",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.36227/techrxiv.12895352",
+      "openalex_id": "https://openalex.org/W3027923487",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/bigdata.2018.8622401",
+      "openalex_id": "https://openalex.org/W2912995176",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.26483/ijarcs.v9i2.5731",
+      "openalex_id": "https://openalex.org/W2800798464",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/1802/3/032107",
+      "openalex_id": "https://openalex.org/W3135190975",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3736425.3772123",
+      "openalex_id": "https://openalex.org/W4416132593",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.52866/ijcsm.2023.01.01.0020",
+      "openalex_id": "https://openalex.org/W4318483127",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3448016.3452791",
+      "openalex_id": "https://openalex.org/W3176737980",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3448016.3457550",
+      "openalex_id": "https://openalex.org/W3174809957",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1757-899x/768/4/042055",
+      "openalex_id": "https://openalex.org/W3014414713",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1186/s40537-022-00589-0",
+      "openalex_id": "https://openalex.org/W4224223872",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procir.2022.05.220",
+      "openalex_id": "https://openalex.org/W4285170948",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3652628.3652755",
+      "openalex_id": "https://openalex.org/W4398234658",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13222-021-00384-w",
+      "openalex_id": "https://openalex.org/W3183985956",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3299869.3319883",
+      "openalex_id": "https://openalex.org/W2948269220",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics11020288",
+      "openalex_id": "https://openalex.org/W4205546228",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215629218",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.future.2024.02.010",
+      "openalex_id": "https://openalex.org/W4391817989",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.future.2021.08.008",
+      "openalex_id": "https://openalex.org/W3194803589",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215622305",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2001.04174",
+      "openalex_id": "https://openalex.org/W2999082198",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.18276/978-83-8419-053-1-9",
+      "openalex_id": "https://openalex.org/W4415850525",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.33422/6th.icrbmf.2023.09.105",
+      "openalex_id": "https://openalex.org/W4391975825",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/sitis57111.2022.00012",
+      "openalex_id": "https://openalex.org/W4307357811",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-73194-6_36",
+      "openalex_id": "https://openalex.org/W3141577480",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2912504589",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3460120.3484786",
+      "openalex_id": "https://openalex.org/W3128145396",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.fss.2018.06.002",
+      "openalex_id": "https://openalex.org/W2808630314",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239554942",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.20944/preprints202404.1327.v1",
+      "openalex_id": "https://openalex.org/W4395041191",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1912.07001",
+      "openalex_id": "https://openalex.org/W2996585243",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3708036.3708198",
+      "openalex_id": "https://openalex.org/W4406668241",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-5887690/v1",
+      "openalex_id": "https://openalex.org/W4408804635",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2409.01388",
+      "openalex_id": "https://openalex.org/W4402954588",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3597503.3639081",
+      "openalex_id": "https://openalex.org/W4394745158",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.5275984",
+      "openalex_id": "https://openalex.org/W4410885999",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2509.02121",
+      "openalex_id": "https://openalex.org/W4416175584",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2312.17510",
+      "openalex_id": "https://openalex.org/W4390489759",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2509.00997",
+      "openalex_id": "https://openalex.org/W4416686561",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2893895908",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3329785.3329932",
+      "openalex_id": "https://openalex.org/W2955738001",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/smc54092.2024.10830935",
+      "openalex_id": "https://openalex.org/W4406612192",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/nmitcon62075.2024.10699294",
+      "openalex_id": "https://openalex.org/W4403123511",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-4241558/v1",
+      "openalex_id": "https://openalex.org/W4394748075",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1810.09355",
+      "openalex_id": "https://openalex.org/W2896082353",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2402.02643",
+      "openalex_id": "https://openalex.org/W4391591233",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icde60146.2024.00334",
+      "openalex_id": "https://openalex.org/W4400909676",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217868768",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218079656",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217422754",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217761995",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1808.05199",
+      "openalex_id": "https://openalex.org/W2885695938",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1908.07924",
+      "openalex_id": "https://openalex.org/W2969687110",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1910.04991",
+      "openalex_id": "https://openalex.org/W3123439049",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1907.00050",
+      "openalex_id": "https://openalex.org/W2954843730",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2980153613",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3179646529",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1802.01138",
+      "openalex_id": "https://openalex.org/W2787158286",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239581637",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3670105.3670120",
+      "openalex_id": "https://openalex.org/W4401067490",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3711609.3711614",
+      "openalex_id": "https://openalex.org/W4407977755",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2303.14617",
+      "openalex_id": "https://openalex.org/W4361193262",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7172178929",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3146624448",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3654777.3676368",
+      "openalex_id": "https://openalex.org/W4403333804",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216216064",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2312.14798",
+      "openalex_id": "https://openalex.org/W4390215231",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2989390518",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7203526636",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4301243765",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220611728",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7250585316",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220187017",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2211.02753",
+      "openalex_id": "https://openalex.org/W4308610625",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2202.01546",
+      "openalex_id": "https://openalex.org/W4226232030",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-655386/v1",
+      "openalex_id": "https://openalex.org/W3209674210",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2912050199",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239613780",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2906013703",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239606992",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2997069339",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7141780751",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2997331488",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3017021850",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2102.09295",
+      "openalex_id": "https://openalex.org/W3130872252",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.36227/techrxiv.14445468",
+      "openalex_id": "https://openalex.org/W3176245321",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2969253691",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7124519530",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219559540",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217883753",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216561262",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2987930248",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216846753",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239555702",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239528698",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7223080284",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217486421",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217885028",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3013491233",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4407241872",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239474556",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217616770",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218093257",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7242733079",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3172924990",
+      "stratum": "database_systems"
+    },
+    {
+      "doi": "https://doi.org/10.36680/j.itcon.2025.046",
+      "openalex_id": "https://openalex.org/W7128178412",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.32802/asmscj.2021.758",
+      "openalex_id": "https://openalex.org/W3185279937",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3637528.3671764",
+      "openalex_id": "https://openalex.org/W4401863467",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/app152111452",
+      "openalex_id": "https://openalex.org/W4415611883",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.23939/sisn2025.18.2.096",
+      "openalex_id": "https://openalex.org/W4417342909",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s44443-025-00313-x",
+      "openalex_id": "https://openalex.org/W4415618821",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/app11104557",
+      "openalex_id": "https://openalex.org/W3160285373",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/rs16214056",
+      "openalex_id": "https://openalex.org/W4403943100",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.70593/deepsci.0101003",
+      "openalex_id": "https://openalex.org/W7125639572",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-91305-2_4",
+      "openalex_id": "https://openalex.org/W3159438433",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3701716.3715248",
+      "openalex_id": "https://openalex.org/W4410636736",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/informatics8020037",
+      "openalex_id": "https://openalex.org/W3168066948",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.4230/lipics.giscience.2025.4",
+      "openalex_id": "https://openalex.org/W7109978706",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1108/bepam-04-2018-0074",
+      "openalex_id": "https://openalex.org/W2981262907",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/math11081815",
+      "openalex_id": "https://openalex.org/W4365142059",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1155/2021/2878189",
+      "openalex_id": "https://openalex.org/W3204787163",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/make4020016",
+      "openalex_id": "https://openalex.org/W4223509532",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics14244948",
+      "openalex_id": "https://openalex.org/W4417426796",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3772726.3772758",
+      "openalex_id": "https://openalex.org/W4417418930",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1371/journal.pone.0240963",
+      "openalex_id": "https://openalex.org/W3043529077",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jobe.2023.107049",
+      "openalex_id": "https://openalex.org/W4380737845",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7247490474",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.67228/30715636/ijetmr-2025pi4k2e",
+      "openalex_id": "https://openalex.org/W7171331063",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3604915.3608801",
+      "openalex_id": "https://openalex.org/W4386729896",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jclepro.2025.146090",
+      "openalex_id": "https://openalex.org/W4411933413",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216129952",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2025.3586278",
+      "openalex_id": "https://openalex.org/W4412081803",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2405.12035",
+      "openalex_id": "https://openalex.org/W4398192568",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2020.aacl-main.74",
+      "openalex_id": "https://openalex.org/W3115612113",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/app15105674",
+      "openalex_id": "https://openalex.org/W4410494997",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/d19-6607",
+      "openalex_id": "https://openalex.org/W2983787653",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10668-023-03124-0",
+      "openalex_id": "https://openalex.org/W4327571886",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.55056/ceur-ws.org/vol-4068/paper3",
+      "openalex_id": "https://openalex.org/W7212362372",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1371/journal.pone.0310992",
+      "openalex_id": "https://openalex.org/W4407953260",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41598-023-28796-6",
+      "openalex_id": "https://openalex.org/W3198600300",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2412.11095",
+      "openalex_id": "https://openalex.org/W4405469688",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.4108/eai.15-3-2024.2346377",
+      "openalex_id": "https://openalex.org/W4399749283",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/jstars.2023.3349162",
+      "openalex_id": "https://openalex.org/W4390534701",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/app152312377",
+      "openalex_id": "https://openalex.org/W4416501270",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2022.naacl-main.343",
+      "openalex_id": "https://openalex.org/W4287889463",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3209668695",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3029504896",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.5782724",
+      "openalex_id": "https://openalex.org/W7106281991",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/mgrs.2025.3622200",
+      "openalex_id": "https://openalex.org/W4417201708",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-46147-8_40",
+      "openalex_id": "https://openalex.org/W2900536157",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.32604/jihpp.2021.019883",
+      "openalex_id": "https://openalex.org/W3193199533",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1080/00207543.2025.2575841",
+      "openalex_id": "https://openalex.org/W7104176434",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-21441-7_7",
+      "openalex_id": "https://openalex.org/W4312288967",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-981-19-8234-7_3",
+      "openalex_id": "https://openalex.org/W4312823453",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2504.05801",
+      "openalex_id": "https://openalex.org/W4416529511",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.5220/0010153603160324",
+      "openalex_id": "https://openalex.org/W4234889058",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.5753/sbbd.2024.241024",
+      "openalex_id": "https://openalex.org/W4403824103",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.52202/079017-1433",
+      "openalex_id": "https://openalex.org/W4415797843",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.35940/ijrte.b1092.078219",
+      "openalex_id": "https://openalex.org/W4255698536",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fpubh.2025.1686843",
+      "openalex_id": "https://openalex.org/W4417416509",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2112.09761",
+      "openalex_id": "https://openalex.org/W4226353498",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics14234581",
+      "openalex_id": "https://openalex.org/W4416575785",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.71465/fbg548",
+      "openalex_id": "https://openalex.org/W7154767080",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239485032",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41467-024-54280-4",
+      "openalex_id": "https://openalex.org/W4404448228",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/app15031557",
+      "openalex_id": "https://openalex.org/W4407141772",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.26434/chemrxiv-2025-925dv",
+      "openalex_id": "https://openalex.org/W4410489145",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7164453360",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijgi7060221",
+      "openalex_id": "https://openalex.org/W2802180604",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10462-025-11169-y",
+      "openalex_id": "https://openalex.org/W4408499345",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220123945",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41598-025-22482-5",
+      "openalex_id": "https://openalex.org/W4416203355",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.31083/j.fbl2705159",
+      "openalex_id": "https://openalex.org/W4280642824",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10618-021-00760-w",
+      "openalex_id": "https://openalex.org/W3033763116",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jbi.2023.104382",
+      "openalex_id": "https://openalex.org/W4372311382",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1002/aaai.12038",
+      "openalex_id": "https://openalex.org/W4224106355",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/info16110946",
+      "openalex_id": "https://openalex.org/W4415721980",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.54691/dpyc0q66",
+      "openalex_id": "https://openalex.org/W4417522300",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2203.05744",
+      "openalex_id": "https://openalex.org/W4221161833",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41467-022-29993-z",
+      "openalex_id": "https://openalex.org/W4225141898",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1609/aaai.v38i8.28715",
+      "openalex_id": "https://openalex.org/W4393148008",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18293/seke2019-088",
+      "openalex_id": "https://openalex.org/W2968980099",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3113900730",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.websem.2024.100832",
+      "openalex_id": "https://openalex.org/W4400639912",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.cose.2024.104220",
+      "openalex_id": "https://openalex.org/W4404731747",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tsipn.2025.3574855",
+      "openalex_id": "https://openalex.org/W4410949865",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.29322/ijsrp.14.03.2024.p14738",
+      "openalex_id": "https://openalex.org/W4396933933",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1093/database/baac044",
+      "openalex_id": "https://openalex.org/W4283706276",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48786/edbt.2026.31",
+      "openalex_id": "https://openalex.org/W4405355188",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/iip57348.2022.00030",
+      "openalex_id": "https://openalex.org/W4380761639",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.4230/dagrep.8.9.29",
+      "openalex_id": "https://openalex.org/W2933602294",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220167703",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-51310-8_6",
+      "openalex_id": "https://openalex.org/W3036190666",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s44443-025-00255-4",
+      "openalex_id": "https://openalex.org/W4415105826",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s44196-024-00456-1",
+      "openalex_id": "https://openalex.org/W4393259938",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239482730",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/eurospw61312.2024.00018",
+      "openalex_id": "https://openalex.org/W4402158164",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s11219-021-09557-y",
+      "openalex_id": "https://openalex.org/W3176022264",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1561/1900000078",
+      "openalex_id": "https://openalex.org/W4285227295",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1039/d4np00008k",
+      "openalex_id": "https://openalex.org/W4401648307",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.58812/esiscs.v1i03.1226",
+      "openalex_id": "https://openalex.org/W7213887828",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2025.106179",
+      "openalex_id": "https://openalex.org/W4409379779",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tkde.2024.3419109",
+      "openalex_id": "https://openalex.org/W4400033035",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239486255",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2508.01871",
+      "openalex_id": "https://openalex.org/W4417101228",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2023.acl-long.607",
+      "openalex_id": "https://openalex.org/W4385570583",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7154818686",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icodse68111.2025.11351757",
+      "openalex_id": "https://openalex.org/W7125983183",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3731443.3771730",
+      "openalex_id": "https://openalex.org/W4417148600",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3746252.3761645",
+      "openalex_id": "https://openalex.org/W4414597593",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/rs17213594",
+      "openalex_id": "https://openalex.org/W4415720355",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.56294/dm2025713",
+      "openalex_id": "https://openalex.org/W4408615049",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1080/10447318.2025.2603634",
+      "openalex_id": "https://openalex.org/W7117468913",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3138254819",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tifs.2023.3326984",
+      "openalex_id": "https://openalex.org/W4387872695",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jss.2021.111027",
+      "openalex_id": "https://openalex.org/W3169985759",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.68159/u384500918",
+      "openalex_id": "https://openalex.org/W7211867560",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/aike59827.2023.00016",
+      "openalex_id": "https://openalex.org/W4390679442",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.ejor.2020.09.017",
+      "openalex_id": "https://openalex.org/W2902000811",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.findings-acl.272",
+      "openalex_id": "https://openalex.org/W4412888624",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.ipm.2021.102563",
+      "openalex_id": "https://openalex.org/W3088214470",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18293/seke2023-067",
+      "openalex_id": "https://openalex.org/W4386365775",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3746027.3754591",
+      "openalex_id": "https://openalex.org/W4415536802",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.11591/ijeecs.v39.i2.pp973-986",
+      "openalex_id": "https://openalex.org/W4413152542",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41598-025-31955-6",
+      "openalex_id": "https://openalex.org/W4417100739",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijgi11090469",
+      "openalex_id": "https://openalex.org/W4293709080",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3773365.3773395",
+      "openalex_id": "https://openalex.org/W4417495037",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3580305.3599478",
+      "openalex_id": "https://openalex.org/W4385565676",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3711896.3737028",
+      "openalex_id": "https://openalex.org/W4412877162",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2512.13724",
+      "openalex_id": "https://openalex.org/W4417464290",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3583780.3615036",
+      "openalex_id": "https://openalex.org/W4385825816",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3797552.3797669",
+      "openalex_id": "https://openalex.org/W7155351701",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.rcim.2023.102625",
+      "openalex_id": "https://openalex.org/W4386535193",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10462-024-10702-9",
+      "openalex_id": "https://openalex.org/W4391816773",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.5281/zenodo.19306088",
+      "openalex_id": "https://openalex.org/W7142629176",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3785987.3786091",
+      "openalex_id": "https://openalex.org/W7126171497",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-4781749/v1",
+      "openalex_id": "https://openalex.org/W4402484300",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3646547.3688444",
+      "openalex_id": "https://openalex.org/W4403981265",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.4534413",
+      "openalex_id": "https://openalex.org/W4386232161",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1039/d1mo00521a",
+      "openalex_id": "https://openalex.org/W4292258989",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2019.2934490",
+      "openalex_id": "https://openalex.org/W2968159874",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2509.00054",
+      "openalex_id": "https://openalex.org/W4415058706",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7207411875",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3477314.3507132",
+      "openalex_id": "https://openalex.org/W4229051318",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.naacl-long.7",
+      "openalex_id": "https://openalex.org/W4411119597",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.24963/ijcai.2022/552",
+      "openalex_id": "https://openalex.org/W4225387549",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tdsc.2025.3584826",
+      "openalex_id": "https://openalex.org/W4411799568",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3389/frai.2025.1546179",
+      "openalex_id": "https://openalex.org/W4409825362",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.63317/3zpim8aqjh3x",
+      "openalex_id": "https://openalex.org/W7131872687",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/su14084592",
+      "openalex_id": "https://openalex.org/W4223976042",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2405.19762",
+      "openalex_id": "https://openalex.org/W4399252310",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.31083/ko39497",
+      "openalex_id": "https://openalex.org/W4409343848",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3603765.3603771",
+      "openalex_id": "https://openalex.org/W4387698279",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-2841899/v1",
+      "openalex_id": "https://openalex.org/W4367055738",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3543873.3587665",
+      "openalex_id": "https://openalex.org/W4367311036",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tbdata.2018.2869165",
+      "openalex_id": "https://openalex.org/W2891234472",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2022.104499",
+      "openalex_id": "https://openalex.org/W4288987448",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3184481578",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7238573138",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.inffus.2025.103887",
+      "openalex_id": "https://openalex.org/W4415760817",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/info10030087",
+      "openalex_id": "https://openalex.org/W2917232554",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41598-025-11932-9",
+      "openalex_id": "https://openalex.org/W4412708360",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics12183939",
+      "openalex_id": "https://openalex.org/W4386864476",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.datak.2024.102313",
+      "openalex_id": "https://openalex.org/W4396669430",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2023.105109",
+      "openalex_id": "https://openalex.org/W4387359690",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.7717/peerj-cs.667",
+      "openalex_id": "https://openalex.org/W3198322284",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3764924.3770894",
+      "openalex_id": "https://openalex.org/W4415622881",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/min12091173",
+      "openalex_id": "https://openalex.org/W4296351467",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-2021923/v1",
+      "openalex_id": "https://openalex.org/W4294796980",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.14569/ijacsa.2023.0140389",
+      "openalex_id": "https://openalex.org/W4362571053",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/lra.2024.3399997",
+      "openalex_id": "https://openalex.org/W4396853083",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/technologies11050123",
+      "openalex_id": "https://openalex.org/W4386615876",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2303.00720",
+      "openalex_id": "https://openalex.org/W4322825242",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3233/idt-200207",
+      "openalex_id": "https://openalex.org/W3196994458",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2402.05391",
+      "openalex_id": "https://openalex.org/W4391709523",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2020.103286",
+      "openalex_id": "https://openalex.org/W3040363485",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fenrg.2024.1465900",
+      "openalex_id": "https://openalex.org/W4401968359",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2112.09266",
+      "openalex_id": "https://openalex.org/W4226201518",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.21609/jiki.v16i2.1152",
+      "openalex_id": "https://openalex.org/W4394003227",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2021.3116467",
+      "openalex_id": "https://openalex.org/W3204139826",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.autcon.2023.105144",
+      "openalex_id": "https://openalex.org/W4388158423",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3514221.3526049",
+      "openalex_id": "https://openalex.org/W4224049479",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1186/s40494-023-00927-2",
+      "openalex_id": "https://openalex.org/W4377291256",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1186/s12859-022-05063-5",
+      "openalex_id": "https://openalex.org/W4310045242",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1080/10095020.2021.2015250",
+      "openalex_id": "https://openalex.org/W4206058752",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.4230/tgdk.1.1.4",
+      "openalex_id": "https://openalex.org/W4412226084",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1609/icwsm.v16i1.19310",
+      "openalex_id": "https://openalex.org/W4312560227",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/rs14143496",
+      "openalex_id": "https://openalex.org/W4286434177",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.2298/csis230225046y",
+      "openalex_id": "https://openalex.org/W4387507355",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1908.04464",
+      "openalex_id": "https://openalex.org/W2967193285",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2020.coling-main.30",
+      "openalex_id": "https://openalex.org/W3114347720",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jii.2024.100612",
+      "openalex_id": "https://openalex.org/W4394929238",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.4000/ijcol.984",
+      "openalex_id": "https://openalex.org/W4293506731",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2503.21435",
+      "openalex_id": "https://openalex.org/W4415062674",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3583780.3615105",
+      "openalex_id": "https://openalex.org/W4387848650",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239458918",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1155/2019/9202457",
+      "openalex_id": "https://openalex.org/W2965723991",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tpami.2024.3508072",
+      "openalex_id": "https://openalex.org/W4404809967",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1902.00175",
+      "openalex_id": "https://openalex.org/W2951539692",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2021.findings-acl.165",
+      "openalex_id": "https://openalex.org/W3177287302",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2109.01242",
+      "openalex_id": "https://openalex.org/W3198143452",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.egyai.2024.100359",
+      "openalex_id": "https://openalex.org/W4398146857",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.2478/cait-2018-0013",
+      "openalex_id": "https://openalex.org/W2796457622",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3502223.3502247",
+      "openalex_id": "https://openalex.org/W4206937052",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7137599826",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/smartcities7010026",
+      "openalex_id": "https://openalex.org/W4391809491",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tkde.2019.2946162",
+      "openalex_id": "https://openalex.org/W2979417040",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-6288322/v1",
+      "openalex_id": "https://openalex.org/W4410441532",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7238952899",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2111.15018",
+      "openalex_id": "https://openalex.org/W3215398231",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.55524/ijircst.2024.12.4.1",
+      "openalex_id": "https://openalex.org/W4400420778",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18293/seke2024-076",
+      "openalex_id": "https://openalex.org/W4406255845",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2504.02448",
+      "openalex_id": "https://openalex.org/W4410279033",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3204347389",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.26493/scores23.12",
+      "openalex_id": "https://openalex.org/W4387341981",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-3318881/v1",
+      "openalex_id": "https://openalex.org/W4385875079",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1002/adem.202401534",
+      "openalex_id": "https://openalex.org/W4403137571",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2402.05894",
+      "openalex_id": "https://openalex.org/W4391710079",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.4018/ijitsa.343316",
+      "openalex_id": "https://openalex.org/W4401019945",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3318464.3389761",
+      "openalex_id": "https://openalex.org/W3030725977",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/1302/4/042057",
+      "openalex_id": "https://openalex.org/W2971993400",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/d19-1040",
+      "openalex_id": "https://openalex.org/W2970069267",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3308558.3314121",
+      "openalex_id": "https://openalex.org/W2962690088",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2024.naacl-long.225",
+      "openalex_id": "https://openalex.org/W4401042265",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1609/icwsm.v10i2.14832",
+      "openalex_id": "https://openalex.org/W2575986579",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2005.06293",
+      "openalex_id": "https://openalex.org/W3026020040",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2509.25499",
+      "openalex_id": "https://openalex.org/W4415338122",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2507.13966",
+      "openalex_id": "https://openalex.org/W4416167863",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.procs.2024.10.108",
+      "openalex_id": "https://openalex.org/W4404410011",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2101.11259",
+      "openalex_id": "https://openalex.org/W3123856223",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239603717",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2506.03830",
+      "openalex_id": "https://openalex.org/W4415136494",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2020.3048186",
+      "openalex_id": "https://openalex.org/W3115042635",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.36227/techrxiv.24009351",
+      "openalex_id": "https://openalex.org/W4386211975",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/d18-1234",
+      "openalex_id": "https://openalex.org/W2890560945",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4289353100",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2305.06447",
+      "openalex_id": "https://openalex.org/W4376311902",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2407.18470",
+      "openalex_id": "https://openalex.org/W4402466885",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2503.21232",
+      "openalex_id": "https://openalex.org/W4415062247",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239642645",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1360/ssi-2019-0269",
+      "openalex_id": "https://openalex.org/W3043912265",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.840",
+      "openalex_id": "https://openalex.org/W3156782263",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/icsme.2018.00028",
+      "openalex_id": "https://openalex.org/W2901934569",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2405.15436",
+      "openalex_id": "https://openalex.org/W4399062349",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s11280-020-00811-0",
+      "openalex_id": "https://openalex.org/W3016026271",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2204.10614",
+      "openalex_id": "https://openalex.org/W4224868096",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2211.10678",
+      "openalex_id": "https://openalex.org/W4309798361",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218310977",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fpsyg.2020.531262",
+      "openalex_id": "https://openalex.org/W3105260875",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2005.08146",
+      "openalex_id": "https://openalex.org/W3026011266",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s11518-019-5453-5",
+      "openalex_id": "https://openalex.org/W3034750082",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220186971",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1806.02960",
+      "openalex_id": "https://openalex.org/W2807599812",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1101/450304",
+      "openalex_id": "https://openalex.org/W2898696130",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2111.00276",
+      "openalex_id": "https://openalex.org/W3174508953",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2210.15645",
+      "openalex_id": "https://openalex.org/W4307537811",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3366423.3380146",
+      "openalex_id": "https://openalex.org/W3012572520",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7113487180",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1808.07699",
+      "openalex_id": "https://openalex.org/W2951532668",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1093/jcde/qwaa075",
+      "openalex_id": "https://openalex.org/W3108686274",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217188339",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tkde.2020.3018741",
+      "openalex_id": "https://openalex.org/W3080506591",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2889514172",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.3707964",
+      "openalex_id": "https://openalex.org/W3092378355",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1609/aaai.v35i17.17761",
+      "openalex_id": "https://openalex.org/W3207461654",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.30880/ijie.2018.10.06.025",
+      "openalex_id": "https://openalex.org/W2903086848",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3459637.3482105",
+      "openalex_id": "https://openalex.org/W3209119957",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2942692776",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239678866",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/d18-1360",
+      "openalex_id": "https://openalex.org/W2963718112",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1906.05986",
+      "openalex_id": "https://openalex.org/W2952167008",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10506-018-9239-8",
+      "openalex_id": "https://openalex.org/W2905388948",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239670904",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1901.11408",
+      "openalex_id": "https://openalex.org/W2911320438",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7110653307",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2004.10119",
+      "openalex_id": "https://openalex.org/W3019644468",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216504807",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7159913326",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219950481",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1807.06036",
+      "openalex_id": "https://openalex.org/W2951833028",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216554251",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239695855",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2932865323",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239550171",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239456187",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217401393",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4398759149",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239525438",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239450708",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3004053653",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239468209",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2907134901",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2979950707",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239651360",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239570971",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2886584782",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239457227",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239532035",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3107469629",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239509336",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3023459626",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2950670559",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4400968451",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4286812712",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7234139382",
+      "stratum": "knowledge_graphs"
+    },
+    {
+      "doi": "https://doi.org/10.3390/app15041860",
+      "openalex_id": "https://openalex.org/W4407353188",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.17323/2713-2749.2025.2.50.68",
+      "openalex_id": "https://openalex.org/W4411995879",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1080/2331186x.2024.2437899",
+      "openalex_id": "https://openalex.org/W4405322263",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.25163/microbbioacts.7110036",
+      "openalex_id": "https://openalex.org/W4412083408",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s44277-025-00049-6",
+      "openalex_id": "https://openalex.org/W4416224769",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13218-024-00863-8",
+      "openalex_id": "https://openalex.org/W4401009855",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-7773686/v1",
+      "openalex_id": "https://openalex.org/W4414842750",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2308.10502",
+      "openalex_id": "https://openalex.org/W4386081455",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2024.3467062",
+      "openalex_id": "https://openalex.org/W4402809417",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s42256-024-00832-8",
+      "openalex_id": "https://openalex.org/W4396723768",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/biomedinformatics5010012",
+      "openalex_id": "https://openalex.org/W4407997385",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1017/pds.2025.10168",
+      "openalex_id": "https://openalex.org/W4413737847",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tcsvt.2025.3566695",
+      "openalex_id": "https://openalex.org/W4410027467",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216818805",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1249",
+      "openalex_id": "https://openalex.org/W4416035709",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1093/ckj/sfad182",
+      "openalex_id": "https://openalex.org/W4385376276",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/electronics9050824",
+      "openalex_id": "https://openalex.org/W3024317787",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/comst.2024.3442475",
+      "openalex_id": "https://openalex.org/W4401507011",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2024.naacl-long.301",
+      "openalex_id": "https://openalex.org/W4401042900",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.52549/ijeei.v11i4.5151",
+      "openalex_id": "https://openalex.org/W4390732409",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ecb2023-14339",
+      "openalex_id": "https://openalex.org/W4380684902",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2306.08018",
+      "openalex_id": "https://openalex.org/W4380989429",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.intmar.2020.04.007",
+      "openalex_id": "https://openalex.org/W3037880470",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1177/20539517241303118",
+      "openalex_id": "https://openalex.org/W4406947254",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1177/09711023241303621",
+      "openalex_id": "https://openalex.org/W4405617220",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.35467/sdq/213917",
+      "openalex_id": "https://openalex.org/W7143525787",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.52202/079017-3522",
+      "openalex_id": "https://openalex.org/W4415795780",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3593230",
+      "openalex_id": "https://openalex.org/W4381193452",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3389/frai.2025.1582880",
+      "openalex_id": "https://openalex.org/W4410248805",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.chbah.2024.100043",
+      "openalex_id": "https://openalex.org/W4390950245",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2025.3637226",
+      "openalex_id": "https://openalex.org/W4416798082",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.55730/1300-0144.5814",
+      "openalex_id": "https://openalex.org/W4399784892",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2021.3132500",
+      "openalex_id": "https://openalex.org/W4206200704",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3430984.3431966",
+      "openalex_id": "https://openalex.org/W3136881583",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.32738/jeppm-2022-0021",
+      "openalex_id": "https://openalex.org/W4283515249",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2310.19736",
+      "openalex_id": "https://openalex.org/W4388184238",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1162/dint_a_00119",
+      "openalex_id": "https://openalex.org/W4212838933",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2407.15248",
+      "openalex_id": "https://openalex.org/W4406072863",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7131926058",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3708497",
+      "openalex_id": "https://openalex.org/W4405547182",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.4018/jgim.364093",
+      "openalex_id": "https://openalex.org/W4405278998",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1080/08874417.2023.2261010",
+      "openalex_id": "https://openalex.org/W4387379065",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2196/49022",
+      "openalex_id": "https://openalex.org/W4392297251",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18267/j.aip.235",
+      "openalex_id": "https://openalex.org/W4401727214",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10462-023-10641-x",
+      "openalex_id": "https://openalex.org/W4391541001",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s42256-019-0109-1",
+      "openalex_id": "https://openalex.org/W2987177316",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-032-04981-0_32",
+      "openalex_id": "https://openalex.org/W4414364908",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s42003-025-08745-x",
+      "openalex_id": "https://openalex.org/W4414525096",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1155/2021/6126247",
+      "openalex_id": "https://openalex.org/W3202284552",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.inffus.2023.101805",
+      "openalex_id": "https://openalex.org/W4366262984",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.yjoc.2025.100113",
+      "openalex_id": "https://openalex.org/W4416025303",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2024.3431437",
+      "openalex_id": "https://openalex.org/W4400810536",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.14569/ijacsa.2023.0140616",
+      "openalex_id": "https://openalex.org/W4383426667",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s11633-024-1502-8",
+      "openalex_id": "https://openalex.org/W4398138749",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tkde.2024.3393356",
+      "openalex_id": "https://openalex.org/W4396597709",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1111/bjet.13514",
+      "openalex_id": "https://openalex.org/W4401620743",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.5267/j.ijdns.2022.10.005",
+      "openalex_id": "https://openalex.org/W4311783252",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jbusres.2022.04.007",
+      "openalex_id": "https://openalex.org/W4281889493",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2512.20677",
+      "openalex_id": "https://openalex.org/W7117306638",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2401.05561",
+      "openalex_id": "https://openalex.org/W4390833061",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.5210/fm.v30i6.14188",
+      "openalex_id": "https://openalex.org/W4411088120",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tnnls.2020.3027314",
+      "openalex_id": "https://openalex.org/W2958089299",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fbloc.2025.1657050",
+      "openalex_id": "https://openalex.org/W4414443230",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2502.14425",
+      "openalex_id": "https://openalex.org/W4407806804",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2404.12494",
+      "openalex_id": "https://openalex.org/W4395021958",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.1143",
+      "openalex_id": "https://openalex.org/W4404782112",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.acl-long.256",
+      "openalex_id": "https://openalex.org/W4412945727",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.52202/079017-3089",
+      "openalex_id": "https://openalex.org/W4415796313",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/knowledge5010003",
+      "openalex_id": "https://openalex.org/W4407086218",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1609/aaaiss.v7i1.36890",
+      "openalex_id": "https://openalex.org/W7106486979",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.mlwa.2024.100598",
+      "openalex_id": "https://openalex.org/W4403998111",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2310.03094",
+      "openalex_id": "https://openalex.org/W4387427491",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.5210/fm.v28i11.13346",
+      "openalex_id": "https://openalex.org/W4388488349",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2405.20947",
+      "openalex_id": "https://openalex.org/W4399317891",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215359056",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s44271-025-00262-1",
+      "openalex_id": "https://openalex.org/W4410717268",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41591-024-03470-0",
+      "openalex_id": "https://openalex.org/W4407189609",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2209.12618",
+      "openalex_id": "https://openalex.org/W4297433189",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3652988.3673929",
+      "openalex_id": "https://openalex.org/W4405833218",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1080/10447318.2023.2225931",
+      "openalex_id": "https://openalex.org/W4382249028",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.joitmc.2025.100673",
+      "openalex_id": "https://openalex.org/W4415534204",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2024.acl-long.20",
+      "openalex_id": "https://openalex.org/W4402667062",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-63803-9_16",
+      "openalex_id": "https://openalex.org/W4400439128",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.inffus.2023.101945",
+      "openalex_id": "https://openalex.org/W4385383529",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s11023-024-09681-1",
+      "openalex_id": "https://openalex.org/W4400386326",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7238558470",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jcot.2025.103161",
+      "openalex_id": "https://openalex.org/W4413119870",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2302.09051",
+      "openalex_id": "https://openalex.org/W4321393106",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.157",
+      "openalex_id": "https://openalex.org/W4389520047",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.aei.2022.101869",
+      "openalex_id": "https://openalex.org/W4313457971",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.36227/techrxiv.172832726.62863760/v1",
+      "openalex_id": "https://openalex.org/W7166497375",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41562-025-02172-y",
+      "openalex_id": "https://openalex.org/W4410251374",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3658644.3690217",
+      "openalex_id": "https://openalex.org/W4405181259",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-031-73247-8_14",
+      "openalex_id": "https://openalex.org/W4403947172",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-032-08623-5_8",
+      "openalex_id": "https://openalex.org/W4415322816",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jbi.2023.104550",
+      "openalex_id": "https://openalex.org/W4388816376",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/bhi67747.2025.11269545",
+      "openalex_id": "https://openalex.org/W4417132614",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2024.findings-acl.11",
+      "openalex_id": "https://openalex.org/W4402671091",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3649453",
+      "openalex_id": "https://openalex.org/W4392518040",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.36227/techrxiv.170785010.08081159/v1",
+      "openalex_id": "https://openalex.org/W4391773539",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41562-025-02360-w",
+      "openalex_id": "https://openalex.org/W4417317155",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10462-025-11255-1",
+      "openalex_id": "https://openalex.org/W4411042460",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/comst.2024.3465447",
+      "openalex_id": "https://openalex.org/W4402742293",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2406.17675",
+      "openalex_id": "https://openalex.org/W4400065236",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.findings-acl.1164",
+      "openalex_id": "https://openalex.org/W4412887937",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/bdcc5020020",
+      "openalex_id": "https://openalex.org/W3157059443",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2506.03233",
+      "openalex_id": "https://openalex.org/W4416071421",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tlt.2025.3574466",
+      "openalex_id": "https://openalex.org/W4410809225",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1093/pnasnexus/pgaf112",
+      "openalex_id": "https://openalex.org/W4409210204",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.egyr.2025.06.051",
+      "openalex_id": "https://openalex.org/W4413026014",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2206.11981",
+      "openalex_id": "https://openalex.org/W4283655656",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.63317/2aieg7uq7od8",
+      "openalex_id": "https://openalex.org/W7131896618",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1017/s0269888924000110",
+      "openalex_id": "https://openalex.org/W4404933079",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2508.07959",
+      "openalex_id": "https://openalex.org/W4417220498",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2408.11779",
+      "openalex_id": "https://openalex.org/W4405418952",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1162/tacl.a.38",
+      "openalex_id": "https://openalex.org/W4398230826",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.97",
+      "openalex_id": "https://openalex.org/W4411113067",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2504.15622",
+      "openalex_id": "https://openalex.org/W4414631996",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.12688/openreseurope.21192.1",
+      "openalex_id": "https://openalex.org/W4416364562",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.20944/preprints202409.1446.v1",
+      "openalex_id": "https://openalex.org/W4402627494",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2504.06277",
+      "openalex_id": "https://openalex.org/W4417239982",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/drcn60692.2024.10539172",
+      "openalex_id": "https://openalex.org/W4399120190",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.7705/biomedica.7902",
+      "openalex_id": "https://openalex.org/W4417460623",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1515/pjbr-2021-0026",
+      "openalex_id": "https://openalex.org/W3206288731",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/comst.2024.3446585",
+      "openalex_id": "https://openalex.org/W4402157906",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.52202/079017-0501",
+      "openalex_id": "https://openalex.org/W4415798544",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.32628/cseit217565",
+      "openalex_id": "https://openalex.org/W7139970175",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2001.01818",
+      "openalex_id": "https://openalex.org/W2999371622",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.21202/jdtl.2023.13",
+      "openalex_id": "https://openalex.org/W4381334398",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1609/aaai.v39i15.33791",
+      "openalex_id": "https://openalex.org/W4409347473",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218199664",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jss.2024.112278",
+      "openalex_id": "https://openalex.org/W4404355908",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2506.13746",
+      "openalex_id": "https://openalex.org/W4415109347",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00146-022-01471-6",
+      "openalex_id": "https://openalex.org/W4280632587",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1080/10447318.2024.2436749",
+      "openalex_id": "https://openalex.org/W4405115901",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3756681.3756984",
+      "openalex_id": "https://openalex.org/W7117122399",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.engappai.2025.113353",
+      "openalex_id": "https://openalex.org/W4416829064",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1111/1467-8551.12554",
+      "openalex_id": "https://openalex.org/W3207732087",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s44387-025-00019-5",
+      "openalex_id": "https://openalex.org/W4412954363",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2507.00914",
+      "openalex_id": "https://openalex.org/W4416888939",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3926/jiem.8567",
+      "openalex_id": "https://openalex.org/W4411351918",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/data10010001",
+      "openalex_id": "https://openalex.org/W4405809334",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2511.11597",
+      "openalex_id": "https://openalex.org/W4416349103",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.1158",
+      "openalex_id": "https://openalex.org/W4416033919",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1073/pnas.2401227121",
+      "openalex_id": "https://openalex.org/W4406855515",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2506.11111",
+      "openalex_id": "https://openalex.org/W4414875564",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2409.12300",
+      "openalex_id": "https://openalex.org/W4403747070",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2306.05052",
+      "openalex_id": "https://openalex.org/W4380136428",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1111/exsy.70127",
+      "openalex_id": "https://openalex.org/W4413932221",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3702163.3702409",
+      "openalex_id": "https://openalex.org/W4406676831",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10639-022-11316-w",
+      "openalex_id": "https://openalex.org/W4304943299",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1080/01639374.2025.2539787",
+      "openalex_id": "https://openalex.org/W4413428315",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2404.19093",
+      "openalex_id": "https://openalex.org/W4396600176",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.4002578",
+      "openalex_id": "https://openalex.org/W4238377237",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.24251/hicss.2020.574",
+      "openalex_id": "https://openalex.org/W3004689019",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1162/coli.a.16",
+      "openalex_id": "https://openalex.org/W4412158322",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2511.12576",
+      "openalex_id": "https://openalex.org/W4416355777",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1136/bmj-2022-070904",
+      "openalex_id": "https://openalex.org/W4280488363",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239530644",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.findings-acl.347",
+      "openalex_id": "https://openalex.org/W4412888555",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.tele.2023.102026",
+      "openalex_id": "https://openalex.org/W4385269673",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2503.16734",
+      "openalex_id": "https://openalex.org/W4417150440",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2409.02370",
+      "openalex_id": "https://openalex.org/W4403751239",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1908.02624",
+      "openalex_id": "https://openalex.org/W2966781877",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.3840222",
+      "openalex_id": "https://openalex.org/W3174327077",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.22541/au.176348756.61222219/v1",
+      "openalex_id": "https://openalex.org/W4416332093",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/ijtm1030016",
+      "openalex_id": "https://openalex.org/W3213197551",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2309.07875",
+      "openalex_id": "https://openalex.org/W4386794464",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.rineng.2025.104325",
+      "openalex_id": "https://openalex.org/W4407695495",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.56977/jicce.2025.23.4.269",
+      "openalex_id": "https://openalex.org/W7117658501",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1111/1471-0528.70005",
+      "openalex_id": "https://openalex.org/W4415171327",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.3403301",
+      "openalex_id": "https://openalex.org/W2951073610",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.4972085",
+      "openalex_id": "https://openalex.org/W4404181563",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1111/jcal.12892",
+      "openalex_id": "https://openalex.org/W4387779292",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/systems13090749",
+      "openalex_id": "https://openalex.org/W4413833005",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1177/15501477211062835",
+      "openalex_id": "https://openalex.org/W4220676445",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1037/tmb0000163",
+      "openalex_id": "https://openalex.org/W4409767709",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2212.08037",
+      "openalex_id": "https://openalex.org/W4311731003",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2505.00841",
+      "openalex_id": "https://openalex.org/W4414769303",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1115/detc2025-168630",
+      "openalex_id": "https://openalex.org/W4415598638",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.31235/osf.io/74z2x_v1",
+      "openalex_id": "https://openalex.org/W4410897290",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1002/agj2.21353",
+      "openalex_id": "https://openalex.org/W4362610119",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2021.3115494",
+      "openalex_id": "https://openalex.org/W3204496322",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13347-022-00510-w",
+      "openalex_id": "https://openalex.org/W4213224866",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.63125/3w9v5e52",
+      "openalex_id": "https://openalex.org/W4415362002",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2402.04614",
+      "openalex_id": "https://openalex.org/W4391709172",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.31219/osf.io/2c3mr",
+      "openalex_id": "https://openalex.org/W4404231965",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3711896.3736570",
+      "openalex_id": "https://openalex.org/W4412877164",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.22215/timreview/1438",
+      "openalex_id": "https://openalex.org/W3170618680",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2407.11282",
+      "openalex_id": "https://openalex.org/W4403753872",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00146-023-01686-1",
+      "openalex_id": "https://openalex.org/W4376137749",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tetc.2022.3227113",
+      "openalex_id": "https://openalex.org/W4312553523",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2510.19167",
+      "openalex_id": "https://openalex.org/W4416057709",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7112097928",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.427",
+      "openalex_id": "https://openalex.org/W4411120325",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2402.02330",
+      "openalex_id": "https://openalex.org/W4391590979",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2022.3204051",
+      "openalex_id": "https://openalex.org/W4295854586",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.14722/ndss.2025.230164",
+      "openalex_id": "https://openalex.org/W4408750049",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.20944/preprints202512.2407.v1",
+      "openalex_id": "https://openalex.org/W7117463132",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2402.08078",
+      "openalex_id": "https://openalex.org/W4391833049",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7242043548",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1038/s42256-021-00374-3",
+      "openalex_id": "https://openalex.org/W3194456427",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2403.17830",
+      "openalex_id": "https://openalex.org/W4393248027",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fpsyg.2022.855091",
+      "openalex_id": "https://openalex.org/W4282933114",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2108.01737",
+      "openalex_id": "https://openalex.org/W3192192528",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2512.24113",
+      "openalex_id": "https://openalex.org/W7117989919",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1080/10580530.2022.2085825",
+      "openalex_id": "https://openalex.org/W4283218921",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.30489/cifj.2020.223561.1015",
+      "openalex_id": "https://openalex.org/W3049521631",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219868526",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.33050/italic.v1i1.206",
+      "openalex_id": "https://openalex.org/W4320078846",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/mc.2020.3002181",
+      "openalex_id": "https://openalex.org/W3094181546",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-69128-8",
+      "openalex_id": "https://openalex.org/W4229790071",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.307",
+      "openalex_id": "https://openalex.org/W4389518925",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2406.04244",
+      "openalex_id": "https://openalex.org/W4399453666",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2306.00380",
+      "openalex_id": "https://openalex.org/W4379256061",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.18653/v1/2023.bigpicture-1.6",
+      "openalex_id": "https://openalex.org/W4389518397",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/access.2019.2893141",
+      "openalex_id": "https://openalex.org/W2910814270",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2411.14513",
+      "openalex_id": "https://openalex.org/W4404985341",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fmed.2022.795957",
+      "openalex_id": "https://openalex.org/W4286629483",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4414565514",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s13347-020-00421-8",
+      "openalex_id": "https://openalex.org/W3081740333",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3389/fnins.2019.01346",
+      "openalex_id": "https://openalex.org/W2992947267",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s00146-021-01148-6",
+      "openalex_id": "https://openalex.org/W3129762210",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s12525-022-00598-0",
+      "openalex_id": "https://openalex.org/W4308751002",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.4666103",
+      "openalex_id": "https://openalex.org/W4389849453",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4387229150",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.4316615",
+      "openalex_id": "https://openalex.org/W4313503621",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239583764",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7171007477",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7223493121",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2101.09429",
+      "openalex_id": "https://openalex.org/W3123487819",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1111/puar.13286",
+      "openalex_id": "https://openalex.org/W3048427347",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2310.10844",
+      "openalex_id": "https://openalex.org/W4387806231",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2991/eusflat-19.2019.21",
+      "openalex_id": "https://openalex.org/W2972777128",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217702786",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jbusres.2020.11.006",
+      "openalex_id": "https://openalex.org/W3105280530",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.17605/osf.io/q2bhc",
+      "openalex_id": "https://openalex.org/W4412331451",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2312.10059",
+      "openalex_id": "https://openalex.org/W4389982230",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3571884.3604313",
+      "openalex_id": "https://openalex.org/W4384520874",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7223689903",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/978-3-030-57321-8_1",
+      "openalex_id": "https://openalex.org/W3081090156",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3571884.3597128",
+      "openalex_id": "https://openalex.org/W4384520651",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3544548.3581072",
+      "openalex_id": "https://openalex.org/W4366549437",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.20944/preprints202310.1662.v1",
+      "openalex_id": "https://openalex.org/W4388196756",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7216868175",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3583780.3615311",
+      "openalex_id": "https://openalex.org/W4387846583",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215152682",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7130269164",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2921458926",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1007/s10506-020-09266-0",
+      "openalex_id": "https://openalex.org/W3024612645",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.inffus.2019.12.012",
+      "openalex_id": "https://openalex.org/W2981731882",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239711419",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.4218031",
+      "openalex_id": "https://openalex.org/W4297840560",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1909.04492",
+      "openalex_id": "https://openalex.org/W2972338804",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2006.11371",
+      "openalex_id": "https://openalex.org/W3036453007",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219956161",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3023320532",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1175/bams-d-18-0324.1",
+      "openalex_id": "https://openalex.org/W2981217223",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219408293",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219037402",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3442188.3445923",
+      "openalex_id": "https://openalex.org/W3134111219",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/en12214128",
+      "openalex_id": "https://openalex.org/W2982364114",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.2139/ssrn.3259344",
+      "openalex_id": "https://openalex.org/W7113064868",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220347370",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/tcds.2018.2826921",
+      "openalex_id": "https://openalex.org/W2799638175",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4415144282",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7112084265",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W4414699135",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215530343",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7171003969",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3113796628",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7225211143",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.24251/hicss.2022.002",
+      "openalex_id": "https://openalex.org/W4206511314",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7213990639",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.1109/compsac54236.2022.00014",
+      "openalex_id": "https://openalex.org/W4300803006",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2203.11147",
+      "openalex_id": "https://openalex.org/W4221164017",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217020344",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239491626",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2971822343",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239633240",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219143070",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217366130",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7161529987",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7219908048",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3154140782",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239653426",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7221599844",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217473563",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.17863/cam.22520",
+      "openalex_id": "https://openalex.org/W2787887017",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239565090",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.3390/technologies6040100",
+      "openalex_id": "https://openalex.org/W2898892040",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7239462310",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": "https://doi.org/10.5220/0006661602900296",
+      "openalex_id": "https://openalex.org/W2793263003",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W3136511038",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7217336242",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7220287914",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7221266206",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7238650112",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7218331739",
+      "stratum": "trustworthy_ai_agents"
+    },
+    {
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7215928451",
+      "stratum": "trustworthy_ai_agents"
+    }
+  ]
+}
