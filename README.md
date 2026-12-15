@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.5: Crossref expansion fetched 801 records for the 965 DOI works; 164 missing DOIs are mostly arXiv/Zenodo registrations and are retained as missingness evidence. No abstracts were stored. ROR expansion is next.
+Step 6.6: ROR expansion resolved all 1,701 institution IDs from the v2.17 data dump and matched 1,144 affiliation strings, producing 741 chosen candidates. The OpenAlex/Crossref/ROR snapshot manifest is complete. Assertion-store construction is next.
 
 ## Local checks
 
