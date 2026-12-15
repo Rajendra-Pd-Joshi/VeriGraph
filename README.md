@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.10: evaluation harness run on benchmark v0.1.0: rule-only exact repair 83.3%, hybrid 100% under clean synthetic evidence, with 33.3% human routing. This is a harness ceiling, not real-world accuracy. LangGraph repair agent and review interface are next.
+Step 6.11: repair-agent workflow processed 600 benchmark cases into 400 auto-accept candidates and 200 human-review items, with typed tools, deterministic validation and a read-only FastAPI surface. Public demo deployment is next.
 
 ## Local checks
 
