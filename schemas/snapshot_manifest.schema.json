@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VeriGraph snapshot manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "snapshot_id",
+    "created_at_utc",
+    "cohort_config",
+    "cohort_config_sha256",
+    "status",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^verigraph-phase-a-[0-9]{8}T[0-9]{6}Z$"
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "cohort_config": {
+      "type": "string"
+    },
+    "cohort_config_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "git_commit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "partial",
+        "failed"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "endpoint_template",
+          "query",
+          "retrieved_at_utc",
+          "record_count",
+          "licence",
+          "connector_version",
+          "files",
+          "failures"
+        ],
+        "properties": {
+          "name": {
+            "enum": [
+              "openalex",
+              "crossref",
+              "ror"
+            ]
+          },
+          "endpoint_template": {
+            "type": "string"
+          },
+          "query": {
+            "type": "object"
+          },
+          "retrieved_at_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "page_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "request_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "record_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "licence": {
+            "type": "string"
+          },
+          "connector_version": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "format",
+                "bytes",
+                "sha256",
+                "record_count"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "format": {
+                  "enum": [
+                    "json",
+                    "jsonl",
+                    "parquet"
+                  ]
+                },
+                "bytes": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "record_count": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          },
+          "failures": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  }
+}

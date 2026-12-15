@@ -1,0 +1,82 @@
+{
+  "cohort_config": "config/cohort_query.json",
+  "cohort_config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "created_at_utc": "2026-12-15T00:00:00Z",
+  "git_commit": null,
+  "notes": [
+    "EXAMPLE ONLY: no snapshot has been fetched yet."
+  ],
+  "schema_version": "1.0.0",
+  "snapshot_id": "verigraph-phase-a-20261215T000000Z",
+  "sources": [
+    {
+      "connector_version": "0.1.0",
+      "endpoint_template": "https://api.openalex.org/works",
+      "failures": [
+        {
+          "type": "example_only"
+        }
+      ],
+      "files": [],
+      "licence": "CC0",
+      "name": "openalex",
+      "page_count": 0,
+      "query": {
+        "cursor": "*",
+        "filter": "publication_year:2018-2025,type:article|conference-paper|preprint,language:en,is_retracted:false",
+        "per_page": 100,
+        "search": "<stratum search>"
+      },
+      "record_count": 0,
+      "request_count": 0,
+      "retrieved_at_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "connector_version": "0.1.0",
+      "endpoint_template": "https://api.crossref.org/works/{doi}",
+      "failures": [
+        {
+          "type": "example_only"
+        }
+      ],
+      "files": [],
+      "licence": "bibliographic_metadata_reusable_abstracts_excluded",
+      "name": "crossref",
+      "page_count": 0,
+      "query": {
+        "mailto": "<redacted>",
+        "select": [
+          "DOI",
+          "title",
+          "author",
+          "container-title",
+          "type",
+          "published"
+        ]
+      },
+      "record_count": 0,
+      "request_count": 0,
+      "retrieved_at_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "connector_version": "0.1.0",
+      "endpoint_template": "https://api.ror.org/v2/organizations/{ror_id}",
+      "failures": [
+        {
+          "type": "example_only"
+        }
+      ],
+      "files": [],
+      "licence": "CC0",
+      "name": "ror",
+      "page_count": 0,
+      "query": {
+        "affiliation": "<unresolved affiliation string>"
+      },
+      "record_count": 0,
+      "request_count": 0,
+      "retrieved_at_utc": "2026-12-15T00:00:00Z"
+    }
+  ],
+  "status": "failed"
+}

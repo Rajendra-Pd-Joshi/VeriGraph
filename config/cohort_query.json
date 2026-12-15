@@ -1,0 +1,135 @@
+{
+  "crossref": {
+    "endpoint_template": "https://api.crossref.org/works/{doi}",
+    "exclude_fields": [
+      "abstract"
+    ],
+    "lookup_key": "doi_from_selected_openalex_works",
+    "polite_pool": "mailto supplied through environment at runtime and redacted from manifests",
+    "select": [
+      "DOI",
+      "title",
+      "subtitle",
+      "author",
+      "editor",
+      "container-title",
+      "ISSN",
+      "ISBN",
+      "type",
+      "published",
+      "published-print",
+      "published-online",
+      "issued",
+      "created",
+      "indexed",
+      "URL",
+      "resource",
+      "reference",
+      "references-count",
+      "is-referenced-by-count",
+      "funder",
+      "license",
+      "link",
+      "relation",
+      "subject",
+      "publisher"
+    ]
+  },
+  "inclusion_rules": [
+    "title_present",
+    "at_least_one_authorship",
+    "publication_year_in_range",
+    "work_type_in_locked_set",
+    "not_retracted"
+  ],
+  "language": "en",
+  "name": "verigraph_phase_a_scholarly_cohort",
+  "openalex": {
+    "endpoint": "https://api.openalex.org/works",
+    "filter_template": "publication_year:{from_year}-{to_year},type:{types},language:{language},is_retracted:false",
+    "pagination": {
+      "initial_cursor": "*",
+      "method": "cursor",
+      "per_page": 100
+    },
+    "select": [
+      "id",
+      "doi",
+      "title",
+      "display_name",
+      "publication_year",
+      "publication_date",
+      "type",
+      "language",
+      "is_retracted",
+      "primary_location",
+      "authorships",
+      "topics",
+      "keywords",
+      "referenced_works",
+      "cited_by_count",
+      "funders",
+      "awards",
+      "ids",
+      "biblio"
+    ]
+  },
+  "publication_years": {
+    "from": 2018,
+    "to": 2025
+  },
+  "ror": {
+    "affiliation_endpoint": "https://api.ror.org/v2/organizations",
+    "affiliation_parameter": "affiliation",
+    "chosen_match_policy": "candidate_only_not_ground_truth",
+    "input": "unique_institution_ror_ids_and_unresolved_affiliation_strings_from_openalex_and_crossref",
+    "organization_endpoint_template": "https://api.ror.org/v2/organizations/{ror_id}",
+    "rate_limit_note": "respect documented request limits and record retries/failures in manifest"
+  },
+  "seed": "verigraph-phase-a-v1",
+  "selection_algorithm": {
+    "deduplicate_by": "openalex_id",
+    "rank_key": "sha256(seed + ':' + openalex_id)",
+    "record_shortfalls_in_manifest": true,
+    "within_each_stratum": [
+      "prefer_works_with_at_least_one_institution_assertion",
+      "target_80_percent_with_doi_and_20_percent_without_doi_when_candidate_pool_permits",
+      "preserve_year_and_work_type_diversity",
+      "fill_remaining_slots_by_deterministic_hash_rank"
+    ]
+  },
+  "status": "query_defined_no_snapshot_fetched_yet",
+  "strata": [
+    {
+      "candidate_cap": 2000,
+      "id": "data_engineering_integration",
+      "openalex_search": "data integration data engineering data quality",
+      "target_works": 300
+    },
+    {
+      "candidate_cap": 2000,
+      "id": "database_systems",
+      "openalex_search": "database systems query processing data management",
+      "target_works": 300
+    },
+    {
+      "candidate_cap": 2000,
+      "id": "knowledge_graphs",
+      "openalex_search": "knowledge graph construction entity resolution graph data management",
+      "target_works": 300
+    },
+    {
+      "candidate_cap": 2000,
+      "id": "trustworthy_ai_agents",
+      "openalex_search": "trustworthy artificial intelligence large language model agents evaluation",
+      "target_works": 300
+    }
+  ],
+  "target_works": 1200,
+  "version": "0.2.3",
+  "work_types": [
+    "article",
+    "conference-paper",
+    "preprint"
+  ]
+}
