@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.12: public read-only demo packaged in `docs/` with results, repair-review examples, provenance evidence and violation queue. Enable GitHub Pages from `main` / `/docs` to publish it.
+Step 6.13: real LangGraph `StateGraph` with conditional routing, checkpointing and human-review interrupt/resume processed 600 cases. Live demo: https://rajendra-pd-joshi.github.io/VeriGraph/
 
 ## Local checks
 

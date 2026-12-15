@@ -18,4 +18,4 @@ Guardrails:
 - False-merge and wrong-affiliation repairs route to human review.
 - Provider choice is behind an adapter. The deterministic hybrid provider is the default; an OpenAI-compatible provider can be configured through environment variables for the LLM baseline.
 
-The FastAPI surface is read-only in Phase A: health, violations, repair proposals and review queue.
+The compiled LangGraph workflow uses `StateGraph`, conditional edges, `MemorySaver` checkpointing and `interrupt()`/`Command(resume=...)` for human review. The FastAPI surface is read-only in Phase A: health, violations, repair proposals and review queue.
