@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.6: ROR expansion resolved all 1,701 institution IDs from the v2.17 data dump and matched 1,144 affiliation strings, producing 741 chosen candidates. The OpenAlex/Crossref/ROR snapshot manifest is complete. Assertion-store construction is next.
+Step 6.7: graph version 0 contains 95,043 entities and 146,232 provenance-backed assertions from OpenAlex, Crossref and ROR, including 1,764 contested and 14,277 unknown assertions. Constraint-engine construction is next.
 
 ## Local checks
 
