@@ -1,0 +1,21 @@
+{
+  "benchmark": "verigraph-controlled-corruption",
+  "cases": 600,
+  "cases_per_type": {
+    "duplicate_researcher": 100,
+    "false_merge": 100,
+    "identifier_error": 100,
+    "unsupported_assertion": 100,
+    "venue_date_conflict": 100,
+    "wrong_affiliation": 100
+  },
+  "cases_sha256": "fbedd32a25c801150700f9cc30244b358c2248f1f990a307aac1ad26366e7bb4",
+  "seed": "verigraph-corruption-v1",
+  "split_policy": "deterministic hash of selected work ID; 60/20/20 train/validation/test",
+  "splits": {
+    "test": 103,
+    "train": 390,
+    "validation": 107
+  },
+  "version": "0.1.0"
+}

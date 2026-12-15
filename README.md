@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.8: eight deterministic constraints produced a ranked queue of 1,362 violations; identifier-format, relationship-type and provenance constraints passed completely. Controlled-corruption benchmark construction is next.
+Step 6.9: controlled-corruption benchmark v0.1.0 contains 600 labelled cases across six error types, split 390/107/103 into train/validation/test. Rule-only, LLM-only and hybrid repair baselines are next.
 
 ## Local checks
 
