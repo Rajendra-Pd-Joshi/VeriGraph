@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.11: repair-agent workflow processed 600 benchmark cases into 400 auto-accept candidates and 200 human-review items, with typed tools, deterministic validation and a read-only FastAPI surface. Public demo deployment is next.
+Step 6.12: public read-only demo packaged in `docs/` with results, repair-review examples, provenance evidence and violation queue. Enable GitHub Pages from `main` / `/docs` to publish it.
 
 ## Local checks
 

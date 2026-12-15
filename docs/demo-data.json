@@ -1,0 +1,738 @@
+{
+  "stats": {
+    "works": 1200,
+    "entities": 95043,
+    "assertions": 146232,
+    "violations": 1362,
+    "benchmark_cases": 600,
+    "human_review": 200
+  },
+  "results": {
+    "benchmark_version": "0.1.0",
+    "limitations": [
+      "Controlled corruption is easier than natural cross-source conflict.",
+      "Hybrid receives provenance evidence; rule-only does not.",
+      "LLM-only baseline is not included in this run."
+    ],
+    "methods": {
+      "hybrid": {
+        "action_accuracy": 1.0,
+        "by_split": {
+          "test": 1.0,
+          "train": 1.0,
+          "validation": 1.0
+        },
+        "by_type": {
+          "duplicate_researcher": 1.0,
+          "false_merge": 1.0,
+          "identifier_error": 1.0,
+          "unsupported_assertion": 1.0,
+          "venue_date_conflict": 1.0,
+          "wrong_affiliation": 1.0
+        },
+        "cases": 600,
+        "exact_repair_accuracy": 1.0,
+        "false_merge_error_rate": 0.0,
+        "human_routing_rate": 0.3333333333333333,
+        "unsupported_assertion_error_rate": 0.0
+      },
+      "rule_only": {
+        "action_accuracy": 0.8333333333333334,
+        "by_split": {
+          "test": 0.7864077669902912,
+          "train": 0.8205128205128205,
+          "validation": 0.9252336448598131
+        },
+        "by_type": {
+          "duplicate_researcher": 1.0,
+          "false_merge": 1.0,
+          "identifier_error": 1.0,
+          "unsupported_assertion": 1.0,
+          "venue_date_conflict": 1.0,
+          "wrong_affiliation": 0.0
+        },
+        "cases": 600,
+        "exact_repair_accuracy": 0.8333333333333334,
+        "false_merge_error_rate": 0.0,
+        "human_routing_rate": 0.16666666666666666,
+        "unsupported_assertion_error_rate": 0.0
+      }
+    }
+  },
+  "violations": [
+    {
+      "rank": 1,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4366262984",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 2,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4386535193",
+      "explanation": "Conflicting publication_year values: ['2023', '2024']"
+    },
+    {
+      "rank": 3,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4407977755",
+      "explanation": "Conflicting work_type values: ['conference-paper', 'proceedings-article']"
+    },
+    {
+      "rank": 4,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4401009855",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 5,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4412081803",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 6,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W2970986120",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 7,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4411443582",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 8,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4285496395",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 9,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W2903736371",
+      "explanation": "Conflicting publication_year values: ['2019', '2021']"
+    },
+    {
+      "rank": 10,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W2899547993",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 11,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4417317155",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']"
+    },
+    {
+      "rank": 12,
+      "constraint_id": "C2",
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4412888555",
+      "explanation": "Conflicting work_type values: ['conference-paper', 'proceedings-article']"
+    }
+  ],
+  "samples": [
+    {
+      "case_id": "case:01da3da7f9b53724957232fe",
+      "case_type": "duplicate_researcher",
+      "corrupted_assertion": {
+        "object_id": "https://openalex.org/A5064282568#duplicate",
+        "object_name": "Mohamed S. Bakli",
+        "predicate": "authored_by",
+        "subject_id": "https://openalex.org/W2986778641"
+      },
+      "evidence": [
+        {
+          "researcher": {
+            "entity_id": "https://openalex.org/A5064282568",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0001-7780-8516"
+            },
+            "name": "Mohamed S. Bakli"
+          },
+          "type": "same_name_and_work"
+        }
+      ],
+      "expected_repair": {
+        "action": "merge",
+        "target_id": "https://openalex.org/A5064282568"
+      },
+      "split": "validation",
+      "work": {
+        "authors": [
+          {
+            "entity_id": "https://openalex.org/A5064282568",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0001-7780-8516"
+            },
+            "name": "Mohamed S. Bakli"
+          },
+          {
+            "entity_id": "https://openalex.org/A5056091991",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-6741-8300"
+            },
+            "name": "Mahmoud Attia Sakr"
+          },
+          {
+            "entity_id": "https://openalex.org/A5050401502",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0003-1843-5099"
+            },
+            "name": "Esteban Zimányi"
+          },
+          {
+            "entity_id": "researcher:crossref:mohamed-bakli:3d547537871a",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Mohamed Bakli"
+          },
+          {
+            "entity_id": "researcher:crossref:mahmoud-sakr:1cbdcdc0177d",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Mahmoud Sakr"
+          },
+          {
+            "entity_id": "researcher:crossref:esteban-zimanyi:fcb51bfeb5d6",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Esteban Zimanyi"
+          }
+        ],
+        "doi": "10.1145/3356999.3365467",
+        "entity_id": "https://openalex.org/W2986778641",
+        "publication_year": "2019",
+        "title": "Distributed moving object data management in MobilityDB",
+        "venues": [
+          {
+            "entity_id": "https://openalex.org/S4306424681",
+            "entity_type": "Venue",
+            "identifiers": {},
+            "name": "International Workshop on Analytics for Big Geospatial Data"
+          },
+          {
+            "entity_id": "venue:name:proceedings-of-the-8th-acm-sigspatial-international-workshop-on-analytics-for-big-geospatial-data",
+            "entity_type": "Venue",
+            "identifiers": {},
+            "name": "Proceedings of the 8th ACM SIGSPATIAL International Workshop on Analytics for Big Geospatial Data"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case:01833873a8b85f911a615394",
+      "case_type": "false_merge",
+      "corrupted_assertion": {
+        "merged_researcher_ids": [
+          "https://openalex.org/A5090845072",
+          "https://openalex.org/A5003389081"
+        ],
+        "object_id": "https://openalex.org/A5090845072",
+        "predicate": "authored_by",
+        "subject_id": "https://openalex.org/W4400968451"
+      },
+      "evidence": [
+        {
+          "researchers": [
+            {
+              "entity_id": "https://openalex.org/A5090845072",
+              "entity_type": "Researcher",
+              "identifiers": {
+                "orcid": "https://orcid.org/0000-0002-3703-6387"
+              },
+              "name": "Margarita Bugueño"
+            },
+            {
+              "entity_id": "https://openalex.org/A5003389081",
+              "entity_type": "Researcher",
+              "identifiers": {
+                "orcid": "https://orcid.org/0000-0002-7421-3389"
+              },
+              "name": "Russa Biswas"
+            }
+          ],
+          "type": "distinct_author_records"
+        }
+      ],
+      "expected_repair": {
+        "action": "split",
+        "target_ids": [
+          "https://openalex.org/A5090845072",
+          "https://openalex.org/A5003389081"
+        ]
+      },
+      "split": "test",
+      "work": {
+        "authors": [
+          {
+            "entity_id": "https://openalex.org/A5090845072",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-3703-6387"
+            },
+            "name": "Margarita Bugueño"
+          },
+          {
+            "entity_id": "https://openalex.org/A5003389081",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-7421-3389"
+            },
+            "name": "Russa Biswas"
+          },
+          {
+            "entity_id": "https://openalex.org/A5085818578",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-2930-2059"
+            },
+            "name": "Gerard de Melo"
+          }
+        ],
+        "entity_id": "https://openalex.org/W4400968451",
+        "publication_year": "2024",
+        "title": "Graph-Based Explainable AI: A Comprehensive Survey",
+        "venues": [
+          {
+            "entity_id": "https://openalex.org/S4306402512",
+            "entity_type": "Venue",
+            "identifiers": {},
+            "name": "HAL"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case:02afef93f69d0d89513b7f43",
+      "case_type": "identifier_error",
+      "corrupted_assertion": {
+        "literal_value": "10.51200-lbibf.v23i1.5612",
+        "predicate": "doi",
+        "subject_id": "https://openalex.org/W4413962247"
+      },
+      "evidence": [
+        {
+          "doi": "10.51200/lbibf.v23i1.5612",
+          "type": "cross_source_doi"
+        }
+      ],
+      "expected_repair": {
+        "action": "replace",
+        "target_value": "10.51200/lbibf.v23i1.5612"
+      },
+      "split": "train",
+      "work": {
+        "authors": [
+          {
+            "entity_id": "https://openalex.org/A5116805188",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Nazliah Chikon"
+          },
+          {
+            "entity_id": "https://openalex.org/A5025930812",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-5498-9606"
+            },
+            "name": "Shuzlina Abdul-Rahman"
+          },
+          {
+            "entity_id": "https://openalex.org/A5098965773",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0001-5414-9028"
+            },
+            "name": "Syaripah Ruzaini Syed Aris"
+          },
+          {
+            "entity_id": "researcher:crossref:nazliah-chikon:13d99a8f882f",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Nazliah Chikon"
+          },
+          {
+            "entity_id": "researcher:crossref:shuzlina-abdul-rahman:35e9b8c01aa3",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Shuzlina Abdul-Rahman"
+          },
+          {
+            "entity_id": "researcher:crossref:syaripah-ruzaini-syed-aris:9f147d62e09f",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Syaripah Ruzaini Syed Aris"
+          }
+        ],
+        "doi": "10.51200/lbibf.v23i1.5612",
+        "entity_id": "https://openalex.org/W4413962247",
+        "publication_year": "2025",
+        "title": "RESEARCH PROGRESS ON LEVERAGING BIG DATA ANALYTICS FOR DECISION MAKING: A BIBLIOMETRIC ANALYSIS",
+        "venues": [
+          {
+            "entity_id": "https://openalex.org/S4387286748",
+            "entity_type": "Venue",
+            "identifiers": {
+              "issn": [
+                "1675-7262",
+                "2600-7894"
+              ],
+              "issn_l": "1675-7262"
+            },
+            "name": "Labuan Bulletin of International Business and Finance (LBIBF)"
+          },
+          {
+            "entity_id": "venue:issn:2600-7894",
+            "entity_type": "Venue",
+            "identifiers": {
+              "issn": [
+                "2600-7894",
+                "1675-7262"
+              ]
+            },
+            "name": "Labuan Bulletin of International Business and Finance (LBIBF)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case:01ebfe154b03268aea0e839c",
+      "case_type": "unsupported_assertion",
+      "corrupted_assertion": {
+        "evidence": [],
+        "object_id": "https://ror.org/05bgf9v38",
+        "object_name": "Business Finland",
+        "predicate": "funded_by",
+        "subject_id": "https://openalex.org/W4400957963"
+      },
+      "evidence": [
+        {
+          "type": "no_supporting_source_record"
+        }
+      ],
+      "expected_repair": {
+        "action": "reject"
+      },
+      "split": "validation",
+      "work": {
+        "authors": [
+          {
+            "entity_id": "https://openalex.org/A5105019696",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Shreya Jadhav"
+          },
+          {
+            "entity_id": "researcher:crossref:shreya-jadhav:ddc8bc6e2c5e",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Shreya Jadhav"
+          }
+        ],
+        "doi": "10.22214/ijraset.2024.63708",
+        "entity_id": "https://openalex.org/W4400957963",
+        "publication_year": "2024",
+        "title": "Mentor Management System",
+        "venues": [
+          {
+            "entity_id": "https://openalex.org/S2764566388",
+            "entity_type": "Venue",
+            "identifiers": {
+              "issn": [
+                "2321-9653"
+              ],
+              "issn_l": "2321-9653"
+            },
+            "name": "International Journal for Research in Applied Science and Engineering Technology"
+          },
+          {
+            "entity_id": "venue:issn:2321-9653",
+            "entity_type": "Venue",
+            "identifiers": {
+              "issn": [
+                "2321-9653"
+              ]
+            },
+            "name": "International Journal for Research in Applied Science and Engineering Technology"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case:022efec8f6accb0e1912d5ed",
+      "case_type": "venue_date_conflict",
+      "corrupted_assertion": {
+        "literal_value": "2023",
+        "predicate": "publication_year",
+        "subject_id": "https://openalex.org/W3134111219"
+      },
+      "evidence": [
+        {
+          "type": "original_venue_date",
+          "venues": [
+            {
+              "entity_id": "https://openalex.org/S4363608463",
+              "entity_type": "Venue",
+              "identifiers": {},
+              "name": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+            },
+            {
+              "entity_id": "venue:name:proceedings-of-the-2021-acm-conference-on-fairness-accountability-and-transparency",
+              "entity_type": "Venue",
+              "identifiers": {},
+              "name": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency"
+            }
+          ],
+          "year": "2021"
+        }
+      ],
+      "expected_repair": {
+        "action": "replace",
+        "target_value": "2021"
+      },
+      "split": "validation",
+      "work": {
+        "authors": [
+          {
+            "entity_id": "https://openalex.org/A5045156755",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-7263-2061"
+            },
+            "name": "Alon Jacovi"
+          },
+          {
+            "entity_id": "https://openalex.org/A5087098432",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0009-0000-2502-9262"
+            },
+            "name": "Ana Marasović"
+          },
+          {
+            "entity_id": "https://openalex.org/A5028824146",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0003-4908-6063"
+            },
+            "name": "Tim Miller"
+          },
+          {
+            "entity_id": "https://openalex.org/A5028476919",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-6497-829X"
+            },
+            "name": "Yoav Goldberg"
+          },
+          {
+            "entity_id": "researcher:crossref:alon-jacovi:e437192c3b3e",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Alon Jacovi"
+          },
+          {
+            "entity_id": "researcher:crossref:ana-marasovi:e1878c0daea4",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Ana Marasović"
+          },
+          {
+            "entity_id": "researcher:crossref:tim-miller:5cd98c984127",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Tim Miller"
+          },
+          {
+            "entity_id": "researcher:crossref:yoav-goldberg:2989ff887e2b",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Yoav Goldberg"
+          }
+        ],
+        "doi": "10.1145/3442188.3445923",
+        "entity_id": "https://openalex.org/W3134111219",
+        "publication_year": "2021",
+        "title": "Formalizing Trust in Artificial Intelligence: Prerequisites, Causes and Goals of Human Trust in AI",
+        "venues": [
+          {
+            "entity_id": "https://openalex.org/S4363608463",
+            "entity_type": "Venue",
+            "identifiers": {},
+            "name": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+          },
+          {
+            "entity_id": "venue:name:proceedings-of-the-2021-acm-conference-on-fairness-accountability-and-transparency",
+            "entity_type": "Venue",
+            "identifiers": {},
+            "name": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case:003bdec6cbb98a20b5565ef2",
+      "case_type": "wrong_affiliation",
+      "corrupted_assertion": {
+        "object_id": "https://ror.org/05bgf9v38",
+        "object_name": "Business Finland",
+        "predicate": "affiliated_with",
+        "subject_id": "https://openalex.org/A5067079228"
+      },
+      "evidence": [
+        {
+          "institution": {
+            "entity_id": "https://ror.org/05ghs6f64",
+            "entity_type": "Institution",
+            "identifiers": {
+              "country_code": "CA",
+              "openalex": "https://openalex.org/I1292859797",
+              "ror": "https://ror.org/05ghs6f64",
+              "types": [
+                "funder",
+                "healthcare"
+              ]
+            },
+            "name": "Montreal Neurological Institute and Hospital"
+          },
+          "researcher": {
+            "entity_id": "https://openalex.org/A5067079228",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0003-2018-8760"
+            },
+            "name": "Samir Das"
+          },
+          "type": "original_affiliation"
+        }
+      ],
+      "expected_repair": {
+        "action": "replace",
+        "target_id": "https://ror.org/05ghs6f64"
+      },
+      "split": "train",
+      "work": {
+        "authors": [
+          {
+            "entity_id": "https://openalex.org/A5067079228",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0003-2018-8760"
+            },
+            "name": "Samir Das"
+          },
+          {
+            "entity_id": "https://openalex.org/A5089412970",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-9893-8448"
+            },
+            "name": "Christine Rogers"
+          },
+          {
+            "entity_id": "https://openalex.org/A5045429640",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0002-8816-4549"
+            },
+            "name": "Carolina Makowski"
+          },
+          {
+            "entity_id": "https://openalex.org/A5036239397",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "François Chouinard-Decorte"
+          },
+          {
+            "entity_id": "https://openalex.org/A5062368613",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0001-8652-6502"
+            },
+            "name": "Kathleen Klein"
+          },
+          {
+            "entity_id": "https://openalex.org/A5027553211",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Natacha Beck"
+          },
+          {
+            "entity_id": "https://openalex.org/A5110335374",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Pierre Rioux"
+          },
+          {
+            "entity_id": "https://openalex.org/A5068134371",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0000-0001-6980-8372"
+            },
+            "name": "Shawn T. Brown"
+          },
+          {
+            "entity_id": "https://openalex.org/A5027525641",
+            "entity_type": "Researcher",
+            "identifiers": {},
+            "name": "Zia Mohades"
+          },
+          {
+            "entity_id": "https://openalex.org/A5055618228",
+            "entity_type": "Researcher",
+            "identifiers": {
+              "orcid": "https://orcid.org/0009-0007-8951-7987"
+            },
+            "name": "Cole Zweber"
+          }
+        ],
+        "doi": "10.3389/fninf.2018.00091",
+        "entity_id": "https://openalex.org/W2904260762",
+        "publication_year": "2018",
+        "title": "Integration of “omics” Data and Phenotypic Data Within a Unified Extensible Multimodal Framework",
+        "venues": [
+          {
+            "entity_id": "https://openalex.org/S179816892",
+            "entity_type": "Venue",
+            "identifiers": {
+              "issn": [
+                "1662-5196"
+              ],
+              "issn_l": "1662-5196"
+            },
+            "name": "Frontiers in Neuroinformatics"
+          },
+          {
+            "entity_id": "venue:issn:1662-5196",
+            "entity_type": "Venue",
+            "identifiers": {
+              "issn": [
+                "1662-5196"
+              ]
+            },
+            "name": "Frontiers in Neuroinformatics"
+          }
+        ]
+      }
+    }
+  ]
+}
