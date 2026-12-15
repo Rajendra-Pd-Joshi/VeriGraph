@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.9: controlled-corruption benchmark v0.1.0 contains 600 labelled cases across six error types, split 390/107/103 into train/validation/test. Rule-only, LLM-only and hybrid repair baselines are next.
+Step 6.10: evaluation harness run on benchmark v0.1.0: rule-only exact repair 83.3%, hybrid 100% under clean synthetic evidence, with 33.3% human routing. This is a harness ceiling, not real-world accuracy. LangGraph repair agent and review interface are next.
 
 ## Local checks
 

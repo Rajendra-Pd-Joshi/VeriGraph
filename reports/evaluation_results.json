@@ -1,0 +1,52 @@
+{
+  "benchmark_version": "0.1.0",
+  "limitations": [
+    "Controlled corruption is easier than natural cross-source conflict.",
+    "Hybrid receives provenance evidence; rule-only does not.",
+    "LLM-only baseline is not included in this run."
+  ],
+  "methods": {
+    "hybrid": {
+      "action_accuracy": 1.0,
+      "by_split": {
+        "test": 1.0,
+        "train": 1.0,
+        "validation": 1.0
+      },
+      "by_type": {
+        "duplicate_researcher": 1.0,
+        "false_merge": 1.0,
+        "identifier_error": 1.0,
+        "unsupported_assertion": 1.0,
+        "venue_date_conflict": 1.0,
+        "wrong_affiliation": 1.0
+      },
+      "cases": 600,
+      "exact_repair_accuracy": 1.0,
+      "false_merge_error_rate": 0.0,
+      "human_routing_rate": 0.3333333333333333,
+      "unsupported_assertion_error_rate": 0.0
+    },
+    "rule_only": {
+      "action_accuracy": 0.8333333333333334,
+      "by_split": {
+        "test": 0.7864077669902912,
+        "train": 0.8205128205128205,
+        "validation": 0.9252336448598131
+      },
+      "by_type": {
+        "duplicate_researcher": 1.0,
+        "false_merge": 1.0,
+        "identifier_error": 1.0,
+        "unsupported_assertion": 1.0,
+        "venue_date_conflict": 1.0,
+        "wrong_affiliation": 0.0
+      },
+      "cases": 600,
+      "exact_repair_accuracy": 0.8333333333333334,
+      "false_merge_error_rate": 0.0,
+      "human_routing_rate": 0.16666666666666666,
+      "unsupported_assertion_error_rate": 0.0
+    }
+  }
+}
