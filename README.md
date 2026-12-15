@@ -35,7 +35,7 @@ Phase B is proposed direction until built and evaluated. No result is claimed wi
 
 ## Current status
 
-Step 6.7: graph version 0 contains 95,043 entities and 146,232 provenance-backed assertions from OpenAlex, Crossref and ROR, including 1,764 contested and 14,277 unknown assertions. Constraint-engine construction is next.
+Step 6.8: eight deterministic constraints produced a ranked queue of 1,362 violations; identifier-format, relationship-type and provenance constraints passed completely. Controlled-corruption benchmark construction is next.
 
 ## Local checks
 
