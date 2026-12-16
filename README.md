@@ -174,7 +174,7 @@ no natural-conflict accuracy claimed), and deterministic 384-dimension
 lexical-hash embeddings with leave-one-entity-out candidate-retrieval
 evaluation (silver labels; not a pretrained semantic model), and
 SQLite/PostgreSQL API backend parity with idempotent embedding
-population (live Docker/PostgreSQL still gated), and a 9-panel
+population (live Docker/PostgreSQL verified in CI with a fixture; full-graph migration gated), and a 9-panel
 evidence dashboard/report refresh carrying limitations with every number,
 related-work positioning, reproducibility checklist and final evidence
 audit. See [completion status](docs/COMPLETION_STATUS.md),

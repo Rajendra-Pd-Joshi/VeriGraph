@@ -48,8 +48,11 @@ artefacts, not recomputed in the browser.
 - [x] GitHub Pages rebuild verified after push (deployment #25; 96,696 entities / 161,595 assertions / 9 panels).
 - [x] `.github/workflows/ci.yml` added manually (commit 8e73641).
 - [x] GitHub Actions CI independently verified green (CI #1 8e73641 and CI #2 b18555d).
-- [ ] Live Docker/PostgreSQL migration, embedding population and
-      pgvector `/similar` verified.
+- [x] Live Docker/PostgreSQL/pgvector verified in GitHub Actions
+      CI #7 (3669940) with a small fixture: Compose up, /health,
+      extensions, HNSW index, /search and /similar.
+- [ ] Full-graph PostgreSQL migration --apply and embedding
+      population verified (needs local graph database).
 - [x] Live LLM baseline run under a securely supplied key and USD 2 budget cap (total key usage USD 0.0664).
 - [ ] Natural conflicts adjudicated by humans; agreement reported.
 - [x] Entity merge sample reviewed (54 flagged rows human-verified, 54/54 agreement); no merge applied without explicit batch approval.

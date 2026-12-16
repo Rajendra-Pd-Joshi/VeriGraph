@@ -79,11 +79,13 @@ the SQLite tables it adds:
 
 ## Limitations (honest status)
 
-- **Live Docker/PostgreSQL is still not verified in the build VM.**
-  Docker and `psql` were unavailable and no PostgreSQL DSN was present
-  during Step 6.31, so `docker compose up`, migration `--apply`,
-  embedding population and pgvector `/similar` remain externally gated.
-  Recorded status: `reports/deployment_parity_results.json`.
+- **Live Docker/PostgreSQL verified in GitHub Actions CI #7**
+  (commit `3669940`, 2026-12-16): Compose started PostgreSQL/pgvector
+  plus the API, `/health` passed, a small CI fixture was inserted, the
+  `vector`/`pg_trgm` extensions and HNSW index were checked, and
+  `/search` plus pgvector `/similar` succeeded. Full-graph migration
+  `--apply` and embedding population remain gated because raw snapshots
+  are not in Git.
 - **Parity tests are not deployment proof.** Fake-connection tests verify
   placeholder translation, JSONB shaping, `ILIKE`, read-only intent and
   upsert SQL; they do not prove schema initialisation, HNSW behaviour,

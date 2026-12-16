@@ -285,7 +285,7 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             f"{_num(deployment['embedding_plan']['rows'])} embedding rows dry-run",
             EVIDENCE_FILES["deployment_parity"],
             "mock-tested",
-            "Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM.",
+            "Fake-connection parity and dry-runs for full graph; live Compose/PostgreSQL/pgvector verified in GitHub Actions CI #7 with a small fixture, full-graph migration --apply still gated.",
         ),
         Claim(
             "llm-only-baseline",
@@ -304,13 +304,13 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
         Claim(
             "live-deployment",
             "Live Docker Compose / PostgreSQL deployment",
-            "not run",
+            "GitHub Actions CI #7 (3669940) live Compose run succeeded",
             "docs/DEPLOYMENT.md",
-            "not-run",
-            "Backend parity, migration dry-run, embedding population "
-            "code and Compose package are verified by tests/dry-runs; no "
-            "live `docker compose up`, migration `--apply`, embedding "
-            "population, or pgvector query has run yet.",
+            "verified",
+            "Live docker compose up, PostgreSQL/pgvector schema, HNSW index, "
+            "/health, /search and pgvector /similar verified in CI with a "
+            "small fixture; full-graph migration --apply and embedding "
+            "population remain gated because raw snapshots are not in Git.",
         ),
         Claim(
             "ci-on-github",

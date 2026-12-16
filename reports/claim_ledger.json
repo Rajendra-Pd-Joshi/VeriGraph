@@ -140,7 +140,7 @@
       "claim": "SQLite/PostgreSQL API backend parity and embedding population code",
       "claim_id": "postgres-api-parity",
       "evidence": "reports/deployment_parity_results.json",
-      "limitation": "Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM.",
+      "limitation": "Fake-connection parity and dry-runs for full graph; live Compose/PostgreSQL/pgvector verified in GitHub Actions CI #7 with a small fixture, full-graph migration --apply still gated.",
       "status": "mock-tested",
       "value": "266,965 migration rows dry-run; 32,128 embedding rows dry-run"
     },
@@ -156,9 +156,9 @@
       "claim": "Live Docker Compose / PostgreSQL deployment",
       "claim_id": "live-deployment",
       "evidence": "docs/DEPLOYMENT.md",
-      "limitation": "Backend parity, migration dry-run, embedding population code and Compose package are verified by tests/dry-runs; no live `docker compose up`, migration `--apply`, embedding population, or pgvector query has run yet.",
-      "status": "not-run",
-      "value": "not run"
+      "limitation": "Live docker compose up, PostgreSQL/pgvector schema, HNSW index, /health, /search and pgvector /similar verified in CI with a small fixture; full-graph migration --apply and embedding population remain gated because raw snapshots are not in Git.",
+      "status": "verified",
+      "value": "GitHub Actions CI #7 (3669940) live Compose run succeeded"
     },
     {
       "claim": "GitHub Actions CI run",

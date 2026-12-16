@@ -9,7 +9,7 @@ fully complete under every Step 5 acceptance criterion until the gates
 below close. Do not round this up to live, adjudicated, or real-world
 validated.
 
-Claim ledger status counts: live-synthetic 1, mock-tested 1, not-run 1, partially-adjudicated 1, silver-labelled 1, synthetic-ceiling 5, synthetic-stress 2, unlabelled 1, verified 8. LLM spend: USD 0.06641025.
+Claim ledger status counts: live-synthetic 1, mock-tested 1, partially-adjudicated 1, silver-labelled 1, synthetic-ceiling 5, synthetic-stress 2, unlabelled 1, verified 9. LLM spend: USD 0.06641025.
 
 ## Done and verified locally
 
@@ -42,7 +42,7 @@ Claim ledger status counts: live-synthetic 1, mock-tested 1, not-run 1, partiall
 - **verified-in-synthetic-workflow** — Ambiguous repairs cannot bypass human review. LangGraph interrupt/resume and reliability abstention route ambiguous/misleading cases; combined corruption is fully routed.
 - **partial** — Baselines and ablations share an evaluation harness. Rule, hybrid, ML, ablation, stress and reliability methods share recorded harnesses; live LLM-only baseline is recorded on the synthetic test split.
 - **verified** — Headline metrics include version, split, method and uncertainty/status. Claim ledger and technical report attach evidence, status and limitation to every headline claim.
-- **partial** — Public deployment works without private credentials for read-only exploration. Static GitHub Pages demo is public, refreshed demo verified (96,696 entities / 161,595 assertions / 9 panels), CI verified green; live Docker/PostgreSQL API remains gated.
+- **partial** — Public deployment works without private credentials for read-only exploration. Static GitHub Pages demo is public, refreshed demo verified (96,696 entities / 161,595 assertions / 9 panels), CI verified green; live Docker/PostgreSQL API verified in GitHub Actions CI #7 with a small fixture; full-graph migration remains gated.
 - **verified** — README explains problem, architecture, data, method, results, limitations and contribution. README plus technical report, related work, reproducibility and completion-status documents.
 - **verified-by-ledger-rule** — No CV/motivation metric without a recorded run. Safe wording below quotes only ledger claims with status/limitation.
 
@@ -50,7 +50,7 @@ Claim ledger status counts: live-synthetic 1, mock-tested 1, not-run 1, partiall
 
 - **Natural-conflict adjudication** (partially-adjudicated): Continue adjudication batches and add a second adjudicator for kappa; currently 124/390 labelled (31.8%), AI-assisted batches.
 - **Entity merge review** (review-gated): 100-proposal stratified sample audited; 54 flagged rows human-verified with 54/54 agreement. Remaining proposals and sampled-out rows are unverified; explicit batch approval is still required before applying any merge.
-- **Live Docker/PostgreSQL/pgvector** (not-run): Run Compose, migration --apply, embedding population and /similar on a Docker/PostgreSQL host.
+- **Full-graph PostgreSQL migration** (gated): Live Compose/PostgreSQL/pgvector verified in CI #7 with a fixture; migration --apply and embedding population for the full graph still need the local graph database.
 
 ## Safe CV / motivation wording
 
@@ -66,4 +66,4 @@ Claim ledger status counts: live-synthetic 1, mock-tested 1, not-run 1, partiall
 - Hallucination reduced in live models, or cost/latency optimised beyond the recorded run.
 - Natural-conflict accuracy, adjudicated quality, or applied entity merges.
 - Pretrained semantic embeddings or full-graph retrieval recall.
-- Live Docker/PostgreSQL deployment verified.
+- Full-graph Docker/PostgreSQL migration verified (only CI fixture scope is verified).

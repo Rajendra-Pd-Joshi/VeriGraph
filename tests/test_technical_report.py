@@ -49,7 +49,7 @@ class ClaimLedgerTests(unittest.TestCase):
 
     def test_unproven_claims_are_not_run_or_unlabelled(self):
         self.assertEqual(self.by_id["llm-only-baseline"].status, "live-synthetic", "partially-adjudicated")
-        self.assertEqual(self.by_id["live-deployment"].status, "not-run")
+        self.assertEqual(self.by_id["live-deployment"].status, "verified")
         self.assertEqual(self.by_id["ci-on-github"].status, "verified")
         self.assertEqual(self.by_id["natural-conflicts"].status, "partially-adjudicated")
         self.assertEqual(self.by_id["hybrid-repair"].status, "synthetic-ceiling")
