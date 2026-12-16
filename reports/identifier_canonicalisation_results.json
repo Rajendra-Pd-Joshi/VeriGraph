@@ -1,0 +1,297 @@
+{
+  "by_constraint": {
+    "C2": 882,
+    "C3": 8,
+    "C5": 13,
+    "C7": 403,
+    "C8": 56,
+    "C9": 36
+  },
+  "by_severity": {
+    "high": 918,
+    "low": 56,
+    "medium": 424
+  },
+  "constraints": 9,
+  "identifier_canonicalisation": {
+    "collision_groups": 3,
+    "collisions": [
+      {
+        "canonical": "10.1038/s42256-019-0055-y",
+        "entity_ids": [
+          "work:doi:10.1038/s42256-019-0055-y",
+          "work:doi:10.1038/s42256‐019‐0055‐y"
+        ],
+        "kind": "doi",
+        "raw_spellings": [
+          "10.1038/s42256-019-0055-y",
+          "10.1038/s42256‐019‐0055‐y"
+        ]
+      },
+      {
+        "canonical": "10.1038/s42256-019-0088-2",
+        "entity_ids": [
+          "work:doi:10.1038/s42256-019-0088-2",
+          "work:doi:10.1038/s42256‐019‐0088‐2"
+        ],
+        "kind": "doi",
+        "raw_spellings": [
+          "10.1038/s42256-019-0088-2",
+          "10.1038/s42256‐019‐0088‐2"
+        ]
+      },
+      {
+        "canonical": "10.1186/s40965-019-0064-0",
+        "entity_ids": [
+          "work:doi:10.1186/s40965-019-0064-0",
+          "work:doi:10.1186/s40965‐019‐0064‐0"
+        ],
+        "kind": "doi",
+        "raw_spellings": [
+          "10.1186/s40965-019-0064-0",
+          "10.1186/s40965‐019‐0064‐0"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "canonical": "10.5194/isprs-annals-iv-4-w8-27-2019",
+        "entity_id": "work:doi:10.5194/isprs‐annals‐iv‐4‐w8‐27‐2019",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.5194/isprs‐annals‐iv‐4‐w8‐27‐2019"
+      },
+      {
+        "canonical": "10.5194/isprs-annals-iv-4-w8-35-2019",
+        "entity_id": "work:doi:10.5194/isprs‐annals‐iv‐4‐w8‐35‐2019",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.5194/isprs‐annals‐iv‐4‐w8‐35‐2019"
+      },
+      {
+        "canonical": "10.5194/isprsarchives-xl-7-w1-5-2013",
+        "entity_id": "work:doi:10.5194/isprsarchives‐xl‐7‐w1‐5‐2013",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.5194/isprsarchives‐xl‐7‐w1‐5‐2013"
+      },
+      {
+        "canonical": "10.5194/isprs-archives-xliv-4-w1-2020-33-2020",
+        "entity_id": "work:doi:10.5194/isprs‐archives‐xliv‐4‐w1‐2020‐33‐2020",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.5194/isprs‐archives‐xliv‐4‐w1‐2020‐33‐2020"
+      },
+      {
+        "canonical": "10.1111/j.1467-9671.2010.01203.x",
+        "entity_id": "work:doi:10.1111/j.1467‐9671.2010.01203.x",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.1111/j.1467‐9671.2010.01203.x"
+      },
+      {
+        "canonical": "10.1007/s00799-016-0192-4",
+        "entity_id": "work:doi:10.1007/s00799‐016‐0192‐4",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.1007/s00799‐016‐0192‐4"
+      },
+      {
+        "canonical": "10.1186/s40965-019-0065-z",
+        "entity_id": "work:doi:10.1186/s40965‐019‐0065‐z",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.1186/s40965‐019‐0065‐z"
+      },
+      {
+        "canonical": "10.1186/s40965-018-0057-4",
+        "entity_id": "work:doi:10.1186/s40965‐018‐0057‐4",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.1186/s40965‐018‐0057‐4"
+      },
+      {
+        "canonical": "10.4028/www.scientific.net/amm.773-774.933",
+        "entity_id": "work:doi:10.4028/www.scientific.net/amm.773‐774.933",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.4028/www.scientific.net/amm.773‐774.933"
+      },
+      {
+        "canonical": "10.1186/s40965-018-0043-x",
+        "entity_id": "work:doi:10.1186/s40965‐018‐0043‐x",
+        "issues": [
+          "unicode_dash",
+          "noncanonical_form"
+        ],
+        "kind": "doi",
+        "raw": "10.1186/s40965‐018‐0043‐x"
+      }
+    ],
+    "issues": {
+      "malformed": 2,
+      "noncanonical_form": 31,
+      "unicode_dash": 31
+    },
+    "values_checked": 48334,
+    "values_checked_by_kind": {
+      "doi": 22219,
+      "issn": 1336,
+      "issn_l": 479,
+      "openalex": 2047,
+      "orcid": 5347,
+      "ror": 15253,
+      "wikidata": 1653
+    }
+  },
+  "top_violations": [
+    {
+      "assertion_ids": [
+        "assertion:d3c31d6b65e659b45147c0ed417c1a58",
+        "assertion:89aa1c9c3f5eb7d6c5e62e7f69310e43"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4366262984",
+      "violation_id": "violation:000959b2f6b258cedc28c780f5eeaddb"
+    },
+    {
+      "assertion_ids": [
+        "assertion:fd541c2ffd7e510b6836d52652e7e68c",
+        "assertion:5aa3d3368b46a2657297a07fdb2080a3"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting publication_year values: ['2023', '2024']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4386535193",
+      "violation_id": "violation:002ce40dedae029bcf56862c5a55c5e8"
+    },
+    {
+      "assertion_ids": [
+        "assertion:e942b0deb1c5226ec52e0222006fc797",
+        "assertion:d9dc5830d6d0071951f71df763345f26"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['conference-paper', 'proceedings-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4407977755",
+      "violation_id": "violation:003555c0cca91dff176f9b0f65f2ea1a"
+    },
+    {
+      "assertion_ids": [
+        "assertion:1f187d256b1204c074d52c8f9c5cb40e",
+        "assertion:96085b2fe6447420ca66972d94470898"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4401009855",
+      "violation_id": "violation:005845df8a8d0c5c89a1b33911b4908d"
+    },
+    {
+      "assertion_ids": [
+        "assertion:85e321db1f7f80a2be4fbbe1fb98f214",
+        "assertion:93ed8c3bbb16570ac8fedd030e0ad708"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4412081803",
+      "violation_id": "violation:00996e0af17082be05c2593424f0c75a"
+    },
+    {
+      "assertion_ids": [
+        "assertion:fe36307403d9bbb88f42b0bad8108463",
+        "assertion:6c9735021c66396ef66f82fb87eec0f1"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W2970986120",
+      "violation_id": "violation:0127bdea55a209e56c99de066a27fae3"
+    },
+    {
+      "assertion_ids": [
+        "assertion:9c9386a581b09573e77ad39177625792",
+        "assertion:4a20fe562e615542f81a73af99fe6fa5"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4411443582",
+      "violation_id": "violation:015395e3ab94e9b30702564af83074d6"
+    },
+    {
+      "assertion_ids": [
+        "assertion:edf531f8d511fadb9e016a88a9192a8c",
+        "assertion:85e02dc4080e016cc415bcc907007265"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W4285496395",
+      "violation_id": "violation:019545669ea1fadd76890d4c988d24fb"
+    },
+    {
+      "assertion_ids": [
+        "assertion:cf47a7d75393b69966bc611a3fe3b93e",
+        "assertion:f8133c4f2cbde15582c7bcd797625039"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting publication_year values: ['2019', '2021']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W2903736371",
+      "violation_id": "violation:019557a54fb3dace3cb02b9a6064a328"
+    },
+    {
+      "assertion_ids": [
+        "assertion:91a0a7234de17e0f30df3ef467ffedcc",
+        "assertion:60fdbe3c45f4ab262ebd47f2618ecf13"
+      ],
+      "constraint_id": "C2",
+      "explanation": "Conflicting work_type values: ['article', 'journal-article']",
+      "score": 81.0,
+      "severity": "high",
+      "subject_id": "https://openalex.org/W2899547993",
+      "violation_id": "violation:01cd6df9308607177f3cbfe553a9b49c"
+    }
+  ],
+  "violations": 1398
+}
