@@ -1,0 +1,346 @@
+{
+  "ablations": {
+    "status_blind_band_agreement": 1.0,
+    "uniform_weights_band_agreement": 1.0
+  },
+  "accuracy_claimable": false,
+  "adjudication": {
+    "cases": 390,
+    "errors": [],
+    "labelled_fraction": 0.0,
+    "labels": {
+      "unlabelled": 390
+    },
+    "valid": true
+  },
+  "cases": 390,
+  "downstream_qa": {
+    "contested_large_margin_not_settled": 0,
+    "contested_leader_tied": 0,
+    "contested_mean_margin": 0.0056,
+    "contested_questions": 281,
+    "contested_ranked_coverage": 1.0,
+    "note": "reliability_aware behaviour/exact match provenance_aware by construction; gold derives from assertion statuses, so this measures answering behaviour and ranking coverage, not factual accuracy. Contested values are ranked, never settled.",
+    "strategies": {
+      "naive_first": {
+        "behaviour_accuracy": 0.7689,
+        "exact_accuracy": 0.7689,
+        "questions": 2081,
+        "unsupported_claim_rate": 0.401
+      },
+      "provenance_aware": {
+        "behaviour_accuracy": 1.0,
+        "exact_accuracy": 1.0,
+        "questions": 2081,
+        "unsupported_claim_rate": 0.0
+      },
+      "reliability_aware": {
+        "behaviour_accuracy": 1.0,
+        "exact_accuracy": 1.0,
+        "questions": 2081,
+        "unsupported_claim_rate": 0.0
+      }
+    },
+    "unknown_questions": 200,
+    "unknown_with_ranked_candidates": 200
+  },
+  "empirical_source_profile": {
+    "crossref": {
+      "active": 31470,
+      "contested": 882,
+      "reliability": {
+        "agreements": 31470,
+        "disagreements": 882,
+        "observations": 32352,
+        "posterior_mean": 0.9726789467177649,
+        "wilson_lower_95": 0.97090593354257
+      },
+      "total": 34236,
+      "unknown": 1884
+    },
+    "openalex": {
+      "active": 80179,
+      "contested": 882,
+      "reliability": {
+        "agreements": 80179,
+        "disagreements": 882,
+        "observations": 81061,
+        "posterior_mean": 0.9890951705421576,
+        "wilson_lower_95": 0.9883815952167767
+      },
+      "total": 81061
+    },
+    "ror": {
+      "active": 18542,
+      "reliability": {
+        "agreements": 18542,
+        "disagreements": 0,
+        "observations": 18542,
+        "posterior_mean": 0.9998921600345088,
+        "wilson_lower_95": 0.9997928592251106
+      },
+      "total": 30935,
+      "unknown": 12393
+    },
+    "wikidata": {
+      "active": 15363,
+      "reliability": {
+        "agreements": 15363,
+        "disagreements": 0,
+        "observations": 15363,
+        "posterior_mean": 0.9998698509793714,
+        "wilson_lower_95": 0.9997500071843002
+      },
+      "total": 15363
+    }
+  },
+  "evaluation": "verigraph-reliability-triage",
+  "leave_one_source_out": {
+    "band_flip_rate": 0.9021,
+    "by_category": {
+      "affiliation_unresolved": {
+        "band_flip_rate": 0.0833,
+        "band_flips": 5,
+        "leader_flip_rate": 1.0,
+        "leader_flips": 60,
+        "trials": 60
+      },
+      "institution_inception_conflict": {
+        "band_flip_rate": 0.9833,
+        "band_flips": 118,
+        "leader_flip_rate": 0.5,
+        "leader_flips": 60,
+        "trials": 120
+      },
+      "institution_name_variant": {
+        "band_flip_rate": 1.0,
+        "band_flips": 120,
+        "leader_flip_rate": 0.5,
+        "leader_flips": 60,
+        "trials": 120
+      },
+      "publication_year_conflict": {
+        "band_flip_rate": 1.0,
+        "band_flips": 76,
+        "leader_flip_rate": 0.5,
+        "leader_flips": 38,
+        "trials": 76
+      },
+      "title_variant": {
+        "band_flip_rate": 1.0,
+        "band_flips": 86,
+        "leader_flip_rate": 0.5,
+        "leader_flips": 43,
+        "trials": 86
+      },
+      "work_type_taxonomy": {
+        "band_flip_rate": 1.0,
+        "band_flips": 120,
+        "leader_flip_rate": 0.5,
+        "leader_flips": 60,
+        "trials": 120
+      }
+    },
+    "excluded_categories": [
+      "citation_temporal_anomaly",
+      "inactive_institution_affiliation"
+    ],
+    "leader_flip_rate": 0.5515,
+    "trials": 582
+  },
+  "limitations": [
+    "0/390 natural-conflict cases are labelled, so no triage accuracy is claimed; bands order adjudication, they do not replace it.",
+    "Benign-variant candidates are heuristic triage features (taxonomy pairs, normalised titles, one-year deltas), not both_acceptable labels.",
+    "Source weights are shrunk disagreement-exposure posteriors, not error rates; ROR/Wikidata have almost no contested comparison surface.",
+    "Support scores assume distinct sources corroborate; sources can share upstream errors, and most natural conflicts have one source per value, so corroborated leaders are rare by construction.",
+    "Affiliation ranking uses candidate-name similarity only where candidates are named; unnamed stub candidates score zero similarity.",
+    "Downstream QA gold derives from assertion statuses; reliability-aware ranking coverage is not factual accuracy."
+  ],
+  "policy": {
+    "affiliation_leader_margin": 0.15,
+    "affiliation_leader_similarity": 0.9,
+    "leader_margin": 0.2,
+    "leader_support": 0.85,
+    "source_weights": {
+      "crossref": 0.8891,
+      "openalex": 0.8956,
+      "ror": 0.9,
+      "wikidata": 0.8999
+    },
+    "status_factors": {
+      "active": 1.0,
+      "contested": 0.85,
+      "unknown": 0.6
+    },
+    "uniform_weight": 0.6,
+    "weight_cap": 0.9
+  },
+  "triage": {
+    "bands": {
+      "balanced_conflict": 165,
+      "benign_variant_candidate": 113,
+      "corroborated_leader": 1,
+      "insufficient_corroboration": 55,
+      "needs_external_evidence": 56
+    },
+    "by_category": {
+      "affiliation_unresolved": {
+        "balanced_conflict": 4,
+        "corroborated_leader": 1,
+        "insufficient_corroboration": 55
+      },
+      "citation_temporal_anomaly": {
+        "benign_variant_candidate": 13
+      },
+      "inactive_institution_affiliation": {
+        "needs_external_evidence": 56
+      },
+      "institution_inception_conflict": {
+        "balanced_conflict": 54,
+        "benign_variant_candidate": 6
+      },
+      "institution_name_variant": {
+        "balanced_conflict": 54,
+        "benign_variant_candidate": 6
+      },
+      "publication_year_conflict": {
+        "balanced_conflict": 7,
+        "benign_variant_candidate": 31
+      },
+      "title_variant": {
+        "balanced_conflict": 16,
+        "benign_variant_candidate": 27
+      },
+      "work_type_taxonomy": {
+        "balanced_conflict": 30,
+        "benign_variant_candidate": 30
+      }
+    },
+    "cases": 390,
+    "mean_entropy": 0.8216,
+    "mean_margin": 0.0096,
+    "queue_head": [
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:00f641566e8c29b755e78a0e",
+        "category": "publication_year_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:02f7fa4f9466995511ef13bc",
+        "category": "institution_inception_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:0758a25d6196ba990209ddca",
+        "category": "title_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:092052ca5873380e4126cb12",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:0b2df044fe55aef6853caf11",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:0e698bb72c4ca5379f7ad138",
+        "category": "work_type_taxonomy",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:0f154241d33d203c4c3cdde4",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:0f883f2179d05c5039f79c97",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:0ff6fe552519dee2a82e37a7",
+        "category": "institution_inception_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:101657f5d26cefc7ad1ec2b1",
+        "category": "institution_inception_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:10fadfbb03de93c2df2c502f",
+        "category": "work_type_taxonomy",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:13b79018197dfa1fde6d5f50",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:1665095aeb7d44ab94b9edac",
+        "category": "institution_inception_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:16ed9f889794227fb02378a6",
+        "category": "institution_inception_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:17231b455050c31e69d4ac9f",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:176e870e433b486c5155882e",
+        "category": "institution_inception_conflict",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:17a0e3870bce611b18639b32",
+        "category": "work_type_taxonomy",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:19f51946c77e8286a0919c92",
+        "category": "work_type_taxonomy",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:1e5f65e2c9fce0c929f29a23",
+        "category": "work_type_taxonomy",
+        "priority": 0.9
+      },
+      {
+        "band": "balanced_conflict",
+        "case_id": "natural:1f2dddaca0d20576d8b0e1c5",
+        "category": "institution_name_variant",
+        "priority": 0.9
+      }
+    ]
+  },
+  "version": "0.1.0"
+}

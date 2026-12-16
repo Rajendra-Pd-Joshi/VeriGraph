@@ -56,6 +56,7 @@ and limitation in the [claim ledger](reports/claim_ledger.json).
 | Stress ablations | ambiguous context 100.0% hybrid vs 0.0% rule-only; misleading evidence 7.8% hybrid vs 66.7% rule-only | synthetic stress test |
 | Reliability-aware repair (Step 6.28) | misleading evidence 66.7% exact, 100% human-routed, 0 auto-applied (hybrid: 7.8%, 84.3% auto harmful); clean 100.0% at unchanged 33.3% routing | synthetic stress test |
 | Natural-conflict benchmark | 390 cases from a 2,098-case pool | unlabelled |
+| Reliability triage (Step 6.29) | 390 cases banded for adjudication: 165 balanced, 113 benign-variant candidates, 56 needs external evidence, 55 insufficient corroboration, 1 suggested leader; contested QA values ranked, never settled | unlabelled, no accuracy claimed |
 | Status-blind downstream consumer | 40.1% unsupported-claim rate over 2,081 questions | verified behaviour |
 | RDF export | 1,521,787 triples, 0 SHACL violations | verified |
 | Entity-resolution audit | 1,544 duplicate components: 1,403 merge proposals, 122 variant-name groups, 19 contested identities | verified inventory, unreviewed proposals |
@@ -130,6 +131,7 @@ Optional live paths need credentials supplied through the environment
 - [ML baseline](docs/ML_BASELINE.md) ·
   [Ablations and stress evaluation](docs/ABLATIONS.md) ·
   [Source reliability and corroboration](docs/RELIABILITY.md) ·
+  [Reliability triage](docs/RELIABILITY_TRIAGE.md) ·
   [Downstream QA](docs/DOWNSTREAM_QA.md) ·
   [RDF/SHACL](docs/RDF_SHACL.md) ·
   [Explorer](docs/EXPLORER.md) ·
@@ -142,7 +144,7 @@ Optional live paths need credentials supplied through the environment
 
 ## Status
 
-Steps 6.1–6.28 built step by step: cohort snapshots, assertion store,
+Steps 6.1–6.29 built step by step: cohort snapshots, assertion store,
 constraints, controlled-corruption benchmark, rule/hybrid repair,
 LangGraph workflow with human interrupt/resume, public demo, Wikidata
 expansion, OpenRouter gateway, natural-conflict benchmark, ML baseline
@@ -157,4 +159,7 @@ violations on a graph copy: 31 Unicode-dash DOIs, 2 malformed, 3
 collision groups; canonical store untouched), and component
 ablations with statistical analysis and stress scenarios (ambiguous
 context, evidence dropout, misleading evidence), and source-reliability
-scoring with cross-channel corroboration and conflict-aware abstention.
+scoring with cross-channel corroboration and conflict-aware abstention,
+and reliability triage of the unlabelled natural conflicts plus
+support-ranked downstream QA (contested values ranked, never settled;
+no natural-conflict accuracy claimed).
