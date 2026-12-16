@@ -32,7 +32,7 @@
     },
     {
       "criterion": "Public deployment works without private credentials for read-only exploration",
-      "evidence": "Static GitHub Pages demo is public and Steps 6.30-6.33 are pushed; refreshed-demo verification and live Docker/PostgreSQL API remain gated.",
+      "evidence": "Static GitHub Pages demo is public, refreshed demo verified (96,696 entities / 161,595 assertions / 9 panels), CI verified green; live Docker/PostgreSQL API remains gated.",
       "status": "partial"
     },
     {
@@ -48,7 +48,6 @@
   ],
   "audit": "verigraph-final-evidence-audit",
   "claim_status_counts": {
-    "externally-gated": 1,
     "live-synthetic": 1,
     "mock-tested": 1,
     "not-run": 1,
@@ -57,7 +56,7 @@
     "synthetic-ceiling": 5,
     "synthetic-stress": 2,
     "unlabelled": 1,
-    "verified": 7
+    "verified": 8
   },
   "claims": [
     {
@@ -203,22 +202,12 @@
     {
       "claim_id": "ci-on-github",
       "evidence": "docs/CI_REPRODUCIBILITY.md",
-      "limitation": "Every CI command passes locally and the workflow is now on GitHub main; the first Actions run result still needs independent verification before CI is claimed green.",
-      "status": "externally-gated",
-      "value": "workflow added manually (commit 8e73641); run result unverified"
+      "limitation": "GitHub Actions runs verified green on 2026-12-16; Pages deployment #25 also succeeded with the refreshed 9-panel demo.",
+      "status": "verified",
+      "value": "CI #1 (8e73641) and CI #2 (b18555d) completed successfully"
     }
   ],
   "external_gates": [
-    {
-      "gate": "GitHub Actions CI",
-      "next_action": "Workflow added manually at commit 8e73641; verify the first Actions run result before claiming CI green.",
-      "status": "externally-gated"
-    },
-    {
-      "gate": "GitHub Pages refresh",
-      "next_action": "Independently verify the refreshed 9-panel demo and headline stats on GitHub Pages.",
-      "status": "externally-gated"
-    },
     {
       "gate": "Natural-conflict adjudication",
       "next_action": "Continue adjudication batches and add a second adjudicator for kappa; currently 124/390 labelled (31.8%), AI-assisted batches.",
@@ -248,7 +237,7 @@
     "Hallucination reduced in live models, or cost/latency optimised beyond the recorded run.",
     "Natural-conflict accuracy, adjudicated quality, or applied entity merges.",
     "Pretrained semantic embeddings or full-graph retrieval recall.",
-    "Live Docker/PostgreSQL deployment or GitHub CI verified."
+    "Live Docker/PostgreSQL deployment verified."
   ],
   "verdict": "complete except named external gates",
   "version": "0.1.0"

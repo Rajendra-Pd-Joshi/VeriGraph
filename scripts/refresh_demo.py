@@ -36,7 +36,7 @@ def main() -> int:
         "dashboard_panels": [p["id"] for p in explorer["dashboard"]["panels"]],
         "limitations": [
             "Headline repair metrics are synthetic-benchmark results, not real-world accuracy.",
-            "Natural conflicts remain unlabelled; live LLM and live PostgreSQL are not-run.",
+            "Natural conflicts are 124/390 labelled (AI-assisted); live LLM-only baseline recorded at 48.5% test exact; live PostgreSQL remains not-run.",
         ],
     }
     text = json.dumps(demo, indent=1, sort_keys=True, ensure_ascii=False) + "\n"

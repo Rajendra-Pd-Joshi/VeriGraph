@@ -248,7 +248,7 @@ copy: `reports/claim_ledger.json`.
 | `postgres-api-parity` | 266,965 migration rows dry-run; 32,128 embedding rows dry-run | mock-tested | `reports/deployment_parity_results.json` | Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM. |
 | `llm-only-baseline` | 48.5% exact, 55.3% human-routed, test split (103 cases), USD 0.0200 | live-synthetic | `reports/llm_evaluation_results.json` | Live openai/gpt-4o-mini via OpenRouter at temperature 0 on the controlled-corruption test split; synthetic benchmark, not real-world accuracy. Prompt/retry v2 after a 33.0% v1 pilot; false-merge and wrong-affiliation remain weak. |
 | `live-deployment` | not run | not-run | `docs/DEPLOYMENT.md` | Backend parity, migration dry-run, embedding population code and Compose package are verified by tests/dry-runs; no live `docker compose up`, migration `--apply`, embedding population, or pgvector query has run yet. |
-| `ci-on-github` | workflow added manually (commit 8e73641); run result unverified | externally-gated | `docs/CI_REPRODUCIBILITY.md` | Every CI command passes locally and the workflow is now on GitHub main; the first Actions run result still needs independent verification before CI is claimed green. |
+| `ci-on-github` | CI #1 (8e73641) and CI #2 (b18555d) completed successfully | verified | `docs/CI_REPRODUCIBILITY.md` | GitHub Actions runs verified green on 2026-12-16; Pages deployment #25 also succeeded with the refreshed 9-panel demo. |
 
 ## 9. Safe wording
 

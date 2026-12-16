@@ -53,7 +53,7 @@ grounds generation in retrieved evidence (Lewis et al., 2020). VeriGraph
 uses LangGraph for explicit state, conditional routing, checkpointing
 and human interrupt/resume rather than free-form autonomous writing.
 Guardrails and deterministic validators constrain the agent, but the
-live LLM-only comparison has not run; therefore no claim is made that
+live LLM-only baseline trails rule/hybrid repair on the synthetic test split; no claim is made that
 the hybrid beats an LLM, that provenance reduces hallucination in live
 models, or that model choice/cost trade-offs are known.
 

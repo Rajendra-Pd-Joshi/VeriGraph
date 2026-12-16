@@ -45,9 +45,9 @@ artefacts, not recomputed in the browser.
 - [x] README, related work, deployment, embeddings and completion
       status document limitations and gates.
 - [x] Step 6.30–6.33 commits approved and pushed in order.
-- [ ] GitHub Pages rebuild verified after push.
+- [x] GitHub Pages rebuild verified after push (deployment #25; 96,696 entities / 161,595 assertions / 9 panels).
 - [x] `.github/workflows/ci.yml` added manually (commit 8e73641).
-- [ ] First GitHub Actions run independently verified green.
+- [x] GitHub Actions CI independently verified green (CI #1 8e73641 and CI #2 b18555d).
 - [ ] Live Docker/PostgreSQL migration, embedding population and
       pgvector `/similar` verified.
 - [x] Live LLM baseline run under a securely supplied key and USD 2 budget cap (total key usage USD 0.0664).

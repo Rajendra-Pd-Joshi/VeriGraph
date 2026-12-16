@@ -52,7 +52,7 @@ def build_audit() -> dict:
              "evidence": "Claim ledger and technical report attach evidence, status and limitation to every headline claim."},
             {"criterion": "Public deployment works without private credentials for read-only exploration",
              "status": "partial",
-             "evidence": "Static GitHub Pages demo is public and Steps 6.30-6.33 are pushed; refreshed-demo verification and live Docker/PostgreSQL API remain gated."},
+             "evidence": "Static GitHub Pages demo is public, refreshed demo verified (96,696 entities / 161,595 assertions / 9 panels), CI verified green; live Docker/PostgreSQL API remains gated."},
             {"criterion": "README explains problem, architecture, data, method, results, limitations and contribution",
              "status": "verified",
              "evidence": "README plus technical report, related work, reproducibility and completion-status documents."},
@@ -61,10 +61,6 @@ def build_audit() -> dict:
              "evidence": "Safe wording below quotes only ledger claims with status/limitation."},
         ],
         "external_gates": [
-            {"gate": "GitHub Actions CI", "status": "externally-gated",
-             "next_action": "Workflow added manually at commit 8e73641; verify the first Actions run result before claiming CI green."},
-            {"gate": "GitHub Pages refresh", "status": "externally-gated",
-             "next_action": "Independently verify the refreshed 9-panel demo and headline stats on GitHub Pages."},
             {"gate": "Natural-conflict adjudication", "status": "partially-adjudicated",
              "next_action": f"Continue adjudication batches and add a second adjudicator for kappa; currently {adjudication['final_labelled']}/390 labelled ({adjudication['labelled_fraction']:.1%}), AI-assisted batches."},
             {"gate": "Entity merge review", "status": "review-gated",
@@ -85,7 +81,7 @@ def build_audit() -> dict:
             "Hallucination reduced in live models, or cost/latency optimised beyond the recorded run.",
             "Natural-conflict accuracy, adjudicated quality, or applied entity merges.",
             "Pretrained semantic embeddings or full-graph retrieval recall.",
-            "Live Docker/PostgreSQL deployment or GitHub CI verified.",
+            "Live Docker/PostgreSQL deployment verified.",
         ],
     }
 

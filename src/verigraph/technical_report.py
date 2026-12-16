@@ -315,12 +315,11 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
         Claim(
             "ci-on-github",
             "GitHub Actions CI run",
-            "workflow added manually (commit 8e73641); run result unverified",
+            "CI #1 (8e73641) and CI #2 (b18555d) completed successfully",
             "docs/CI_REPRODUCIBILITY.md",
-            "externally-gated",
-            "Every CI command passes locally and the workflow is now on "
-            "GitHub main; the first Actions run result still needs "
-            "independent verification before CI is claimed green.",
+            "verified",
+            "GitHub Actions runs verified green on 2026-12-16; Pages "
+            "deployment #25 also succeeded with the refreshed 9-panel demo.",
         ),
     ]
     ids = [claim.claim_id for claim in claims]

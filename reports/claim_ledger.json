@@ -164,9 +164,9 @@
       "claim": "GitHub Actions CI run",
       "claim_id": "ci-on-github",
       "evidence": "docs/CI_REPRODUCIBILITY.md",
-      "limitation": "Every CI command passes locally and the workflow is now on GitHub main; the first Actions run result still needs independent verification before CI is claimed green.",
-      "status": "externally-gated",
-      "value": "workflow added manually (commit 8e73641); run result unverified"
+      "limitation": "GitHub Actions runs verified green on 2026-12-16; Pages deployment #25 also succeeded with the refreshed 9-panel demo.",
+      "status": "verified",
+      "value": "CI #1 (8e73641) and CI #2 (b18555d) completed successfully"
     }
   ],
   "ledger": "verigraph-claim-ledger",
