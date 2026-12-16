@@ -45,10 +45,19 @@ def rule_only(case: dict[str, Any]) -> Proposal:
 
 
 def hybrid(case: dict[str, Any]) -> Proposal:
+    """Evidence-aware repair generation plus the provenance gate.
+
+    Provenance is not only an affiliation lookup: when the surrounding work
+    context is ambiguous or corrupted, the recorded source evidence identifies
+    the researcher, split targets, DOI, venue/year, or absence of support.
+    """
+
     proposal = rule_only(case)
     evidence = case.get("evidence", [])
-    if case["case_type"] == "wrong_affiliation":
-        original = evidence[0].get("institution", {}) if evidence else {}
+    first = evidence[0] if evidence else {}
+    case_type = case["case_type"]
+    if case_type == "wrong_affiliation":
+        original = first.get("institution", {})
         if original.get("entity_id"):
             return _proposal(
                 "replace",
@@ -56,9 +65,32 @@ def hybrid(case: dict[str, Any]) -> Proposal:
                 route="human",
                 confidence=0.85,
             )
-    if case["case_type"] == "false_merge":
-        proposal["route"] = "human"
-        proposal["confidence"] = 0.8
+    elif case_type == "duplicate_researcher":
+        researcher = first.get("researcher", {})
+        if researcher.get("entity_id"):
+            proposal = _proposal("merge", target_id=researcher["entity_id"])
+    elif case_type == "false_merge":
+        researchers = first.get("researchers", [])
+        target_ids = [item["entity_id"] for item in researchers if item.get("entity_id")]
+        if target_ids:
+            proposal = _proposal(
+                "split", target_ids=target_ids, route="human", confidence=0.8
+            )
+        else:
+            proposal["route"] = "human"
+            proposal["confidence"] = 0.8
+    elif case_type == "identifier_error" and first.get("doi"):
+        proposal = _proposal("replace", target_value=first["doi"])
+    elif case_type == "venue_date_conflict":
+        if case["corrupted_assertion"].get("predicate") == "published_in":
+            venues = first.get("venues", [])
+            if venues and venues[0].get("entity_id"):
+                proposal = _proposal("replace", target_id=venues[0]["entity_id"])
+        elif first.get("year"):
+            proposal = _proposal("replace", target_value=first["year"])
+    elif case_type == "unsupported_assertion":
+        if first.get("type") == "no_supporting_source_record":
+            proposal = _proposal("reject")
     if proposal["action"] != "no_change" and not evidence:
         return _proposal("no_change", route="human", confidence=0.3)
     return proposal

@@ -53,10 +53,11 @@ and limitation in the [claim ledger](reports/claim_ledger.json).
 | Hybrid repair, 600-case controlled-corruption benchmark | 100.0% exact, 33.3% routed to humans | synthetic ceiling |
 | Rule-only repair, same benchmark | 83.3% exact | synthetic ceiling |
 | ML baseline, structured features / text only (test) | 100.0% / 56.3% exact | synthetic ceiling |
+| Stress ablations | ambiguous context 100.0% hybrid vs 0.0% rule-only; misleading evidence 7.8% hybrid vs 66.7% rule-only | synthetic stress test |
 | Natural-conflict benchmark | 390 cases from a 2,098-case pool | unlabelled |
 | Status-blind downstream consumer | 40.1% unsupported-claim rate over 2,081 questions | verified behaviour |
 | RDF export | 1,521,787 triples, 0 SHACL violations | verified |
-| Entity-resolution audit | 1,544 duplicate components: 1,525 merge proposals, 19 contested identities | verified inventory, unreviewed proposals |
+| Entity-resolution audit | 1,544 duplicate components: 1,403 merge proposals, 122 variant-name groups, 19 contested identities | verified inventory, unreviewed proposals |
 
 The 100% figures are a **clean synthetic-benchmark ceiling, not
 real-world accuracy**: injected corruptions are far more regular than
@@ -73,6 +74,9 @@ human adjudication and no accuracy is claimed on it yet.
   `docker compose up` and `--apply` copy are still owed, entity
   embeddings ship empty, and the API still reads SQLite.
 - CI passes every command locally but has not executed on GitHub yet.
+- Provenance presence is not provenance truth: misleading-evidence stress
+  drops hybrid exact repair to 7.8%; source-reliability and corroboration
+  checks are not implemented yet.
 - One bounded scholarly cohort; downstream gold derives from assertion
   statuses with contested subjects oversampled.
 
@@ -119,6 +123,7 @@ Optional live paths need credentials supplied through the environment
   [Adjudication guide](docs/ADJUDICATION_GUIDE.md) ·
   [Adjudication workflow](docs/ADJUDICATION_WORKFLOW.md)
 - [ML baseline](docs/ML_BASELINE.md) ·
+  [Ablations and stress evaluation](docs/ABLATIONS.md) ·
   [Downstream QA](docs/DOWNSTREAM_QA.md) ·
   [RDF/SHACL](docs/RDF_SHACL.md) ·
   [Explorer](docs/EXPLORER.md) ·
@@ -131,7 +136,7 @@ Optional live paths need credentials supplied through the environment
 
 ## Status
 
-Steps 6.1–6.26 built step by step: cohort snapshots, assertion store,
+Steps 6.1–6.27 built step by step: cohort snapshots, assertion store,
 constraints, controlled-corruption benchmark, rule/hybrid repair,
 LangGraph workflow with human interrupt/resume, public demo, Wikidata
 expansion, OpenRouter gateway, natural-conflict benchmark, ML baseline
@@ -143,4 +148,6 @@ proposals), a blind adjudication workflow (stratified
 double-labelling, strict label import, per-category kappa; sheets blank,
 0/390 labelled), and constraint C9 identifier canonicalisation (36
 violations on a graph copy: 31 Unicode-dash DOIs, 2 malformed, 3
-collision groups; canonical store untouched).
+collision groups; canonical store untouched), and component
+ablations with statistical analysis and stress scenarios (ambiguous
+context, evidence dropout, misleading evidence).
