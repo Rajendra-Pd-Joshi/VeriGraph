@@ -1,0 +1,127 @@
+{
+  "claims": [
+    {
+      "claim": "Integrated graph size (entities / assertions)",
+      "claim_id": "graph-size",
+      "evidence": "docs/explorer-data.json",
+      "limitation": "One bounded scholarly cohort snapshot, not a census of the scholarly record; statuses are active/contested/unknown, not truth values.",
+      "status": "verified",
+      "value": "96,696 entities, 161,595 assertions"
+    },
+    {
+      "claim": "Assertions flagged contested instead of silently resolved",
+      "claim_id": "contested-assertions",
+      "evidence": "docs/explorer-data.json",
+      "limitation": "Contested means sources disagree in the store; it does not say which source is right.",
+      "status": "verified",
+      "value": "1,764 contested of 161,595 assertions (801 contested subjects)"
+    },
+    {
+      "claim": "Controlled-corruption benchmark size and splits",
+      "claim_id": "controlled-benchmark",
+      "evidence": "data/benchmark/manifest.json",
+      "limitation": "Synthetic corruptions injected into real records; far more regular than natural cross-source conflict.",
+      "status": "verified",
+      "value": "600 cases (train 390, validation 107, test 103)"
+    },
+    {
+      "claim": "Hybrid repair exact-repair accuracy, controlled benchmark",
+      "claim_id": "hybrid-repair",
+      "evidence": "reports/evaluation_results.json",
+      "limitation": "A clean synthetic-benchmark ceiling, not real-world accuracy. Hybrid receives provenance evidence that the rule-only baseline does not.",
+      "status": "synthetic-ceiling",
+      "value": "100.0% (human routing 33.3%)"
+    },
+    {
+      "claim": "Rule-only repair exact-repair accuracy, controlled benchmark",
+      "claim_id": "rule-only-repair",
+      "evidence": "reports/evaluation_results.json",
+      "limitation": "Fails every wrong-affiliation case; same synthetic benchmark caveat as the hybrid number.",
+      "status": "synthetic-ceiling",
+      "value": "83.3%"
+    },
+    {
+      "claim": "ML baseline, structured features only, test exact repair",
+      "claim_id": "ml-structured",
+      "evidence": "reports/ml_baseline_results.json",
+      "limitation": "Shows the synthetic benchmark is metadata-separable; the deterministic resolver, not the model, picks repair targets.",
+      "status": "synthetic-ceiling",
+      "value": "100.0%"
+    },
+    {
+      "claim": "ML baseline, text-embedding centroid only, test exact repair",
+      "claim_id": "ml-text-only",
+      "evidence": "reports/ml_baseline_results.json",
+      "limitation": "Titles/names carry little action signal; not a judgement on pretrained embeddings, which were not used.",
+      "status": "synthetic-ceiling",
+      "value": "56.3%"
+    },
+    {
+      "claim": "ML baseline with predicate, artefacts and ID schemes removed, test exact repair",
+      "claim_id": "ml-hard-ablation",
+      "evidence": "reports/ml_baseline_results.json",
+      "limitation": "Remaining errors are identifier-error cases predicted as split; still a synthetic benchmark.",
+      "status": "synthetic-ceiling",
+      "value": "90.3%"
+    },
+    {
+      "claim": "Natural-conflict benchmark cases published for adjudication",
+      "claim_id": "natural-conflicts",
+      "evidence": "data/natural_conflicts/manifest.json",
+      "limitation": "Unlabelled: no repair accuracy may be quoted on this benchmark until human adjudication is complete.",
+      "status": "unlabelled",
+      "value": "390 cases from a pool of 2,098"
+    },
+    {
+      "claim": "Status-blind downstream consumer: unsupported-claim rate",
+      "claim_id": "downstream-qa-naive",
+      "evidence": "reports/downstream_qa_results.json",
+      "limitation": "Gold behaviour derives from assertion statuses and contested subjects are oversampled, so this is not a population rate or a factual-accuracy score.",
+      "status": "verified",
+      "value": "40.1% over 2,081 questions"
+    },
+    {
+      "claim": "Provenance-aware downstream consumer: source-set recall",
+      "claim_id": "downstream-qa-aware",
+      "evidence": "reports/downstream_qa_results.json",
+      "limitation": "Conformance by construction against status-derived gold; it measures answering/attribution behaviour, not truth.",
+      "status": "verified",
+      "value": "100.0%"
+    },
+    {
+      "claim": "RDF export size and SHACL validation",
+      "claim_id": "rdf-shacl",
+      "evidence": "reports/rdf_validation_report.json",
+      "limitation": "SHACL conformance is structural validity of the export, not correctness of the underlying assertions.",
+      "status": "verified",
+      "value": "1,521,787 triples, 0 SHACL violations"
+    },
+    {
+      "claim": "Live LLM-only repair baseline (OpenRouter gateway)",
+      "claim_id": "llm-only-baseline",
+      "evidence": "docs/MODEL_GATEWAY.md",
+      "limitation": "Gateway, guardrails and DeepEval suite are built and mock-tested; no live model calls have run because no API key was present in the build runtime.",
+      "status": "not-run",
+      "value": "not run"
+    },
+    {
+      "claim": "Live Docker Compose / PostgreSQL deployment",
+      "claim_id": "live-deployment",
+      "evidence": "docs/DEPLOYMENT.md",
+      "limitation": "Schema, migration dry-run and Compose package are verified by tests; no live `docker compose up` or `--apply` copy has run yet, and entity embeddings ship empty.",
+      "status": "not-run",
+      "value": "not run"
+    },
+    {
+      "claim": "GitHub Actions CI run",
+      "claim_id": "ci-on-github",
+      "evidence": "docs/CI_REPRODUCIBILITY.md",
+      "limitation": "Every CI command passes locally; the workflow itself has not executed on GitHub yet.",
+      "status": "not-run",
+      "value": "not run"
+    }
+  ],
+  "ledger": "verigraph-claim-ledger",
+  "rule": "Quote a claim only with its status and limitation. synthetic-ceiling, unlabelled and not-run claims must never be presented as real-world results.",
+  "version": "0.1.0"
+}
