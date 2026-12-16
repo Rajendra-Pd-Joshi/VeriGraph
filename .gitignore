@@ -10,3 +10,4 @@ data/snapshots/
 *.duckdb
 *.sqlite
 .DS_Store
+data/rdf*/
