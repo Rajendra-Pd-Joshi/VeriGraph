@@ -1,0 +1,20 @@
+{
+  "assertion_statuses": {
+    "active": 145554,
+    "contested": 1764,
+    "unknown": 14277
+  },
+  "assertions_exported": 161595,
+  "bounded_sample": false,
+  "direct_active_triples": 145554,
+  "entities_exported": 96696,
+  "total_triples": 1521787,
+  "ttl_bytes": 97851566,
+  "ttl_sha256": "7e49125cbcb89f68015f225ddc893e8b96eab12e89873c891b1c9ec45f87b9ab",
+  "validation": {
+    "conforms": true,
+    "sample_violations": [],
+    "violations": 0,
+    "violations_by_component": {}
+  }
+}

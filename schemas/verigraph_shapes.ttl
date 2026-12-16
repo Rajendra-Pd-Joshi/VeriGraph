@@ -1,0 +1,45 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix vg: <https://verigraph.example.org/vocab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# VeriGraph SHACL shapes (Step 6.18). Canonical copy also embedded in
+# src/verigraph/rdf_export.py (SHAPES_TTL) so validation works standalone;
+# tests/test_rdf_export.py asserts the two stay identical in shape count.
+
+vg:AssertionShape a sh:NodeShape ;
+    sh:targetClass vg:Assertion ;
+    sh:property [ sh:path vg:subject ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path vg:predicate ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path vg:status ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "active" "contested" "unknown" ) ] ;
+    sh:property [ sh:path vg:confidence ; sh:maxCount 1 ;
+                  sh:minInclusive 0 ; sh:maxInclusive 1 ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ] ;
+    sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ] ;
+    sh:xone (
+        [ sh:property [ sh:path vg:object ; sh:minCount 1 ; sh:maxCount 1 ;
+                        sh:nodeKind sh:IRI ] ;
+          sh:property [ sh:path vg:literalValue ; sh:maxCount 0 ] ]
+        [ sh:property [ sh:path vg:literalValue ; sh:minCount 1 ; sh:maxCount 1 ] ;
+          sh:property [ sh:path vg:object ; sh:maxCount 0 ] ]
+    ) .
+
+vg:SourceRecordShape a sh:NodeShape ;
+    sh:targetClass vg:SourceRecord ;
+    sh:property [ sh:path vg:source ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path vg:externalId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path vg:payloadSha256 ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:pattern "^[0-9a-f]{64}$" ] ;
+    sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ] .
+
+vg:ActivityShape a sh:NodeShape ;
+    sh:targetClass prov:Activity ;
+    sh:property [ sh:path vg:activityType ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path prov:wasAssociatedWith ; sh:minCount 1 ] .
+
+vg:WorkShape a sh:NodeShape ;
+    sh:targetClass vg:Work ;
+    sh:property [ sh:path vg:identifier_doi ; sh:maxCount 1 ] .
