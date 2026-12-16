@@ -33,6 +33,7 @@ Output guardrails:
 
 - Rule-only and hybrid baselines: `scripts/evaluate_repairs.py`
 - LLM-only OpenRouter baseline: `scripts/evaluate_llm.py`
+- Recorded live result: 48.5% exact, 55.3% human-routed on the 103-case test split for USD 0.0200; see `reports/LLM_EVALUATION_PROFILE.md`.
 - DeepEval exact-repair suite: `verigraph.deepeval_suite`
 
 DeepEval does not replace labelled exact-repair scoring; it packages the same labelled outcome as a repeatable evaluation suite.

@@ -34,6 +34,7 @@ EVIDENCE_FILES = {
     "embeddings": "reports/embedding_results.json",
     "deployment_parity": "reports/deployment_parity_results.json",
     "entity_resolution": "reports/entity_resolution_results.json",
+    "llm_evaluation": "reports/llm_evaluation_results.json",
 }
 
 # Phrases that would overclaim what the recorded evidence supports.
@@ -46,7 +47,7 @@ FORBIDDEN_PHRASES = (
     "state-of-the-art",
 )
 
-STATUSES = ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated")
+STATUSES = ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated", "live-synthetic")
 
 
 @dataclass(frozen=True)
@@ -285,13 +286,16 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
         Claim(
             "llm-only-baseline",
             "Live LLM-only repair baseline (OpenRouter gateway)",
-            "not run",
-            "docs/MODEL_GATEWAY.md",
-            "not-run",
-            "Gateway, guardrails and DeepEval suite are built and "
-            "mock-tested; no live model calls have run because no API "
-            "key was present in the build runtime. Externally gated on a "
-            "securely supplied key and budget confirmation.",
+            f"{_pct(evidence['llm_evaluation']['exact_repair_accuracy'])} exact, "
+            f"{_pct(evidence['llm_evaluation']['human_routing_rate'])} human-routed, "
+            f"test split ({evidence['llm_evaluation']['cases']} cases), "
+            f"USD {evidence['llm_evaluation']['total_cost_usd']:.4f}",
+            EVIDENCE_FILES["llm_evaluation"],
+            "live-synthetic",
+            "Live openai/gpt-4o-mini via OpenRouter at temperature 0 on the "
+            "controlled-corruption test split; synthetic benchmark, not "
+            "real-world accuracy. Prompt/retry v2 after a 33.0% v1 pilot; "
+            "false-merge and wrong-affiliation remain weak.",
         ),
         Claim(
             "live-deployment",
@@ -307,12 +311,12 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
         Claim(
             "ci-on-github",
             "GitHub Actions CI run",
-            "not run",
+            "workflow added manually (commit 8e73641); run result unverified",
             "docs/CI_REPRODUCIBILITY.md",
-            "not-run",
-            "Every CI command passes locally; the workflow file cannot "
-            "be published by the GitHub integration and has not executed "
-            "on GitHub yet. Externally gated on manual workflow addition.",
+            "externally-gated",
+            "Every CI command passes locally and the workflow is now on "
+            "GitHub main; the first Actions run result still needs "
+            "independent verification before CI is claimed green.",
         ),
     ]
     ids = [claim.claim_id for claim in claims]
@@ -511,13 +515,16 @@ fraction remains {_pct(triage['adjudication']['labelled_fraction'])}.
 
 Step 6.30 adds a deterministic 384-dimension signed lexical-hash encoder. On natural variant-name test queries it reaches Recall@5 {_pct(embeddings['tasks']['natural_variant']['test']['lexical_hash_384']['recall_at_5'])} and MRR {embeddings['tasks']['natural_variant']['test']['lexical_hash_384']['mrr']:.3f} over a {_num(embeddings['candidate_pool_entities'])}-entity silver-labelled candidate pool. {_num(embeddings['graph_population']['rows'])} named graph entities are encodable for pgvector. This is surface-form retrieval for review, not pretrained semantic embedding quality or full-graph recall.
 
-### 4.6 LLM path (not run live)
+### 4.6 LLM-only baseline (live, synthetic benchmark)
 
-An OpenRouter gateway with model fallbacks, temperature-0 calls,
-input/output guardrails and a DeepEval suite is implemented and tested
-with mocks. No live LLM-only or LLM-hybrid numbers exist yet because no
-API key was present in the build runtime; the ledger records this as
-`not-run` rather than implying a result.
+An OpenRouter gateway with model fallbacks, temperature-0 calls and
+input/output guardrails was run live with openai/gpt-4o-mini. A v1 pilot
+scored 33.0% exact on the 103-case test split with 15 guardrail failures;
+after action-definition prompt clarification and validation-feedback
+retries, validation scored 66.4% (107 cases) and the final test rerun
+scored 48.5% exact with 55.3% human routing for USD 0.0200. This is a
+live model result on a synthetic benchmark, not real-world accuracy, and
+it trails rule-only and hybrid repair by a wide margin.
 
 ## 5. Downstream effect
 
@@ -570,9 +577,9 @@ claim ledger in sync with the recorded artefacts.
   corruptions, not estimates of accuracy on natural conflict.
 - The natural-conflict benchmark is unlabelled; adjudication is the
   critical path to any real-world repair claim.
-- No live LLM baseline, no live Docker/PostgreSQL run, and no GitHub
-  Actions run have happened yet; each is recorded as `not-run` or
-  externally gated in the ledger.
+- No live Docker/PostgreSQL run has happened yet, and the first GitHub
+  Actions run result is still unverified; both are recorded as
+  `not-run` or externally gated in the ledger.
 - Lexical retrieval uses silver labels and surface-form similarity; it is
   not a pretrained semantic model and does not authorise merges.
 - One bounded cohort from four sources; no claim about other domains,
@@ -606,7 +613,7 @@ cases to humans, and a {_num(natural['cases'])}-case natural-conflict
 benchmark is published for adjudication, with reliability triage and
 lexical candidate retrieval used only to prioritise human review."
 
-Not yet: any real-world repair accuracy, any live LLM comparison, any
+Not yet: any real-world repair accuracy, any adjudicated natural-conflict result, any
 adjudicated natural-conflict accuracy, any applied entity merge, and any
 claim that the Docker/PostgreSQL deployment or GitHub CI has run.
 """

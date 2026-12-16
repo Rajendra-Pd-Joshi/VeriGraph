@@ -9,7 +9,7 @@ fully complete under every Step 5 acceptance criterion until the gates
 below close. Do not round this up to live, adjudicated, or real-world
 validated.
 
-Claim ledger status counts: mock-tested 1, not-run 3, silver-labelled 1, synthetic-ceiling 5, synthetic-stress 2, unlabelled 2, verified 7. LLM spend: USD 0.
+Claim ledger status counts: externally-gated 1, live-synthetic 1, mock-tested 1, not-run 1, silver-labelled 1, synthetic-ceiling 5, synthetic-stress 2, unlabelled 2, verified 7. LLM spend: USD 0.06641025.
 
 ## Done and verified locally
 
@@ -40,17 +40,16 @@ Claim ledger status counts: mock-tested 1, not-run 3, silver-labelled 1, synthet
 - **verified-for-graph-v0** — Every active assertion has provenance. Graph v0 profile records 146,232/146,232 assertions with source and activity provenance; later graph preserves assertion lineage.
 - **implemented-not-live-adjudicated** — Every accepted repair has evidence, validation and decision history. Repair workflow records evidence/validation/routing; no natural-conflict repairs have been human-accepted yet.
 - **verified-in-synthetic-workflow** — Ambiguous repairs cannot bypass human review. LangGraph interrupt/resume and reliability abstention route ambiguous/misleading cases; combined corruption is fully routed.
-- **partial** — Baselines and ablations share an evaluation harness. Rule, hybrid, ML, ablation, stress and reliability methods share recorded harnesses; live LLM-only baseline is not-run.
+- **partial** — Baselines and ablations share an evaluation harness. Rule, hybrid, ML, ablation, stress and reliability methods share recorded harnesses; live LLM-only baseline is recorded on the synthetic test split.
 - **verified** — Headline metrics include version, split, method and uncertainty/status. Claim ledger and technical report attach evidence, status and limitation to every headline claim.
-- **partial** — Public deployment works without private credentials for read-only exploration. Static GitHub Pages demo is public; Step 6.32 refresh and live Docker/PostgreSQL API remain gated on push/live verification.
+- **partial** — Public deployment works without private credentials for read-only exploration. Static GitHub Pages demo is public and Steps 6.30-6.33 are pushed; refreshed-demo verification and live Docker/PostgreSQL API remain gated.
 - **verified** — README explains problem, architecture, data, method, results, limitations and contribution. README plus technical report, related work, reproducibility and completion-status documents.
 - **verified-by-ledger-rule** — No CV/motivation metric without a recorded run. Safe wording below quotes only ledger claims with status/limitation.
 
 ## External gates / not done
 
-- **GitHub pushes for Steps 6.30-6.33** (queued-approval): Approve/push queued step commits in order, then verify Pages.
-- **GitHub Actions CI** (externally-gated): Rajendra adds .github/workflows/ci.yml manually; integration cannot publish workflow files.
-- **Live LLM baseline** (not-run): Supply OpenRouter key through secure runtime env; run under USD 2, temperature 0, guardrails.
+- **GitHub Actions CI** (externally-gated): Workflow added manually at commit 8e73641; verify the first Actions run result before claiming CI green.
+- **GitHub Pages refresh** (externally-gated): Independently verify the refreshed 9-panel demo and headline stats on GitHub Pages.
 - **Natural-conflict adjudication** (unlabelled): Human adjudicators label cases; currently 0.0% labelled.
 - **Entity merge review** (review-gated): Review 1,403 merge proposals and 19 contested identities before applying any merge.
 - **Live Docker/PostgreSQL/pgvector** (not-run): Run Compose, migration --apply, embedding population and /similar on a Docker/PostgreSQL host.
@@ -66,7 +65,7 @@ Claim ledger status counts: mock-tested 1, not-run 3, silver-labelled 1, synthet
 
 - 100% accurate knowledge-graph repair / production-ready autonomous repair.
 - State-of-the-art, first, or novel truth-discovery/entity-resolution method.
-- LLM baseline beaten, hallucination reduced in live models, or cost/latency optimised.
+- Hallucination reduced in live models, or cost/latency optimised beyond the recorded run.
 - Natural-conflict accuracy, adjudicated quality, or applied entity merges.
 - Pretrained semantic embeddings or full-graph retrieval recall.
 - Live Docker/PostgreSQL deployment or GitHub CI verified.

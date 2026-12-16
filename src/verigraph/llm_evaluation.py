@@ -18,6 +18,7 @@ def evaluate_llm(
     split: str = "test",
     limit: int | None = None,
     gateway: OpenRouterGateway | None = None,
+    budget_usd: float | None = None,
 ) -> dict[str, Any]:
     cases = [
         json.loads(line)
@@ -30,7 +31,11 @@ def evaluate_llm(
     rows: list[dict[str, Any]] = []
     by_type: dict[str, list[bool]] = defaultdict(list)
     total_cost = 0.0
+    stopped_reason = None
     for case in cases:
+        if budget_usd is not None and total_cost >= budget_usd:
+            stopped_reason = "budget_cap_reached"
+            break
         try:
             proposal = gateway.propose(case)
             result = gateway.last_result
@@ -71,6 +76,9 @@ def evaluate_llm(
         / max(1, len(rows)),
         "models_used": dict(Counter(row.get("model") for row in rows if row.get("model"))),
         "total_cost_usd": total_cost,
+        "budget_usd": budget_usd,
+        "stopped_reason": stopped_reason,
+        "requested_cases": len(cases),
         "by_type": {
             case_type: sum(values) / len(values)
             for case_type, values in sorted(by_type.items())

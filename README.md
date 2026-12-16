@@ -31,7 +31,7 @@ Assertion store (SQLite/PostgreSQL backends; pgvector + lexical encoder)
           │   submit_proposal → validate_proposal → auto-accept
           │   candidate | human-review interrupt (checkpointed)
           ├─► OpenRouter gateway + guardrails + DeepEval suite
-          │   (built and mock-tested; no live calls yet)
+          │   (live LLM-only baseline recorded; see claim ledger)
           ├─► RDF export + SHACL validation (reified assertions)
           ├─► Entity-resolution audit (identifier validation,
           │   duplicate components, merge proposals — never auto-merge)
@@ -55,6 +55,7 @@ and limitation in the [claim ledger](reports/claim_ledger.json).
 | Hybrid repair, 600-case controlled-corruption benchmark | 100.0% exact, 33.3% routed to humans | synthetic ceiling |
 | Rule-only repair, same benchmark | 83.3% exact | synthetic ceiling |
 | ML baseline, structured features / text only (test) | 100.0% / 56.3% exact | synthetic ceiling |
+| Live LLM-only baseline, gpt-4o-mini (test) | 48.5% exact, 55.3% human-routed, USD 0.0200 | live model, synthetic benchmark |
 | Stress ablations | ambiguous context 100.0% hybrid vs 0.0% rule-only; misleading evidence 7.8% hybrid vs 66.7% rule-only | synthetic stress test |
 | Reliability-aware repair (Step 6.28) | misleading evidence 66.7% exact, 100% human-routed, 0 auto-applied (hybrid: 7.8%, 84.3% auto harmful); clean 100.0% at unchanged 33.3% routing | synthetic stress test |
 | Natural-conflict benchmark | 390 cases from a 2,098-case pool | unlabelled |
@@ -72,15 +73,16 @@ human adjudication and no accuracy is claimed on it yet.
 
 ## Limitations
 
-- No live LLM-only/hybrid baseline yet: the OpenRouter gateway,
-  guardrails and DeepEval suite are mock-tested only.
+- Live LLM-only baseline is recorded (48.5% test exact); no live
+  LLM-hybrid comparison or DeepEval live run yet.
 - Docker Compose + PostgreSQL/pgvector package is verified by tests and
   a deterministic migration dry-run (266,965 rows); a live
   `docker compose up`, migration `--apply`, embedding population and
   pgvector `/similar` are still live-unverified; Step 6.31 implements
   backend parity and population code, but the build VM had no Docker,
   `psql`, or PostgreSQL DSN.
-- CI passes every command locally but has not executed on GitHub yet.
+- CI workflow was added manually (commit 8e73641); the first GitHub
+  Actions run result still needs independent verification.
 - Provenance presence is not provenance truth: misleading-evidence stress
   drops hybrid exact repair to 7.8%. Step 6.28 corroboration recovers
   66.7% exact with everything human-routed and nothing auto-applied, but

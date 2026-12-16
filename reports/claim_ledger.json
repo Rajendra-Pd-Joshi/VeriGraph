@@ -147,10 +147,10 @@
     {
       "claim": "Live LLM-only repair baseline (OpenRouter gateway)",
       "claim_id": "llm-only-baseline",
-      "evidence": "docs/MODEL_GATEWAY.md",
-      "limitation": "Gateway, guardrails and DeepEval suite are built and mock-tested; no live model calls have run because no API key was present in the build runtime. Externally gated on a securely supplied key and budget confirmation.",
-      "status": "not-run",
-      "value": "not run"
+      "evidence": "reports/llm_evaluation_results.json",
+      "limitation": "Live openai/gpt-4o-mini via OpenRouter at temperature 0 on the controlled-corruption test split; synthetic benchmark, not real-world accuracy. Prompt/retry v2 after a 33.0% v1 pilot; false-merge and wrong-affiliation remain weak.",
+      "status": "live-synthetic",
+      "value": "48.5% exact, 55.3% human-routed, test split (103 cases), USD 0.0200"
     },
     {
       "claim": "Live Docker Compose / PostgreSQL deployment",
@@ -164,9 +164,9 @@
       "claim": "GitHub Actions CI run",
       "claim_id": "ci-on-github",
       "evidence": "docs/CI_REPRODUCIBILITY.md",
-      "limitation": "Every CI command passes locally; the workflow file cannot be published by the GitHub integration and has not executed on GitHub yet. Externally gated on manual workflow addition.",
-      "status": "not-run",
-      "value": "not run"
+      "limitation": "Every CI command passes locally and the workflow is now on GitHub main; the first Actions run result still needs independent verification before CI is claimed green.",
+      "status": "externally-gated",
+      "value": "workflow added manually (commit 8e73641); run result unverified"
     }
   ],
   "ledger": "verigraph-claim-ledger",

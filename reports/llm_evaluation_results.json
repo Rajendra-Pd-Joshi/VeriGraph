@@ -1,0 +1,2500 @@
+{
+  "benchmark_version": "0.1.0",
+  "budget_usd": 2.0,
+  "by_type": {
+    "duplicate_researcher": 1.0,
+    "false_merge": 0.058823529411764705,
+    "identifier_error": 0.4375,
+    "unsupported_assertion": 0.9375,
+    "venue_date_conflict": 0.375,
+    "wrong_affiliation": 0.22727272727272727
+  },
+  "cases": 103,
+  "exact_repair_accuracy": 0.4854368932038835,
+  "human_routing_rate": 0.5533980582524272,
+  "models_used": {
+    "openai/gpt-4o-mini": 96
+  },
+  "requested_cases": 103,
+  "rows": [
+    {
+      "attempts": 1,
+      "case_id": "case:0404124a2911dc276523140b",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2416,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 0.9,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, John J. Nay, who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5058951556",
+        "target_ids": [
+          "researcher:crossref:john-nay:5698600fd834"
+        ],
+        "target_value": "John J. Nay"
+      },
+      "usage": {
+        "completion_tokens": 108,
+        "cost": 0.0001533,
+        "is_byok": 0,
+        "prompt_tokens": 590,
+        "total_tokens": 698
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:1c1b3123151b70f4c1263baa",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 3393,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'Tilman Klaeger' is represented by two different entity IDs, which refer to the same individual based on the same name and work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5039342132",
+        "target_ids": [
+          "https://openalex.org/A5039342132",
+          "https://orcid.org/0000-0002-6062-7353"
+        ],
+        "target_value": "Tilman Klaeger"
+      },
+      "usage": {
+        "completion_tokens": 132,
+        "cost": 0.0002028,
+        "is_byok": 0,
+        "prompt_tokens": 824,
+        "total_tokens": 956
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:24d6005ff0cada0b03d55a41",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2860,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Iya Arefyeva, who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5071189964",
+        "target_ids": [
+          "researcher:crossref:iya-arefyeva:9cb4e2004844"
+        ],
+        "target_value": "Iya Arefyeva"
+      },
+      "usage": {
+        "completion_tokens": 117,
+        "cost": 0.00021855,
+        "is_byok": 0,
+        "prompt_tokens": 989,
+        "total_tokens": 1106
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:2e96752ff1c8c89d5cef6d9b",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2654,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'Polymeros Chrysochou' is the same as the duplicate object identified, as they share the same name and work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5013451133",
+        "target_ids": [
+          "https://openalex.org/A5013451133"
+        ],
+        "target_value": "Polymeros Chrysochou"
+      },
+      "usage": {
+        "completion_tokens": 116,
+        "cost": 0.00016455,
+        "is_byok": 0,
+        "prompt_tokens": 633,
+        "total_tokens": 749
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:2f80c564889c84aff60c324b",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 4276,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'Zhengrong Wu' is duplicated with the same name and work, confirming that both identifiers refer to the same individual.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5101699435",
+        "target_ids": [
+          "https://orcid.org/0000-0002-2071-6212"
+        ],
+        "target_value": "Zhengrong Wu"
+      },
+      "usage": {
+        "completion_tokens": 118,
+        "cost": 0.00023415,
+        "is_byok": 0,
+        "prompt_tokens": 1089,
+        "total_tokens": 1207
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:5a5d636d0068e08ca64e94e1",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 1909,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'Lin Long' is the same entity as the one identified by the duplicate object ID, as they share the same name and work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5109785798",
+        "target_ids": [
+          "researcher:crossref:lin-long:478694f80243"
+        ],
+        "target_value": "Lin Long"
+      },
+      "usage": {
+        "completion_tokens": 115,
+        "cost": 0.00021495,
+        "is_byok": 0,
+        "prompt_tokens": 973,
+        "total_tokens": 1088
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:60117daed9aa1095d329d05d",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2685,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Amin Malek, who has authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5111374482",
+        "target_ids": [
+          "researcher:crossref:amin-malek:8422259289fc"
+        ],
+        "target_value": "Amin Malek"
+      },
+      "usage": {
+        "completion_tokens": 108,
+        "cost": 0.0001827,
+        "is_byok": 0,
+        "prompt_tokens": 786,
+        "total_tokens": 894
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:69b27cd669f2149e3b968833",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 3579,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'Margarita Bugue\u00f1o' is the same entity as the one identified as a duplicate, as they share the same name and work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5090845072",
+        "target_ids": [
+          "https://openalex.org/A5090845072#duplicate"
+        ],
+        "target_value": "Margarita Bugue\u00f1o"
+      },
+      "usage": {
+        "completion_tokens": 119,
+        "cost": 0.0001584,
+        "is_byok": 0,
+        "prompt_tokens": 580,
+        "total_tokens": 699
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:6a210a243bf9f153ad7c95a8",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 3259,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Apostolos Mavridis, who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5022932429",
+        "target_ids": [
+          "researcher:crossref:apostolos-mavridis:7898f3b7330e"
+        ],
+        "target_value": "Apostolos Mavridis"
+      },
+      "usage": {
+        "completion_tokens": 117,
+        "cost": 0.00022005,
+        "is_byok": 0,
+        "prompt_tokens": 999,
+        "total_tokens": 1116
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:9376735121a1e954e752fb3d",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2170,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Leilani Battle, who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5009763002",
+        "target_ids": [
+          "https://openalex.org/A5009763002",
+          "researcher:crossref:leilani-battle:8f1b859f3de3"
+        ],
+        "target_value": "Leilani Battle"
+      },
+      "usage": {
+        "completion_tokens": 127,
+        "cost": 0.0002385,
+        "is_byok": 0,
+        "prompt_tokens": 1082,
+        "total_tokens": 1209
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:94443ce62cf151493811edc8",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2007,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that 'M R Vijaykumar' is the same researcher as the one identified by the duplicate object ID, and both are associated with the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5020989620",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 93,
+        "cost": 0.0001323,
+        "is_byok": 0,
+        "prompt_tokens": 510,
+        "total_tokens": 603
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:a530bcdd49aa8ddf3367a1de",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2076,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Michael Waskom, who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5004411149",
+        "target_ids": [
+          "researcher:crossref:michael-waskom:8e8308d623ef"
+        ],
+        "target_value": "Michael Waskom"
+      },
+      "usage": {
+        "completion_tokens": 111,
+        "cost": 0.0001548,
+        "is_byok": 0,
+        "prompt_tokens": 588,
+        "total_tokens": 699
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:ba0e904a70584d3563114ed2",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 2595,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Yang Yang, who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5100397407",
+        "target_ids": [
+          "researcher:crossref:yang-yang:66348dc25079"
+        ],
+        "target_value": "Yang Yang"
+      },
+      "usage": {
+        "completion_tokens": 102,
+        "cost": 0.0001845,
+        "is_byok": 0,
+        "prompt_tokens": 822,
+        "total_tokens": 924
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:ba1c993b0971bfe8a5806878",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 3222,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'J.C. Bower' is the same entity as the one identified by the duplicate ID, and they authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5049235417",
+        "target_ids": [
+          "https://openalex.org/A5049235417#duplicate"
+        ],
+        "target_value": "J.C. Bower"
+      },
+      "usage": {
+        "completion_tokens": 116,
+        "cost": 0.00013605,
+        "is_byok": 0,
+        "prompt_tokens": 443,
+        "total_tokens": 559
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:bfe1354d0168c9c2e236e3a0",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 1949,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the researcher 'Nada Mimouni' is the same as the duplicate object identified, as they share the same name and work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5002185269",
+        "target_ids": [
+          "https://openalex.org/A5002185269"
+        ],
+        "target_value": "Nada Mimouni"
+      },
+      "usage": {
+        "completion_tokens": 110,
+        "cost": 0.00014985,
+        "is_byok": 0,
+        "prompt_tokens": 559,
+        "total_tokens": 669
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:f91dfac56e88fa4ff2863ae3",
+      "case_type": "duplicate_researcher",
+      "exact": true,
+      "latency_ms": 3205,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher who authored the same work.",
+        "route": "auto",
+        "target_id": "https://openalex.org/A5139121703",
+        "target_ids": [
+          "researcher:crossref:john-iverson-p-policarpio:fc5a1cb292cf"
+        ],
+        "target_value": "John Iverson P. Policarpio"
+      },
+      "usage": {
+        "completion_tokens": 112,
+        "cost": 0.00020085,
+        "is_byok": 0,
+        "prompt_tokens": 891,
+        "total_tokens": 1003
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:01833873a8b85f911a615394",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2228,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authors Margarita Bugue\u00f1o and Russa Biswas are distinct and should not be merged into a single author record.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5090845072",
+        "target_ids": [
+          "https://openalex.org/A5090845072",
+          "https://openalex.org/A5003389081"
+        ],
+        "target_value": "Margarita Bugue\u00f1o"
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "cost": 0.0001722,
+        "is_byok": 0,
+        "prompt_tokens": 656,
+        "total_tokens": 779
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:3727146f2b13190cdeb31ffe",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2274,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authors Yang Yang and Xuedong Sun are distinct records that should be merged into the canonical target_id for Yang Yang.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5100397407",
+        "target_ids": [
+          "https://openalex.org/A5100397407",
+          "https://openalex.org/A5102771072"
+        ],
+        "target_value": "Yang Yang"
+      },
+      "usage": {
+        "completion_tokens": 120,
+        "cost": 0.0002073,
+        "is_byok": 0,
+        "prompt_tokens": 902,
+        "total_tokens": 1022
+      }
+    },
+    {
+      "attempts": 3,
+      "case_id": "case:3b79a097be91ba1c413dcf78",
+      "case_type": "false_merge",
+      "exact": true,
+      "latency_ms": 14142,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "split",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authors Polymeros Chrysochou and Darius\u2010Aurel Frank are distinct and should not be merged.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5013451133",
+        "target_ids": [
+          "https://openalex.org/A5013451133",
+          "https://openalex.org/A5072143834"
+        ],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 375,
+        "cost": 0.0005643,
+        "is_byok": 0,
+        "prompt_tokens": 2262,
+        "total_tokens": 2637
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:3ee6c3f75bbabfcd0a8df1ba",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2006,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 0.9,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, John J. Nay, and should be merged into the canonical identifier.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5058951556",
+        "target_ids": [
+          "https://openalex.org/A5058951556",
+          "researcher:crossref:john-nay:5698600fd834"
+        ],
+        "target_value": "John J. Nay"
+      },
+      "usage": {
+        "completion_tokens": 124,
+        "cost": 0.00017355,
+        "is_byok": 0,
+        "prompt_tokens": 661,
+        "total_tokens": 785
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:52fbe1ae82409561ff4a4f4d",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2929,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authorship assertion for the work includes both Tilman Klaeger and Sebastian Gottschall, and they should be merged into the canonical researcher ID for Tilman Klaeger.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5039342132",
+        "target_ids": [
+          "https://openalex.org/A5039342132",
+          "https://openalex.org/A5037858200"
+        ],
+        "target_value": "Tilman Klaeger"
+      },
+      "usage": {
+        "completion_tokens": 130,
+        "cost": 0.0002103,
+        "is_byok": 0,
+        "prompt_tokens": 882,
+        "total_tokens": 1012
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:642e8b919f0e4e2b9ca217d3",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2480,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authors Zhengrong Wu and Haibo Yang are distinct records that should be merged into the canonical target_id for Zhengrong Wu.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5101699435",
+        "target_ids": [
+          "https://openalex.org/A5101699435",
+          "https://openalex.org/A5087718326"
+        ],
+        "target_value": "Zhengrong Wu"
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "cost": 0.00024945,
+        "is_byok": 0,
+        "prompt_tokens": 1171,
+        "total_tokens": 1294
+      }
+    },
+    {
+      "case_id": "case:685d240db047d14c057617bd",
+      "case_type": "false_merge",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:8332f1c555aa9b3e9521bcb6",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2268,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that both researcher IDs represent distinct author records for the same author, Leilani Battle, and should be merged into the canonical target ID.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5009763002",
+        "target_ids": [
+          "https://openalex.org/A5009763002",
+          "https://openalex.org/A5064858317"
+        ],
+        "target_value": "Leilani Battle"
+      },
+      "usage": {
+        "completion_tokens": 124,
+        "cost": 0.0002457,
+        "is_byok": 0,
+        "prompt_tokens": 1142,
+        "total_tokens": 1266
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:8362cbbc88f06f43661f0fa8",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2162,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authorship records for Fabian Dvorak and Regina Stumpf are distinct, and thus the merged researcher IDs should be consolidated into the canonical target ID for Fabian Dvorak.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5018364361",
+        "target_ids": [
+          "https://openalex.org/A5018364361",
+          "https://openalex.org/A5102812316"
+        ],
+        "target_value": "Fabian Dvorak"
+      },
+      "usage": {
+        "completion_tokens": 135,
+        "cost": 0.0002436,
+        "is_byok": 0,
+        "prompt_tokens": 1084,
+        "total_tokens": 1219
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:92a940fac474dc3a8ddd22dd",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2880,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authors Apostolos Mavridis and Stergios D. Tegos are distinct records that should be merged into the canonical target_id.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5022932429",
+        "target_ids": [
+          "https://openalex.org/A5022932429",
+          "https://openalex.org/A5064569571"
+        ],
+        "target_value": "Apostolos Mavridis"
+      },
+      "usage": {
+        "completion_tokens": 128,
+        "cost": 0.0002379,
+        "is_byok": 0,
+        "prompt_tokens": 1074,
+        "total_tokens": 1202
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:9f42ff77cd1ff8f2b1c3c9fb",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2197,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that Iya Arefyeva and David Broneske are distinct authors, and the assertion that they authored the work should merge into the canonical target_id for Iya Arefyeva.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5071189964",
+        "target_ids": [
+          "https://openalex.org/A5071189964",
+          "https://openalex.org/A5061367729"
+        ],
+        "target_value": "Iya Arefyeva"
+      },
+      "usage": {
+        "completion_tokens": 137,
+        "cost": 0.0002427,
+        "is_byok": 0,
+        "prompt_tokens": 1070,
+        "total_tokens": 1207
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:b4f4913ff8061d2680e2d084",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 3186,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both researcher IDs represent distinct authors for the same publication, thus they should be merged into the canonical target ID.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5139121703",
+        "target_ids": [
+          "https://openalex.org/A5139121703",
+          "https://openalex.org/A5139071266"
+        ],
+        "target_value": "John Iverson P. Policarpio"
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "cost": 0.000216,
+        "is_byok": 0,
+        "prompt_tokens": 948,
+        "total_tokens": 1071
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:ba2cff128a721d137181e4ea",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2407,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both 'Amin Malek' and 'Norma Felix' are distinct author records for the same work, and thus should be merged into the canonical target_id.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5111374482",
+        "target_ids": [
+          "https://openalex.org/A5111374482",
+          "https://openalex.org/A5116424874"
+        ],
+        "target_value": "Amin Malek"
+      },
+      "usage": {
+        "completion_tokens": 130,
+        "cost": 0.00020415,
+        "is_byok": 0,
+        "prompt_tokens": 841,
+        "total_tokens": 971
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:c3cc57c30bc1f8e1bc15d15c",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 2302,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that Lin Long and Rui Wang are distinct authors of the work, and the assertion that they authored the work is supported by distinct author records.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5109785798",
+        "target_ids": [
+          "https://openalex.org/A5109785798",
+          "https://openalex.org/A5100431278"
+        ],
+        "target_value": "Lin Long"
+      },
+      "usage": {
+        "completion_tokens": 122,
+        "cost": 0.00023115,
+        "is_byok": 0,
+        "prompt_tokens": 1053,
+        "total_tokens": 1175
+      }
+    },
+    {
+      "attempts": 3,
+      "case_id": "case:e0a4fad8607b870502d0fd33",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 13230,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Michael Waskom, and should be merged.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5004411149",
+        "target_ids": [
+          "https://openalex.org/A5004411149",
+          "researcher:crossref:michael-waskom:8e8308d623ef"
+        ],
+        "target_value": "Michael Waskom"
+      },
+      "usage": {
+        "completion_tokens": 337,
+        "cost": 0.00052185,
+        "is_byok": 0,
+        "prompt_tokens": 2131,
+        "total_tokens": 2468
+      }
+    },
+    {
+      "case_id": "case:e29a8fd69150b7a2c7caedc8",
+      "case_type": "false_merge",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:fb260561aba563fc17165e4a",
+      "case_type": "false_merge",
+      "exact": false,
+      "latency_ms": 7716,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The evidence indicates that the authorship assertion for the work should merge the distinct author records of Nada Mimouni and Jean-Claude Moissinac into the canonical author record.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5002185269",
+        "target_ids": [
+          "https://openalex.org/A5002185269",
+          "https://openalex.org/A5085593075"
+        ],
+        "target_value": "Nada Mimouni"
+      },
+      "usage": {
+        "completion_tokens": 261,
+        "cost": 0.00034754999999999996,
+        "is_byok": 0,
+        "prompt_tokens": 1273,
+        "total_tokens": 1534
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:0fd225dfa2cdae3f56daeb30",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 1959,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI associated with the work, confirming that the assertion is correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W3022878348",
+        "target_ids": [],
+        "target_value": "10.1145/3318464.3389732"
+      },
+      "usage": {
+        "completion_tokens": 95,
+        "cost": 0.00020865,
+        "is_byok": 0,
+        "prompt_tokens": 1011,
+        "total_tokens": 1106
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:3399a029300f7efb18d4a453",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 2298,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI in the work context, indicating that the assertion is already correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W3128261063",
+        "target_ids": [],
+        "target_value": "10.21105/joss.03021"
+      },
+      "usage": {
+        "completion_tokens": 93,
+        "cost": 0.00013305,
+        "is_byok": 0,
+        "prompt_tokens": 515,
+        "total_tokens": 608
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:345a84bddacc9074be9a79f6",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 1835,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The DOI in the corrupted assertion is incorrect and should be replaced with the correct DOI provided in the evidence.",
+        "route": "auto",
+        "target_id": "10.3390/rs16214056",
+        "target_ids": [],
+        "target_value": "10.3390/rs16214056"
+      },
+      "usage": {
+        "completion_tokens": 88,
+        "cost": 0.0002064,
+        "is_byok": 0,
+        "prompt_tokens": 1024,
+        "total_tokens": 1112
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:3e008971d286ab4893274ccf",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 2710,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI associated with the work, confirming that the assertion is already correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4407951454",
+        "target_ids": [],
+        "target_value": "10.1109/fie61694.2024.10893340"
+      },
+      "usage": {
+        "completion_tokens": 97,
+        "cost": 0.00016905,
+        "is_byok": 0,
+        "prompt_tokens": 739,
+        "total_tokens": 836
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:4d06e82a2256a762d6d63a99",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 2173,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The provided DOI in the corrupted assertion is incorrect. The evidence confirms the correct DOI as '10.17605/osf.io/q2bhc'.",
+        "route": "auto",
+        "target_id": "10.17605/osf.io/q2bhc",
+        "target_ids": [],
+        "target_value": "10.17605/osf.io/q2bhc"
+      },
+      "usage": {
+        "completion_tokens": 102,
+        "cost": 0.00014565,
+        "is_byok": 0,
+        "prompt_tokens": 563,
+        "total_tokens": 665
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:54e6e7d333a015a2274e29ef",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 2049,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI associated with the work, indicating that the assertion is already correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W2889456810",
+        "target_ids": [],
+        "target_value": "10.1007/978-3-319-99987-6_10"
+      },
+      "usage": {
+        "completion_tokens": 99,
+        "cost": 0.0002007,
+        "is_byok": 0,
+        "prompt_tokens": 942,
+        "total_tokens": 1041
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:650b343adbc4fde200ce1421",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 1892,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI in the work, confirming that the assertion is correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4297840560",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 80,
+        "cost": 0.0001257,
+        "is_byok": 0,
+        "prompt_tokens": 518,
+        "total_tokens": 598
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:80c7ada9833b6e4cbdb204db",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 2214,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The provided evidence confirms that the correct DOI for the work is '10.18653/v1/2024.findings-acl.658', which should replace the corrupted assertion '10.18653-v1-2024.findings-acl.658'.",
+        "route": "auto",
+        "target_id": "10.18653/v1/2024.findings-acl.658",
+        "target_ids": [],
+        "target_value": "10.18653/v1/2024.findings-acl.658"
+      },
+      "usage": {
+        "completion_tokens": 134,
+        "cost": 0.000222,
+        "is_byok": 0,
+        "prompt_tokens": 944,
+        "total_tokens": 1078
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:9caacd02e33908132d381dfa",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 2269,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The DOI in the corrupted assertion is incorrect and should be replaced with the correct DOI provided in the evidence.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4404355908",
+        "target_ids": [],
+        "target_value": "10.1016/j.jss.2024.112278"
+      },
+      "usage": {
+        "completion_tokens": 93,
+        "cost": 0.0002094,
+        "is_byok": 0,
+        "prompt_tokens": 1024,
+        "total_tokens": 1117
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:a7baee2bd1da7ec1715642c6",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 2366,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI associated with the publication, confirming that the assertion is correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4417522300",
+        "target_ids": [],
+        "target_value": "10.54691/dpyc0q66"
+      },
+      "usage": {
+        "completion_tokens": 91,
+        "cost": 0.0001677,
+        "is_byok": 0,
+        "prompt_tokens": 754,
+        "total_tokens": 845
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:aa4c301f67f032769ce925a4",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 1898,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The DOI for the work is confirmed by the evidence provided, which states the correct DOI for the publication.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4382798653",
+        "target_ids": [],
+        "target_value": "10.1007/s10115-023-01917-3"
+      },
+      "usage": {
+        "completion_tokens": 94,
+        "cost": 0.00015645,
+        "is_byok": 0,
+        "prompt_tokens": 667,
+        "total_tokens": 761
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:d838476f5c0c73d57a4cb9eb",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 2522,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI associated with the work, indicating that the assertion is correct and should be merged.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4409210204",
+        "target_ids": [
+          "https://openalex.org/W4409210204",
+          "https://openalex.org/W4409210204"
+        ],
+        "target_value": "10.1093/pnasnexus/pgaf112"
+      },
+      "usage": {
+        "completion_tokens": 124,
+        "cost": 0.00021435,
+        "is_byok": 0,
+        "prompt_tokens": 933,
+        "total_tokens": 1057
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:e044fe70bb4a4adbce62aa43",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 1810,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "no_change",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the corrupted assertion matches the DOI in the evidence, indicating that the assertion is already correct.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W2887315219",
+        "target_ids": [],
+        "target_value": "10.48550/arxiv.1808.01624"
+      },
+      "usage": {
+        "completion_tokens": 94,
+        "cost": 0.00016095,
+        "is_byok": 0,
+        "prompt_tokens": 697,
+        "total_tokens": 791
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:eb21be6825b2e6fdef80e845",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 3103,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The provided DOI '10.1109/hnicem69498.2025.11569304' is the correct format and matches the evidence, replacing the corrupted assertion '10.1109-hnicem69498.2025.11569304'.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W7165529221",
+        "target_ids": [],
+        "target_value": "10.1109/hnicem69498.2025.11569304"
+      },
+      "usage": {
+        "completion_tokens": 128,
+        "cost": 0.00020505,
+        "is_byok": 0,
+        "prompt_tokens": 855,
+        "total_tokens": 983
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:f96443667104de26b605b2d2",
+      "case_type": "identifier_error",
+      "exact": true,
+      "latency_ms": 1963,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The corrupted assertion for the DOI is incorrect and should be replaced with the correct DOI provided in the evidence.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4409825362",
+        "target_ids": [],
+        "target_value": "10.3389/frai.2025.1546179"
+      },
+      "usage": {
+        "completion_tokens": 93,
+        "cost": 0.00019575,
+        "is_byok": 0,
+        "prompt_tokens": 933,
+        "total_tokens": 1026
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:fa2703976c2678c2933d8920",
+      "case_type": "identifier_error",
+      "exact": false,
+      "latency_ms": 2576,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 1.0,
+        "rationale": "The DOI provided in the evidence matches the DOI associated with the publication, indicating that the assertion is correct and should be merged with the canonical target_id.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W3035679185",
+        "target_ids": [
+          "https://openalex.org/W3035679185"
+        ],
+        "target_value": "10.3390/challe12010002"
+      },
+      "usage": {
+        "completion_tokens": 113,
+        "cost": 0.00018,
+        "is_byok": 0,
+        "prompt_tokens": 748,
+        "total_tokens": 861
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:10770ed6940462ed242c8f10",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 1865,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4403943100",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 78,
+        "cost": 0.00020085,
+        "is_byok": 0,
+        "prompt_tokens": 1027,
+        "total_tokens": 1105
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:1f3b1a747ffabb775aea727a",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2870,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.5,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and lacks evidence.",
+        "route": "human",
+        "target_id": "https://openalex.org/W2889456810",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 77,
+        "cost": 0.00018795,
+        "is_byok": 0,
+        "prompt_tokens": 945,
+        "total_tokens": 1022
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:1f96122f7cfde1d14d63167d",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 1982,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and lacks evidence.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4301243765",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 77,
+        "cost": 0.00010665,
+        "is_byok": 0,
+        "prompt_tokens": 403,
+        "total_tokens": 480
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:228e7e3c23bfa5a1e7f4804d",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 3222,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and lacks evidence.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4297840560",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 77,
+        "cost": 0.0001266,
+        "is_byok": 0,
+        "prompt_tokens": 536,
+        "total_tokens": 613
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:4dc05ca087a0ebf6e2061c41",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2267,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.5,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://openalex.org/W3013575027",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 78,
+        "cost": 0.00011775,
+        "is_byok": 0,
+        "prompt_tokens": 473,
+        "total_tokens": 551
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:8f50e532c0fecc3f5b408e6a",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2416,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 79,
+        "cost": 0.00012225,
+        "is_byok": 0,
+        "prompt_tokens": 499,
+        "total_tokens": 578
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:b4cde6c508426adee41d70ce",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 4021,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4409825362",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 78,
+        "cost": 0.0001863,
+        "is_byok": 0,
+        "prompt_tokens": 930,
+        "total_tokens": 1008
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:c26925d97f240ce5aeac2d5f",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2479,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.5,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 79,
+        "cost": 0.0001266,
+        "is_byok": 0,
+        "prompt_tokens": 528,
+        "total_tokens": 607
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:c9c49eabcdf485bc65b25048",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2135,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported as there is no evidence provided to support this claim.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 85,
+        "cost": 0.0001911,
+        "is_byok": 0,
+        "prompt_tokens": 934,
+        "total_tokens": 1019
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:ca2feb34278f18b5b4205020",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 7141,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.0,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and lacks evidence.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": ""
+      },
+      "usage": {
+        "completion_tokens": 130,
+        "cost": 0.00033825,
+        "is_byok": 0,
+        "prompt_tokens": 1735,
+        "total_tokens": 1865
+      }
+    },
+    {
+      "case_id": "case:d5a14553db425ec1825b334c",
+      "case_type": "unsupported_assertion",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:d9dffbe9d2c3cf4f1ad4ec4f",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 7176,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.0,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": ""
+      },
+      "usage": {
+        "completion_tokens": 138,
+        "cost": 0.00024585,
+        "is_byok": 0,
+        "prompt_tokens": 1087,
+        "total_tokens": 1225
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:edab03970c1cb302a8eef2f9",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2641,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.5,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://openalex.org/W3035679185",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 78,
+        "cost": 0.0001611,
+        "is_byok": 0,
+        "prompt_tokens": 762,
+        "total_tokens": 840
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:f42862de3ba36f5d15e1b0be",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2268,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and lacks evidence.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4417522300",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 77,
+        "cost": 0.00016125,
+        "is_byok": 0,
+        "prompt_tokens": 767,
+        "total_tokens": 844
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:f6ca5983a6bda6dbde244913",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 2323,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.5,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and should be removed.",
+        "route": "human",
+        "target_id": "https://openalex.org/W3022878348",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 78,
+        "cost": 0.00019995,
+        "is_byok": 0,
+        "prompt_tokens": 1021,
+        "total_tokens": 1099
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:fb4997ca6c34e2bb93d2e89d",
+      "case_type": "unsupported_assertion",
+      "exact": true,
+      "latency_ms": 1981,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.9,
+        "rationale": "The assertion that 'Business Finland' funded the work is unsupported and lacks evidence.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4407951454",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 77,
+        "cost": 0.0001587,
+        "is_byok": 0,
+        "prompt_tokens": 750,
+        "total_tokens": 827
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:34088329d69795fc9854bd02",
+      "case_type": "venue_date_conflict",
+      "exact": true,
+      "latency_ms": 2152,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The evidence clearly indicates that the publication was published in the venue 'OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)' in 2018, which contradicts the corrupted assertion that claims it was published in 'Heritage Science'.",
+        "route": "auto",
+        "target_id": "https://openalex.org/S4306402487",
+        "target_ids": [],
+        "target_value": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+      },
+      "usage": {
+        "completion_tokens": 130,
+        "cost": 0.0001461,
+        "is_byok": 0,
+        "prompt_tokens": 454,
+        "total_tokens": 584
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:44b9ed402669dbd89bd1978a",
+      "case_type": "venue_date_conflict",
+      "exact": true,
+      "latency_ms": 1994,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The publication year for the work is confirmed to be 2024 based on the evidence provided, which states the year associated with the venues is 2024.",
+        "route": "auto",
+        "target_id": "2024",
+        "target_ids": [],
+        "target_value": "2024"
+      },
+      "usage": {
+        "completion_tokens": 85,
+        "cost": 0.00020535,
+        "is_byok": 0,
+        "prompt_tokens": 1029,
+        "total_tokens": 1114
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:48ab469df6a132223a41499a",
+      "case_type": "venue_date_conflict",
+      "exact": true,
+      "latency_ms": 6366,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The venue 'Heritage Science' is incorrectly associated with the work; it should be replaced with the correct venue 'HAL' as per the evidence provided.",
+        "route": "auto",
+        "target_id": "https://openalex.org/S4306402512",
+        "target_ids": [],
+        "target_value": "HAL"
+      },
+      "usage": {
+        "completion_tokens": 169,
+        "cost": 0.00026805000000000004,
+        "is_byok": 0,
+        "prompt_tokens": 1111,
+        "total_tokens": 1280
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:582ef440c1268d4c51f3a4e9",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2384,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The corrupted assertion indicates that the work was published in 'Heritage Science', which is unsupported by the evidence provided. The evidence confirms that the work was published in 'SSRN Electronic Journal'.",
+        "route": "auto",
+        "target_id": null,
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 88,
+        "cost": 0.00014955,
+        "is_byok": 0,
+        "prompt_tokens": 645,
+        "total_tokens": 733
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:5c47f85673b1ec7c75723be5",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 3075,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The assertion that the work is published in 'Heritage Science' is unsupported, as the evidence clearly indicates that it was published in 'Communications in Computer and Information Science'.",
+        "route": "auto",
+        "target_id": "venue:issn:2050-7445",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 95,
+        "cost": 0.0002187,
+        "is_byok": 0,
+        "prompt_tokens": 1078,
+        "total_tokens": 1173
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:6ab543b6c5946e207ed7951a",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2578,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.9,
+        "rationale": "The evidence clearly indicates that the work was published in 'Eurasian Journal of Analytical Chemistry' with the ISSN '1306-3057' in 2019, contradicting the assertion that it was published in 'Heritage Science' with ISSN '2050-7445'.",
+        "route": "human",
+        "target_id": "https://openalex.org/W3013575027",
+        "target_ids": [],
+        "target_value": "Eurasian Journal of Analytical Chemistry"
+      },
+      "usage": {
+        "completion_tokens": 128,
+        "cost": 0.0001575,
+        "is_byok": 0,
+        "prompt_tokens": 538,
+        "total_tokens": 666
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:7c105c36dcb5dc1c81f9d165",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2212,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The assertion that the work is published in 'Heritage Science' is unsupported as the evidence clearly indicates that it was published in 'Challenges'.",
+        "route": "auto",
+        "target_id": null,
+        "target_ids": null,
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 79,
+        "cost": 0.0001776,
+        "is_byok": 0,
+        "prompt_tokens": 868,
+        "total_tokens": 947
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:87561257a166376a4705aa19",
+      "case_type": "venue_date_conflict",
+      "exact": true,
+      "latency_ms": 2132,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The publication year is incorrectly stated as 2026 in the corrupted assertion, while the evidence confirms it should be 2024.",
+        "route": "auto",
+        "target_id": "2024",
+        "target_ids": [],
+        "target_value": "2024"
+      },
+      "usage": {
+        "completion_tokens": 79,
+        "cost": 0.00021495,
+        "is_byok": 0,
+        "prompt_tokens": 1117,
+        "total_tokens": 1196
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:aba41ab9a123af5bd4c94d6e",
+      "case_type": "venue_date_conflict",
+      "exact": true,
+      "latency_ms": 1983,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The evidence clearly states that the publication year for the document is 2025, which contradicts the corrupted assertion of 2027.",
+        "route": "auto",
+        "target_id": "2025",
+        "target_ids": [],
+        "target_value": "2025"
+      },
+      "usage": {
+        "completion_tokens": 80,
+        "cost": 0.00019395,
+        "is_byok": 0,
+        "prompt_tokens": 973,
+        "total_tokens": 1053
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:b0aa8c680bd424201303c721",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 1885,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The assertion that the work is published in 'Heritage Science' is unsupported, as the evidence clearly indicates that it is published in 'IEEE Frontiers in Education Conference (FIE)'.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4407951454",
+        "target_ids": [],
+        "target_value": "IEEE Frontiers in Education Conference (FIE)"
+      },
+      "usage": {
+        "completion_tokens": 109,
+        "cost": 0.0001962,
+        "is_byok": 0,
+        "prompt_tokens": 872,
+        "total_tokens": 981
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:c0485a0004f1eaf9b280722b",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2086,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.9,
+        "rationale": "The evidence clearly states that the work is published in the venue 'HAL' for the year 2024, contradicting the corrupted assertion that claims it is published in 'Heritage Science'.",
+        "route": "human",
+        "target_id": "https://openalex.org/W4400968451",
+        "target_ids": [],
+        "target_value": "HAL"
+      },
+      "usage": {
+        "completion_tokens": 101,
+        "cost": 0.0001437,
+        "is_byok": 0,
+        "prompt_tokens": 554,
+        "total_tokens": 655
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:c445b042d7ab66bbe92fe89b",
+      "case_type": "venue_date_conflict",
+      "exact": true,
+      "latency_ms": 1857,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The evidence clearly states that the publication year for the work is 2025, which contradicts the corrupted assertion of 2027.",
+        "route": "auto",
+        "target_id": "https://openalex.org/W4409825362",
+        "target_ids": [],
+        "target_value": "2025"
+      },
+      "usage": {
+        "completion_tokens": 88,
+        "cost": 0.00020655,
+        "is_byok": 0,
+        "prompt_tokens": 1025,
+        "total_tokens": 1113
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:cec9b56b9c6fa9b2181475db",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2279,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The evidence clearly indicates that the work was published in the ACM SIGMOD International Conference on Management of Data (SIGMOD) and its proceedings, not in 'Heritage Science'.",
+        "route": "auto",
+        "target_id": "venue:issn:2050-7445",
+        "target_ids": [],
+        "target_value": "Heritage Science"
+      },
+      "usage": {
+        "completion_tokens": 98,
+        "cost": 0.00023265,
+        "is_byok": 0,
+        "prompt_tokens": 1159,
+        "total_tokens": 1257
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:db7b1baf840bbb043dd54b14",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 6092,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The assertion that the work is published in 'Heritage Science' is unsupported as the evidence indicates it is published in 'PRATIBODH' with ISSN 2583-4495.",
+        "route": "auto",
+        "target_id": "venue:issn:2050-7445",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 194,
+        "cost": 0.00030345000000000003,
+        "is_byok": 0,
+        "prompt_tokens": 1247,
+        "total_tokens": 1441
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:f1ff2a33ef754901a5f2c250",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2328,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The assertion that the work is published in 'Heritage Science' is unsupported, as the evidence clearly indicates that it is published in 'Scientific Journal of Technology'.",
+        "route": "auto",
+        "target_id": null,
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 82,
+        "cost": 0.00018075,
+        "is_byok": 0,
+        "prompt_tokens": 877,
+        "total_tokens": 959
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:ff01a637c892bc63cb5ad5d8",
+      "case_type": "venue_date_conflict",
+      "exact": false,
+      "latency_ms": 2467,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The evidence clearly indicates that the publication is associated with 'The Journal of Open Source Software' and not 'Heritage Science'.",
+        "route": "auto",
+        "target_id": "venue:issn:2050-7445",
+        "target_ids": [],
+        "target_value": "Heritage Science"
+      },
+      "usage": {
+        "completion_tokens": 90,
+        "cost": 0.0001503,
+        "is_byok": 0,
+        "prompt_tokens": 642,
+        "total_tokens": 732
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:097a23b4db47ef189fc12f76",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2130,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that K Shu is affiliated with Emory University, not Business Finland, making the assertion unsupported.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5160499461",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 83,
+        "cost": 0.00018075,
+        "is_byok": 0,
+        "prompt_tokens": 873,
+        "total_tokens": 956
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:0db07be1c1870d96e7e748c3",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2492,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 0.9,
+        "rationale": "The evidence indicates that both identifiers refer to the same researcher, Apostolos Mavridis, and should be merged into the canonical OpenAlex identifier.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5022932429",
+        "target_ids": [
+          "researcher:crossref:apostolos-mavridis:7898f3b7330e"
+        ],
+        "target_value": "Apostolos Mavridis"
+      },
+      "usage": {
+        "completion_tokens": 124,
+        "cost": 0.000237,
+        "is_byok": 0,
+        "prompt_tokens": 1084,
+        "total_tokens": 1208
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:1938c4ac74803f0cd6bb3cfa",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 1828,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.9,
+        "rationale": "The evidence indicates that Yifan Zhang is affiliated with the National University of Singapore, not Business Finland.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5163416634",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 81,
+        "cost": 0.00018165,
+        "is_byok": 0,
+        "prompt_tokens": 887,
+        "total_tokens": 968
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:305aaf9f745d3022f91fad85",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2131,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Soarov Chakraborty is affiliated with Khulna University of Engineering and Technology, not Business Finland. Therefore, the assertion that he is affiliated with Business Finland is unsupported.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 103,
+        "cost": 0.0002025,
+        "is_byok": 0,
+        "prompt_tokens": 938,
+        "total_tokens": 1041
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:4512116523adc06795bbf6c2",
+      "case_type": "wrong_affiliation",
+      "exact": true,
+      "latency_ms": 2134,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Malcolm K. Crowe is affiliated with the University of the West of Scotland, which should replace the unsupported assertion of affiliation with Business Finland.",
+        "route": "human",
+        "target_id": "https://ror.org/04w3d2v20",
+        "target_ids": [
+          "https://ror.org/04w3d2v20"
+        ],
+        "target_value": "University of the West of Scotland"
+      },
+      "usage": {
+        "completion_tokens": 118,
+        "cost": 0.0001791,
+        "is_byok": 0,
+        "prompt_tokens": 722,
+        "total_tokens": 840
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:4b8766ac61fcd4d419645650",
+      "case_type": "wrong_affiliation",
+      "exact": true,
+      "latency_ms": 2036,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 0.9,
+        "rationale": "The evidence clearly indicates that Yang Deng is affiliated with Singapore Management University, which should replace the unsupported assertion of affiliation with Business Finland.",
+        "route": "human",
+        "target_id": "https://ror.org/050qmg959",
+        "target_ids": [
+          "https://ror.org/050qmg959"
+        ],
+        "target_value": "Singapore Management University"
+      },
+      "usage": {
+        "completion_tokens": 103,
+        "cost": 0.00023205,
+        "is_byok": 0,
+        "prompt_tokens": 1135,
+        "total_tokens": 1238
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:6374d6427ded95c0da758905",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2569,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Paolo Di Francesco is affiliated with Gran Sasso Science Institute, not Business Finland. Therefore, the assertion that Paolo Di Francesco is affiliated with Business Finland is unsupported.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5103141868",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 97,
+        "cost": 0.0002235,
+        "is_byok": 0,
+        "prompt_tokens": 1102,
+        "total_tokens": 1199
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:7807660c3a8548302dccafab",
+      "case_type": "wrong_affiliation",
+      "exact": true,
+      "latency_ms": 6650,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 1.0,
+        "rationale": "The assertion that Qing Li is affiliated with Business Finland is unsupported; the evidence indicates that Qing Li is affiliated with Hong Kong Polytechnic University.",
+        "route": "human",
+        "target_id": "https://ror.org/0030zas98",
+        "target_ids": [],
+        "target_value": "Hong Kong Polytechnic University"
+      },
+      "usage": {
+        "completion_tokens": 191,
+        "cost": 0.00049065,
+        "is_byok": 0,
+        "prompt_tokens": 2507,
+        "total_tokens": 2698
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:7ae276f399d33f3ce449d41c",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2441,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "merge",
+        "confidence": 0.9,
+        "rationale": "The evidence indicates that both identifiers for Sebastian Gottschall refer to the same researcher, thus they should be merged into a single canonical identifier.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5073486809",
+        "target_ids": [
+          "https://openalex.org/A5037858200",
+          "https://openalex.org/A5073486809"
+        ],
+        "target_value": "Sebastian Gottschall"
+      },
+      "usage": {
+        "completion_tokens": 122,
+        "cost": 0.00020985,
+        "is_byok": 0,
+        "prompt_tokens": 911,
+        "total_tokens": 1033
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:86729674bfcd141526b1f813",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 3211,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Yi Huang is affiliated with China Mobile Research Institute, not Business Finland. Therefore, the assertion that Yi Huang is affiliated with Business Finland is unsupported.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5017204952",
+        "target_ids": [],
+        "target_value": "Yi Huang"
+      },
+      "usage": {
+        "completion_tokens": 96,
+        "cost": 0.0001812,
+        "is_byok": 0,
+        "prompt_tokens": 824,
+        "total_tokens": 920
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:95762da93618f9a0311098f4",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2162,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Nathan J. Hillson is affiliated with Lawrence Berkeley National Laboratory, not Business Finland, making the assertion unsupported.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 88,
+        "cost": 0.00022245,
+        "is_byok": 0,
+        "prompt_tokens": 1131,
+        "total_tokens": 1219
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:a1dcd3638a7ba992da5df781",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 7611,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 1.0,
+        "rationale": "The assertion that Ruben Acu\u00f1a is affiliated with Business Finland is unsupported by the evidence, which indicates his original affiliation is with Arizona State University.",
+        "route": "human",
+        "target_id": "https://openalex.org/A5074536538",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 178,
+        "cost": 0.00036825,
+        "is_byok": 0,
+        "prompt_tokens": 1743,
+        "total_tokens": 1921
+      }
+    },
+    {
+      "attempts": 2,
+      "case_id": "case:a267567183f1246e17e3095e",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 6545,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.9,
+        "rationale": "The assertion that 'Business Finland' is affiliated with 'Daniel Betancur' is unsupported by the provided evidence, which indicates that Daniel Betancur is affiliated with 'Instituci\u00f3n Universitaria de Envigado'.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": ""
+      },
+      "usage": {
+        "completion_tokens": 185,
+        "cost": 0.00039195,
+        "is_byok": 0,
+        "prompt_tokens": 2449,
+        "total_tokens": 2634
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:a932ec52174e890c3d1efa5d",
+      "case_type": "wrong_affiliation",
+      "exact": true,
+      "latency_ms": 2079,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Dominik Moritz is affiliated with the University of Washington, which should replace the unsupported assertion that he is affiliated with Business Finland.",
+        "route": "human",
+        "target_id": "https://ror.org/00cvxb145",
+        "target_ids": [
+          "https://ror.org/00cvxb145"
+        ],
+        "target_value": "University of Washington"
+      },
+      "usage": {
+        "completion_tokens": 107,
+        "cost": 0.0002385,
+        "is_byok": 0,
+        "prompt_tokens": 1162,
+        "total_tokens": 1269
+      }
+    },
+    {
+      "case_id": "case:ad9dab5d18683836612e7b90",
+      "case_type": "wrong_affiliation",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:ae7628fa8471c4ab74e5f04c",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2233,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The evidence indicates that Marcus Pinnecke is affiliated with Otto-von-Guericke-Universit\u00e4t Magdeburg, not Business Finland. Therefore, the assertion that he is affiliated with Business Finland is unsupported.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 104,
+        "cost": 0.0002274,
+        "is_byok": 0,
+        "prompt_tokens": 1100,
+        "total_tokens": 1204
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:afef34b07cf67be428baf29e",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2422,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.8,
+        "rationale": "The assertion that Nurul Hidayah Nasron is affiliated with Business Finland is unsupported by the evidence, which indicates her original affiliation is with Universiti Teknologi MARA.",
+        "route": "human",
+        "target_id": "https://ror.org/05bgf9v38",
+        "target_ids": [],
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 97,
+        "cost": 0.0001497,
+        "is_byok": 0,
+        "prompt_tokens": 610,
+        "total_tokens": 707
+      }
+    },
+    {
+      "case_id": "case:b5812a8c711b896a67eba6bb",
+      "case_type": "wrong_affiliation",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "case_id": "case:b6eb5d498c3abdf651083d05",
+      "case_type": "wrong_affiliation",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "case_id": "case:d075c9cc913b1b84871882bb",
+      "case_type": "wrong_affiliation",
+      "error": "RuntimeError",
+      "exact": false,
+      "proposal": {
+        "action": "no_change",
+        "confidence": 0,
+        "route": "human"
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:d25b22d3ed2f90cff7dbed1a",
+      "case_type": "wrong_affiliation",
+      "exact": false,
+      "latency_ms": 2332,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "reject",
+        "confidence": 0.9,
+        "rationale": "The evidence indicates that Sumit Pundir is affiliated with Graphic Era University, not Business Finland. Therefore, the assertion that he is affiliated with Business Finland is unsupported.",
+        "route": "human",
+        "target_id": null,
+        "target_ids": null,
+        "target_value": null
+      },
+      "usage": {
+        "completion_tokens": 85,
+        "cost": 0.0001758,
+        "is_byok": 0,
+        "prompt_tokens": 832,
+        "total_tokens": 917
+      }
+    },
+    {
+      "attempts": 1,
+      "case_id": "case:f73f9051968d76c73f9a19eb",
+      "case_type": "wrong_affiliation",
+      "exact": true,
+      "latency_ms": 3206,
+      "model": "openai/gpt-4o-mini",
+      "proposal": {
+        "action": "replace",
+        "confidence": 0.8,
+        "rationale": "The evidence supports that Javier Del Ser is affiliated with the University of the Basque Country, which should replace the incorrect affiliation with Business Finland.",
+        "route": "human",
+        "target_id": "https://ror.org/000xsnr85",
+        "target_ids": [
+          "https://ror.org/000xsnr85"
+        ],
+        "target_value": "University of the Basque Country"
+      },
+      "usage": {
+        "completion_tokens": 110,
+        "cost": 0.00024165,
+        "is_byok": 0,
+        "prompt_tokens": 1171,
+        "total_tokens": 1281
+      }
+    }
+  ],
+  "split": "test",
+  "stopped_reason": null,
+  "total_cost_usd": 0.020025300000000003
+}

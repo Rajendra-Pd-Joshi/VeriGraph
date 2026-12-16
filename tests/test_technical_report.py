@@ -32,7 +32,7 @@ class ClaimLedgerTests(unittest.TestCase):
             self.assertTrue((ROOT / claim.evidence).is_file(), claim.claim_id)
             self.assertIn(
                 claim.status,
-                ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated"),
+                ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated", "live-synthetic"),
             )
             self.assertTrue(claim.limitation.strip(), claim.claim_id)
 
@@ -48,9 +48,9 @@ class ClaimLedgerTests(unittest.TestCase):
         self.assertIn(f"{rdf['total_triples']:,}", self.by_id["rdf-shacl"].value)
 
     def test_unproven_claims_are_not_run_or_unlabelled(self):
-        self.assertEqual(self.by_id["llm-only-baseline"].status, "not-run")
+        self.assertEqual(self.by_id["llm-only-baseline"].status, "live-synthetic")
         self.assertEqual(self.by_id["live-deployment"].status, "not-run")
-        self.assertEqual(self.by_id["ci-on-github"].status, "not-run")
+        self.assertEqual(self.by_id["ci-on-github"].status, "externally-gated")
         self.assertEqual(self.by_id["natural-conflicts"].status, "unlabelled")
         self.assertEqual(self.by_id["hybrid-repair"].status, "synthetic-ceiling")
 

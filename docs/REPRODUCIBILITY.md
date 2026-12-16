@@ -44,12 +44,13 @@ artefacts, not recomputed in the browser.
 - [x] Demo JSON parses and JavaScript syntax checks locally.
 - [x] README, related work, deployment, embeddings and completion
       status document limitations and gates.
-- [ ] Queued Step 6.30–6.33 commits approved and pushed in order.
+- [x] Step 6.30–6.33 commits approved and pushed in order.
 - [ ] GitHub Pages rebuild verified after push.
-- [ ] `.github/workflows/ci.yml` added manually and Actions run green.
+- [x] `.github/workflows/ci.yml` added manually (commit 8e73641).
+- [ ] First GitHub Actions run independently verified green.
 - [ ] Live Docker/PostgreSQL migration, embedding population and
       pgvector `/similar` verified.
-- [ ] Live LLM baseline run under a securely supplied key and budget.
+- [x] Live LLM baseline run under a securely supplied key and USD 2 budget cap (total key usage USD 0.0664).
 - [ ] Natural conflicts adjudicated by humans; agreement reported.
 - [ ] Entity merge proposals reviewed before any merge is applied.
 

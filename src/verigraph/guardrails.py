@@ -36,7 +36,7 @@ def guard_case(case: dict[str, Any]) -> dict[str, Any]:
     """Return only fields the model needs; expected repair is never included."""
     safe = {
         key: case[key]
-        for key in ("case_id", "case_type", "work", "corrupted_assertion", "evidence")
+        for key in ("case_id", "work", "corrupted_assertion", "evidence")
         if key in case
     }
     findings = scan_text(json.dumps(safe, ensure_ascii=False))

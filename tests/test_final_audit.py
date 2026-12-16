@@ -15,9 +15,9 @@ class FinalAuditTests(unittest.TestCase):
         audit = MODULE.build_audit()
         self.assertEqual(audit["verdict"], "complete except named external gates")
         gates = {gate["gate"] for gate in audit["external_gates"]}
-        self.assertIn("Live LLM baseline", gates)
+        self.assertNotIn("Live LLM baseline", gates)
         self.assertIn("Natural-conflict adjudication", gates)
-        self.assertEqual(audit["llm_spend_usd"], 0)
+        self.assertGreater(audit["llm_spend_usd"], 0)
 
     def test_completion_doc_splits_safe_and_unsafe_wording(self):
         text = MODULE.render_completion(MODULE.build_audit())
