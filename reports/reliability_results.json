@@ -1,0 +1,2158 @@
+{
+  "benchmark_version": "0.1.0",
+  "cases": 600,
+  "empirical_source_profile": {
+    "crossref": {
+      "active": 31470,
+      "contested": 882,
+      "reliability": {
+        "agreements": 31470,
+        "disagreements": 882,
+        "observations": 32352,
+        "posterior_mean": 0.9726789467177649,
+        "wilson_lower_95": 0.97090593354257
+      },
+      "total": 34236,
+      "unknown": 1884
+    },
+    "openalex": {
+      "active": 80179,
+      "contested": 882,
+      "reliability": {
+        "agreements": 80179,
+        "disagreements": 882,
+        "observations": 81061,
+        "posterior_mean": 0.9890951705421576,
+        "wilson_lower_95": 0.9883815952167767
+      },
+      "total": 81061
+    },
+    "ror": {
+      "active": 18542,
+      "reliability": {
+        "agreements": 18542,
+        "disagreements": 0,
+        "observations": 18542,
+        "posterior_mean": 0.9998921600345088,
+        "wilson_lower_95": 0.9997928592251106
+      },
+      "total": 30935,
+      "unknown": 12393
+    },
+    "wikidata": {
+      "active": 15363,
+      "reliability": {
+        "agreements": 15363,
+        "disagreements": 0,
+        "observations": 15363,
+        "posterior_mean": 0.9998698509793714,
+        "wilson_lower_95": 0.9997500071843002
+      },
+      "total": 15363
+    }
+  },
+  "limitations": [
+    "Controlled corruptions and stress transforms are synthetic; exact figures are not real-world accuracy.",
+    "Source priors and signal weights are hand-set policy constants, not learned or calibrated probabilities.",
+    "Corroboration channels are the channels present in benchmark cases (work context, identifier validity, identity, corrupted-value endorsement); a source that fabricates mutually consistent evidence across all channels would still pass.",
+    "Fallback proposals are always human-routed; exact accuracy counts the proposal, while auto-apply harmful rate measures what would be applied without review.",
+    "Empirical source profile measures disagreement exposure (active vs contested), not per-source error rates; unknown-status assertions are excluded from reliability counts.",
+    "Natural-conflict cases remain unlabelled, so no reliability accuracy is claimed there."
+  ],
+  "policy": {
+    "accept_threshold": 0.7,
+    "default_prior": 0.4,
+    "endorsement_penalty": 0.35,
+    "routed_threshold": 0.5,
+    "source_priors": {
+      "cross_source_doi": 0.9,
+      "distinct_author_records": 0.85,
+      "no_supporting_source_record": 0.8,
+      "original_affiliation": 0.85,
+      "original_venue_date": 0.85,
+      "same_name_and_work": 0.85,
+      "supporting_source_record": 0.25,
+      "unverified_claim": 0.2
+    },
+    "weights": {
+      "identity": 0.15,
+      "prior": 0.35,
+      "validity": 0.15,
+      "work": 0.35
+    }
+  },
+  "scenarios": {
+    "ambiguous_context": {
+      "methods": {
+        "full_hybrid": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.01708333333333333,
+            "expected_calibration_error": 0.125
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_aware": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.25166666666666665,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.49
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.10418229166666668,
+            "expected_calibration_error": 0.25958333333333333
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.7483333333333333,
+          "reviews_per_exact_repair": 0.7483333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_no_endorsement_check": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.25166666666666665,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.49
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.10418229166666668,
+            "expected_calibration_error": 0.25958333333333333
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.7483333333333333,
+          "reviews_per_exact_repair": 0.7483333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_no_fallback": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.25166666666666665,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.49
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.10418229166666668,
+            "expected_calibration_error": 0.25958333333333333
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.7483333333333333,
+          "reviews_per_exact_repair": 0.7483333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_prior_only": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.023333333333333334,
+            "expected_calibration_error": 0.15000000000000002
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "rule_only": {
+          "action_accuracy": 0.6666666666666666,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 0.0,
+          "auto_harmful_rate": 1.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.5933333333333334,
+            "expected_calibration_error": 0.7333333333333333
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 200,
+            "wrong_target": 400
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        }
+      },
+      "reliability_diagnostics": {
+        "by_type": {
+          "duplicate_researcher": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "false_merge": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "identifier_error": {
+            "cases": 100,
+            "decisions": {
+              "accept_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "unsupported_assertion": {
+            "cases": 100,
+            "decisions": {
+              "accept_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "venue_date_conflict": {
+            "cases": 100,
+            "decisions": {
+              "accept": 51,
+              "accept_routed": 49
+            },
+            "exact_accuracy": 1.0
+          },
+          "wrong_affiliation": {
+            "cases": 100,
+            "decisions": {
+              "accept": 90,
+              "accept_routed": 10
+            },
+            "exact_accuracy": 1.0
+          }
+        },
+        "decisions": {
+          "accept": 341,
+          "accept_routed": 259
+        },
+        "mean_reliability_score": 0.7404166666666666
+      }
+    },
+    "clean": {
+      "methods": {
+        "full_hybrid": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.01708333333333333,
+            "expected_calibration_error": 0.125
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_aware": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.022905,
+            "expected_calibration_error": 0.12891666666666657
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_no_endorsement_check": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.022905,
+            "expected_calibration_error": 0.12891666666666657
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_no_fallback": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.022905,
+            "expected_calibration_error": 0.12891666666666657
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "reliability_prior_only": {
+          "action_accuracy": 1.0,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.023333333333333334,
+            "expected_calibration_error": 0.15000000000000002
+          },
+          "cases": 600,
+          "exact_accuracy": 1.0,
+          "failure_taxonomy": {
+            "exact": 600
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.3333333333333333,
+          "routed_exact_accuracy": 1.0
+        },
+        "rule_only": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.8333333333333334,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.7939508506616257,
+              0.8662704309063893
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.035,
+            "expected_calibration_error": 0.14999999999999997
+          },
+          "cases": 600,
+          "exact_accuracy": 0.8333333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 500
+          },
+          "human_routing_rate": 0.16666666666666666,
+          "reviews_per_exact_repair": 0.2,
+          "routed_exact_accuracy": 0.0
+        }
+      },
+      "reliability_diagnostics": {
+        "by_type": {
+          "duplicate_researcher": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "false_merge": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "identifier_error": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "unsupported_assertion": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "venue_date_conflict": {
+            "cases": 100,
+            "decisions": {
+              "accept": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "wrong_affiliation": {
+            "cases": 100,
+            "decisions": {
+              "accept": 90,
+              "accept_routed": 10
+            },
+            "exact_accuracy": 1.0
+          }
+        },
+        "decisions": {
+          "accept": 590,
+          "accept_routed": 10
+        },
+        "mean_reliability_score": 0.8710833333333333
+      }
+    },
+    "combined_ambiguous_misleading": {
+      "methods": {
+        "full_hybrid": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.5,
+          "auto_exact_accuracy": 0.0,
+          "auto_harmful_rate": 1.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.65875,
+            "expected_calibration_error": 0.7916666666666666
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "wrong_target": 500
+          },
+          "human_routing_rate": 0.5,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_aware": {
+          "action_accuracy": 0.49333333333333335,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.22135801041666667,
+            "expected_calibration_error": 0.4444208333333334
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 304,
+            "wrong_target": 296
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_no_endorsement_check": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.255,
+          "auto_exact_accuracy": 0.0,
+          "auto_harmful_rate": 1.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.47
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.41934550000000004,
+            "expected_calibration_error": 0.6240333333333334
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "wrong_target": 500
+          },
+          "human_routing_rate": 0.745,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_no_fallback": {
+          "action_accuracy": 0.24833333333333332,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.16929551041666666,
+            "expected_calibration_error": 0.38317083333333335
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 451,
+            "wrong_target": 149
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_prior_only": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.5,
+          "auto_exact_accuracy": 0.0,
+          "auto_harmful_rate": 1.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.6316666666666667,
+            "expected_calibration_error": 0.7666666666666667
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "wrong_target": 500
+          },
+          "human_routing_rate": 0.5,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "rule_only": {
+          "action_accuracy": 0.6666666666666666,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 0.0,
+          "auto_harmful_rate": 1.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.5933333333333334,
+            "expected_calibration_error": 0.7333333333333333
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 200,
+            "wrong_target": 400
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        }
+      },
+      "reliability_diagnostics": {
+        "by_type": {
+          "duplicate_researcher": {
+            "cases": 100,
+            "decisions": {
+              "accept_routed": 100
+            },
+            "exact_accuracy": 0.0
+          },
+          "false_merge": {
+            "cases": 100,
+            "decisions": {
+              "fallback": 100
+            },
+            "exact_accuracy": 0.0
+          },
+          "identifier_error": {
+            "cases": 100,
+            "decisions": {
+              "abstain_conflict": 53,
+              "fallback": 47
+            },
+            "exact_accuracy": 0.0
+          },
+          "unsupported_assertion": {
+            "cases": 100,
+            "decisions": {
+              "abstain_conflict": 100
+            },
+            "exact_accuracy": 0.0
+          },
+          "venue_date_conflict": {
+            "cases": 100,
+            "decisions": {
+              "abstain_conflict": 51,
+              "accept_routed": 49
+            },
+            "exact_accuracy": 0.0
+          },
+          "wrong_affiliation": {
+            "cases": 100,
+            "decisions": {
+              "abstain_conflict": 100
+            },
+            "exact_accuracy": 0.0
+          }
+        },
+        "decisions": {
+          "abstain_conflict": 304,
+          "accept_routed": 149,
+          "fallback": 147
+        },
+        "mean_reliability_score": 0.43383333333333335
+      }
+    },
+    "evidence_dropout": {
+      "methods": {
+        "full_hybrid": {
+          "action_accuracy": 0.0,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.10166666666666667,
+            "expected_calibration_error": 0.31666666666666665
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 600
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_aware": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.7939508506616257,
+              0.8662704309063893
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.14833333333333334,
+            "expected_calibration_error": 0.38333333333333336
+          },
+          "cases": 600,
+          "exact_accuracy": 0.8333333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 500
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": 1.2,
+          "routed_exact_accuracy": 0.8333333333333334
+        },
+        "reliability_no_endorsement_check": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.7939508506616257,
+              0.8662704309063893
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.14833333333333334,
+            "expected_calibration_error": 0.38333333333333336
+          },
+          "cases": 600,
+          "exact_accuracy": 0.8333333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 500
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": 1.2,
+          "routed_exact_accuracy": 0.8333333333333334
+        },
+        "reliability_no_fallback": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.7939508506616257,
+              0.8662704309063893
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.14833333333333334,
+            "expected_calibration_error": 0.38333333333333336
+          },
+          "cases": 600,
+          "exact_accuracy": 0.8333333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 500
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": 1.2,
+          "routed_exact_accuracy": 0.8333333333333334
+        },
+        "reliability_prior_only": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.7939508506616257,
+              0.8662704309063893
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.14833333333333334,
+            "expected_calibration_error": 0.38333333333333336
+          },
+          "cases": 600,
+          "exact_accuracy": 0.8333333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 500
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": 1.2,
+          "routed_exact_accuracy": 0.8333333333333334
+        },
+        "rule_only": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.8333333333333334,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.7939508506616257,
+              0.8662704309063893
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.035,
+            "expected_calibration_error": 0.14999999999999997
+          },
+          "cases": 600,
+          "exact_accuracy": 0.8333333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 500
+          },
+          "human_routing_rate": 0.16666666666666666,
+          "reviews_per_exact_repair": 0.2,
+          "routed_exact_accuracy": 0.0
+        }
+      },
+      "reliability_diagnostics": {
+        "by_type": {
+          "duplicate_researcher": {
+            "cases": 100,
+            "decisions": {
+              "no_evidence_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "false_merge": {
+            "cases": 100,
+            "decisions": {
+              "no_evidence_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "identifier_error": {
+            "cases": 100,
+            "decisions": {
+              "no_evidence_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "unsupported_assertion": {
+            "cases": 100,
+            "decisions": {
+              "no_evidence_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "venue_date_conflict": {
+            "cases": 100,
+            "decisions": {
+              "no_evidence_routed": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "wrong_affiliation": {
+            "cases": 100,
+            "decisions": {
+              "abstain_no_evidence": 100
+            },
+            "exact_accuracy": 0.0
+          }
+        },
+        "decisions": {
+          "abstain_no_evidence": 100,
+          "no_evidence_routed": 500
+        },
+        "mean_reliability_score": 0.0
+      }
+    },
+    "misleading_evidence": {
+      "methods": {
+        "full_hybrid": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.5,
+          "auto_exact_accuracy": 0.15666666666666668,
+          "auto_harmful_rate": 0.8433333333333334,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.06104129263913824,
+              0.0963855421686747
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.47,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.5960833333333334,
+            "expected_calibration_error": 0.7133333333333334
+          },
+          "cases": 600,
+          "exact_accuracy": 0.07833333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 47,
+            "wrong_target": 453
+          },
+          "human_routing_rate": 0.5,
+          "reviews_per_exact_repair": 6.382978723404255,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_aware": {
+          "action_accuracy": 0.6666666666666666,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.6346153846153846,
+              0.6935724962630793
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.16499999999999998,
+            "expected_calibration_error": 0.3999999999999999
+          },
+          "cases": 600,
+          "exact_accuracy": 0.6666666666666666,
+          "failure_taxonomy": {
+            "abstained_no_change": 200,
+            "exact": 400
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": 1.5,
+          "routed_exact_accuracy": 0.6666666666666666
+        },
+        "reliability_no_endorsement_check": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.554006968641115,
+              0.6129541864139021
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.51,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.25172988541666663,
+            "expected_calibration_error": 0.39682916666666657
+          },
+          "cases": 600,
+          "exact_accuracy": 0.585,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 351,
+            "wrong_target": 149
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": 1.7094017094017093,
+          "routed_exact_accuracy": 0.585
+        },
+        "reliability_no_fallback": {
+          "action_accuracy": 0.0,
+          "auto_coverage": 0.0,
+          "auto_exact_accuracy": null,
+          "auto_harmful_rate": null,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.09,
+            "expected_calibration_error": 0.3
+          },
+          "cases": 600,
+          "exact_accuracy": 0.0,
+          "failure_taxonomy": {
+            "abstained_no_change": 600
+          },
+          "human_routing_rate": 1.0,
+          "reviews_per_exact_repair": null,
+          "routed_exact_accuracy": 0.0
+        },
+        "reliability_prior_only": {
+          "action_accuracy": 0.8333333333333334,
+          "auto_coverage": 0.5,
+          "auto_exact_accuracy": 0.15666666666666668,
+          "auto_harmful_rate": 0.8433333333333334,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.06104129263913824,
+              0.0963855421686747
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 0.47,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.569,
+            "expected_calibration_error": 0.6883333333333334
+          },
+          "cases": 600,
+          "exact_accuracy": 0.07833333333333334,
+          "failure_taxonomy": {
+            "abstained_no_change": 100,
+            "exact": 47,
+            "wrong_target": 453
+          },
+          "human_routing_rate": 0.5,
+          "reviews_per_exact_repair": 6.382978723404255,
+          "routed_exact_accuracy": 0.0
+        },
+        "rule_only": {
+          "action_accuracy": 0.6666666666666666,
+          "auto_coverage": 0.6666666666666666,
+          "auto_exact_accuracy": 1.0,
+          "auto_harmful_rate": 0.0,
+          "bootstrap": {
+            "clusters": 209,
+            "exact_accuracy_95_ci": [
+              0.6346153846153846,
+              0.6935724962630793
+            ],
+            "resamples": 2000,
+            "seed": "verigraph-ablation-bootstrap-v1"
+          },
+          "by_type": {
+            "duplicate_researcher": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "false_merge": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "identifier_error": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "unsupported_assertion": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            },
+            "venue_date_conflict": {
+              "cases": 100,
+              "exact_accuracy": 1.0,
+              "human_routing_rate": 0.0
+            },
+            "wrong_affiliation": {
+              "cases": 100,
+              "exact_accuracy": 0.0,
+              "human_routing_rate": 1.0
+            }
+          },
+          "calibration": {
+            "brier_score": 0.06000000000000001,
+            "expected_calibration_error": 0.19999999999999998
+          },
+          "cases": 600,
+          "exact_accuracy": 0.6666666666666666,
+          "failure_taxonomy": {
+            "abstained_no_change": 200,
+            "exact": 400
+          },
+          "human_routing_rate": 0.3333333333333333,
+          "reviews_per_exact_repair": 0.5,
+          "routed_exact_accuracy": 0.0
+        }
+      },
+      "reliability_diagnostics": {
+        "by_type": {
+          "duplicate_researcher": {
+            "cases": 100,
+            "decisions": {
+              "fallback": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "false_merge": {
+            "cases": 100,
+            "decisions": {
+              "fallback": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "identifier_error": {
+            "cases": 100,
+            "decisions": {
+              "fallback": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "unsupported_assertion": {
+            "cases": 100,
+            "decisions": {
+              "abstain_conflict": 100
+            },
+            "exact_accuracy": 0.0
+          },
+          "venue_date_conflict": {
+            "cases": 100,
+            "decisions": {
+              "fallback": 100
+            },
+            "exact_accuracy": 1.0
+          },
+          "wrong_affiliation": {
+            "cases": 100,
+            "decisions": {
+              "abstain_conflict": 100
+            },
+            "exact_accuracy": 0.0
+          }
+        },
+        "decisions": {
+          "abstain_conflict": 200,
+          "fallback": 400
+        },
+        "mean_reliability_score": 0.28554166666666664
+      }
+    }
+  }
+}
