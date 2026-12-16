@@ -1,0 +1,41 @@
+{
+  "adjudication_required": true,
+  "benchmark": "verigraph-natural-conflicts",
+  "cap_per_category": 60,
+  "cases": 390,
+  "cases_by_category": {
+    "affiliation_unresolved": 60,
+    "citation_temporal_anomaly": 13,
+    "inactive_institution_affiliation": 56,
+    "institution_inception_conflict": 60,
+    "institution_name_variant": 60,
+    "publication_year_conflict": 38,
+    "title_variant": 43,
+    "work_type_taxonomy": 60
+  },
+  "cases_sha256": "8b4c9397936e9e1201f83aa4fa267603754471e6a23189145276a9ac2912ff91",
+  "labelled": false,
+  "limitations": [
+    "Cases are unlabelled natural conflicts, not ground-truth errors.",
+    "No repair accuracy may be quoted until human adjudication is complete.",
+    "Taxonomy/variant features are triage heuristics, not labels."
+  ],
+  "pool_by_category": {
+    "affiliation_unresolved": 403,
+    "citation_temporal_anomaly": 13,
+    "inactive_institution_affiliation": 56,
+    "institution_inception_conflict": 250,
+    "institution_name_variant": 494,
+    "publication_year_conflict": 38,
+    "title_variant": 43,
+    "work_type_taxonomy": 801
+  },
+  "pool_cases": 2098,
+  "seed": "verigraph-natural-conflicts-v1",
+  "splits": {
+    "test": 71,
+    "train": 228,
+    "validation": 91
+  },
+  "version": "0.1.0"
+}
