@@ -31,7 +31,7 @@ artefacts, not recomputed in the browser.
 
 - Controlled corruption: 600 cases, SHA-256 verified by project gate.
 - Natural conflicts: 390 published cases from a 2,098-case pool,
-  SHA-256 verified by project gate, 25/390 labelled after AI-assisted batch 1.
+  SHA-256 verified by project gate, 124/390 labelled after AI-assisted batch 1.
 - Synthetic and silver-labelled metrics must keep their status and
   limitation whenever quoted.
 

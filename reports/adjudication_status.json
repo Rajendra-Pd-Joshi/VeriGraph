@@ -5,6 +5,32 @@
     "kappa": null,
     "observed_agreement": null
   },
+  "audited_batch": {
+    "accepted": 89,
+    "audited": 224,
+    "batch": "audited_flagged_plus_sample",
+    "changed": 10,
+    "coverage_after": "124/390",
+    "coverage_fraction": 0.31794871794871793,
+    "date": "2026-12-16",
+    "final_labels_verified": {
+      "both_acceptable": 48,
+      "both_wrong": 21,
+      "contested": 2,
+      "first_correct": 6,
+      "insufficient_evidence": 1,
+      "not_a_conflict": 11,
+      "second_correct": 10
+    },
+    "limitations": [
+      "AI pre-labels and AI audit may anchor human verification; method and accept/change rates disclosed.",
+      "125 sampled-out low-risk AI pre-labels are not human-verified and were not imported.",
+      "Single adjudicator so far; kappa not measurable yet."
+    ],
+    "method": "AI pre-labelled 224 remaining sheet-A cases; Muse audited all 224 and flagged high/medium risk, suggested changes and a 25-case low-risk sample; Rajendra Prasad Joshi verified the 99 flagged rows with accept/change decisions and notes",
+    "sampled_out_low_risk_not_imported": 125,
+    "verified": 99
+  },
   "batch1": {
     "accept_rate": 0.96,
     "accepted": 24,
@@ -40,79 +66,81 @@
   "coverage_by_category": {
     "affiliation_unresolved": {
       "cases": 60,
-      "final_labelled": 6,
-      "fraction": 0.1
+      "final_labelled": 33,
+      "fraction": 0.55
     },
     "citation_temporal_anomaly": {
       "cases": 13,
-      "final_labelled": 1,
-      "fraction": 0.07692307692307693
+      "final_labelled": 5,
+      "fraction": 0.38461538461538464
     },
     "inactive_institution_affiliation": {
       "cases": 56,
-      "final_labelled": 4,
-      "fraction": 0.07142857142857142
+      "final_labelled": 12,
+      "fraction": 0.21428571428571427
     },
     "institution_inception_conflict": {
       "cases": 60,
-      "final_labelled": 2,
-      "fraction": 0.03333333333333333
+      "final_labelled": 32,
+      "fraction": 0.5333333333333333
     },
     "institution_name_variant": {
       "cases": 60,
-      "final_labelled": 4,
-      "fraction": 0.06666666666666667
+      "final_labelled": 15,
+      "fraction": 0.25
     },
     "publication_year_conflict": {
       "cases": 38,
-      "final_labelled": 1,
-      "fraction": 0.02631578947368421
+      "final_labelled": 9,
+      "fraction": 0.23684210526315788
     },
     "title_variant": {
       "cases": 43,
-      "final_labelled": 1,
-      "fraction": 0.023255813953488372
+      "final_labelled": 4,
+      "fraction": 0.09302325581395349
     },
     "work_type_taxonomy": {
       "cases": 60,
-      "final_labelled": 6,
-      "fraction": 0.1
+      "final_labelled": 14,
+      "fraction": 0.23333333333333334
     }
   },
   "coverage_by_split": {
     "test": {
       "cases": 71,
-      "final_labelled": 8,
-      "fraction": 0.11267605633802817
+      "final_labelled": 27,
+      "fraction": 0.38028169014084506
     },
     "train": {
       "cases": 228,
-      "final_labelled": 14,
-      "fraction": 0.06140350877192982
+      "final_labelled": 74,
+      "fraction": 0.32456140350877194
     },
     "validation": {
       "cases": 91,
-      "final_labelled": 3,
-      "fraction": 0.03296703296703297
+      "final_labelled": 23,
+      "fraction": 0.25274725274725274
     }
   },
   "disagreements_pending": [],
-  "final_labelled": 25,
+  "final_labelled": 124,
   "final_labels": {
-    "both_acceptable": 13,
-    "first_correct": 1,
-    "insufficient_evidence": 5,
-    "not_a_conflict": 5,
-    "second_correct": 1
+    "both_acceptable": 61,
+    "both_wrong": 21,
+    "contested": 2,
+    "first_correct": 7,
+    "insufficient_evidence": 6,
+    "not_a_conflict": 16,
+    "second_correct": 11
   },
-  "labelled_fraction": 0.0641025641025641,
+  "labelled_fraction": 0.31794871794871793,
   "limitations": [
     "Agreement is computed on the double-labelled overlap only.",
     "Single-adjudicator consensus is final by design, not verified truth.",
     "No accuracy may be quoted until disagreements are resolved and coverage is reported alongside it.",
-    "AI pre-labels may anchor human verification; accept/change rate and method are disclosed.",
-    "Single adjudicator so far; no inter-annotator agreement yet.",
-    "Coverage is 6.4%; no natural-conflict accuracy claim from batch 1 alone."
+    "AI pre-labels and AI audit may anchor human verification; method and accept/change rates disclosed.",
+    "125 sampled-out low-risk AI pre-labels are not human-verified and were not imported.",
+    "Single adjudicator so far; kappa not measurable yet."
   ],
-  "method": "AI pre-labelled; Rajendra Prasad Joshi verified each case and recorded accept/change with verification notes"
+  "method": "AI-assisted human adjudication with disclosed AI pre-labels, AI audit flagging, and human accept/change verification"
 }

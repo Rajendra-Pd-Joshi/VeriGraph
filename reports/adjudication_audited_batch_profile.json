@@ -1,0 +1,26 @@
+{
+  "accepted": 89,
+  "audited": 224,
+  "batch": "audited_flagged_plus_sample",
+  "changed": 10,
+  "coverage_after": "124/390",
+  "coverage_fraction": 0.31794871794871793,
+  "date": "2026-12-16",
+  "final_labels_verified": {
+    "both_acceptable": 48,
+    "both_wrong": 21,
+    "contested": 2,
+    "first_correct": 6,
+    "insufficient_evidence": 1,
+    "not_a_conflict": 11,
+    "second_correct": 10
+  },
+  "limitations": [
+    "AI pre-labels and AI audit may anchor human verification; method and accept/change rates disclosed.",
+    "125 sampled-out low-risk AI pre-labels are not human-verified and were not imported.",
+    "Single adjudicator so far; kappa not measurable yet."
+  ],
+  "method": "AI pre-labelled 224 remaining sheet-A cases; Muse audited all 224 and flagged high/medium risk, suggested changes and a 25-case low-risk sample; Rajendra Prasad Joshi verified the 99 flagged rows with accept/change decisions and notes",
+  "sampled_out_low_risk_not_imported": 125,
+  "verified": 99
+}

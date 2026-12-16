@@ -30,7 +30,7 @@ Claim ledger status counts: externally-gated 1, live-synthetic 1, mock-tested 1,
 - Hybrid 100% is a controlled-corruption synthetic ceiling.
 - Reliability recovery is a synthetic stress result with hand-set policy.
 - Lexical retrieval labels are silver labels; encoder is not pretrained.
-- Natural conflicts are 25/390 labelled (AI-assisted batch 1); triage is not accuracy.
+- Natural conflicts are 124/390 labelled (AI-assisted batches); triage is not accuracy.
 - PostgreSQL parity is fake-connection/dry-run tested, not live-verified.
 - Downstream provenance-aware perfection is by construction.
 
@@ -50,7 +50,7 @@ Claim ledger status counts: externally-gated 1, live-synthetic 1, mock-tested 1,
 
 - **GitHub Actions CI** (externally-gated): Workflow added manually at commit 8e73641; verify the first Actions run result before claiming CI green.
 - **GitHub Pages refresh** (externally-gated): Independently verify the refreshed 9-panel demo and headline stats on GitHub Pages.
-- **Natural-conflict adjudication** (partially-adjudicated): Continue adjudication batches and add a second adjudicator for kappa; currently 25/390 labelled (6.4%), AI-assisted batch 1.
+- **Natural-conflict adjudication** (partially-adjudicated): Continue adjudication batches and add a second adjudicator for kappa; currently 124/390 labelled (31.8%), AI-assisted batches.
 - **Entity merge review** (review-gated): Review 1,403 merge proposals and 19 contested identities before applying any merge.
 - **Live Docker/PostgreSQL/pgvector** (not-run): Run Compose, migration --apply, embedding population and /similar on a Docker/PostgreSQL host.
 
@@ -59,7 +59,7 @@ Claim ledger status counts: externally-gated 1, live-synthetic 1, mock-tested 1,
 - Built VeriGraph, a provenance-aware scholarly knowledge-graph repair prototype integrating OpenAlex, Crossref, ROR and Wikidata into 96,696 entities and 161,595 assertions.
 - Implemented assertion-level provenance, deterministic constraints, LangGraph human interrupt/resume, reliability/corroboration-aware abstention, RDF/SHACL export and a 9-panel evidence dashboard.
 - On a 600-case controlled-corruption benchmark, hybrid repair reached 100% exact repair with 33.3% human routing (synthetic ceiling, not real-world accuracy); reliability-aware abstention recovered misleading-evidence exact repair from 7.8% to 66.7% with full human routing in synthetic stress tests.
-- Published a 390-case natural-conflict benchmark for adjudication (25/390 labelled in AI-assisted batch 1) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants).
+- Published a 390-case natural-conflict benchmark for adjudication (124/390 labelled in AI-assisted batches) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants).
 
 ## Unsafe wording — do not use
 

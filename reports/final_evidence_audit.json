@@ -119,9 +119,9 @@
     {
       "claim_id": "natural-conflicts",
       "evidence": "reports/adjudication_status.json",
-      "limitation": "Batch 1 is AI-assisted human adjudication (AI pre-labels, human accept/change verification, 24 accepted / 1 changed). Coverage 6.4%, single adjudicator, kappa not measurable yet; no natural-conflict accuracy claim.",
+      "limitation": "AI-assisted human adjudication (AI pre-labels/audit, human accept/change verification). Coverage 31.8%, single adjudicator, kappa not measurable yet; no natural-conflict accuracy claim.",
       "status": "partially-adjudicated",
-      "value": "390 cases from a pool of 2,098; 25/390 labelled"
+      "value": "390 cases from a pool of 2,098; 124/390 labelled"
     },
     {
       "claim_id": "downstream-qa-naive",
@@ -161,7 +161,7 @@
     {
       "claim_id": "reliability-triage",
       "evidence": "reports/reliability_triage_results.json",
-      "limitation": "Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 25/390.",
+      "limitation": "Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 124/390.",
       "status": "unlabelled",
       "value": "balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56"
     },
@@ -221,7 +221,7 @@
     },
     {
       "gate": "Natural-conflict adjudication",
-      "next_action": "Continue adjudication batches and add a second adjudicator for kappa; currently 25/390 labelled (6.4%), AI-assisted batch 1.",
+      "next_action": "Continue adjudication batches and add a second adjudicator for kappa; currently 124/390 labelled (31.8%), AI-assisted batches.",
       "status": "partially-adjudicated"
     },
     {
@@ -240,7 +240,7 @@
     "Built VeriGraph, a provenance-aware scholarly knowledge-graph repair prototype integrating OpenAlex, Crossref, ROR and Wikidata into 96,696 entities and 161,595 assertions.",
     "Implemented assertion-level provenance, deterministic constraints, LangGraph human interrupt/resume, reliability/corroboration-aware abstention, RDF/SHACL export and a 9-panel evidence dashboard.",
     "On a 600-case controlled-corruption benchmark, hybrid repair reached 100% exact repair with 33.3% human routing (synthetic ceiling, not real-world accuracy); reliability-aware abstention recovered misleading-evidence exact repair from 7.8% to 66.7% with full human routing in synthetic stress tests.",
-    "Published a 390-case natural-conflict benchmark for adjudication (25/390 labelled in AI-assisted batch 1) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants)."
+    "Published a 390-case natural-conflict benchmark for adjudication (124/390 labelled in AI-assisted batches) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants)."
   ],
   "unsafe_wording": [
     "100% accurate knowledge-graph repair / production-ready autonomous repair.",

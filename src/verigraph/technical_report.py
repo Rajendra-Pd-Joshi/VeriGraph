@@ -194,9 +194,9 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             f"{evidence['adjudication_status']['final_labelled']}/390 labelled",
             EVIDENCE_FILES["adjudication_status"],
             "partially-adjudicated",
-            "Batch 1 is AI-assisted human adjudication (AI pre-labels, "
-            "human accept/change verification, 24 accepted / 1 changed). "
-            "Coverage 6.4%, single adjudicator, kappa not measurable yet; "
+            "AI-assisted human adjudication (AI pre-labels/audit, "
+            "human accept/change verification). "
+            "Coverage 31.8%, single adjudicator, kappa not measurable yet; "
             "no natural-conflict accuracy claim.",
         ),
         Claim(
@@ -257,7 +257,7 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             ", ".join(f"{name} {count}" for name, count in triage["triage"]["bands"].items()),
             EVIDENCE_FILES["reliability_triage"],
             "unlabelled",
-            "Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 25/390.",
+            "Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 124/390.",
         ),
         Claim(
             "lexical-retrieval",
@@ -508,7 +508,7 @@ from a pool of {_num(natural['pool_cases'])} across eight categories
 (title/year variants, affiliation resolution, institution inception and
 name variants, work-type taxonomy, citation temporal anomalies, inactive
 institutions), with an adjudication guide for human labelling. These
-cases are **mostly unlabelled** (25/390 after batch 1): no repair accuracy may be quoted on them
+cases are **mostly unlabelled** (124/390 after batch 1): no repair accuracy may be quoted on them
 until adjudication is complete. This is the benchmark that would
 support a real-world claim, and it is deliberately not claimed yet.
 Step 6.29 bands the cases for adjudication ({", ".join(f"{name} {count}" for name, count in triage['triage']['bands'].items())})
@@ -525,7 +525,7 @@ An OpenRouter gateway with model fallbacks, temperature-0 calls and
 input/output guardrails was run live with openai/gpt-4o-mini. A v1 pilot
 scored 33.0% exact on the 103-case test split with 15 guardrail failures;
 after action-definition prompt clarification and validation-feedback
-retries, validation scored 66.4% (107 cases) and the final test rerun
+retries, validation scored 631.8% (107 cases) and the final test rerun
 scored 48.5% exact with 55.3% human routing for USD 0.0200. This is a
 live model result on a synthetic benchmark, not real-world accuracy, and
 it trails rule-only and hybrid repair by a wide margin.
@@ -579,7 +579,7 @@ claim ledger in sync with the recorded artefacts.
 
 - Synthetic-benchmark scores (hybrid, ML) are ceilings on injected
   corruptions, not estimates of accuracy on natural conflict.
-- The natural-conflict benchmark is only 25/390 labelled; adjudication is the
+- The natural-conflict benchmark is only 124/390 labelled; adjudication is the
   critical path to any real-world repair claim.
 - No live Docker/PostgreSQL run has happened yet, and the first GitHub
   Actions run result is still unverified; both are recorded as

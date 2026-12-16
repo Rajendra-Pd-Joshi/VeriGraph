@@ -134,7 +134,7 @@ from a pool of 2,098 across eight categories
 (title/year variants, affiliation resolution, institution inception and
 name variants, work-type taxonomy, citation temporal anomalies, inactive
 institutions), with an adjudication guide for human labelling. These
-cases are **mostly unlabelled** (25/390 after batch 1): no repair accuracy may be quoted on them
+cases are **mostly unlabelled** (124/390 after batch 1): no repair accuracy may be quoted on them
 until adjudication is complete. This is the benchmark that would
 support a real-world claim, and it is deliberately not claimed yet.
 Step 6.29 bands the cases for adjudication (balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56)
@@ -151,7 +151,7 @@ An OpenRouter gateway with model fallbacks, temperature-0 calls and
 input/output guardrails was run live with openai/gpt-4o-mini. A v1 pilot
 scored 33.0% exact on the 103-case test split with 15 guardrail failures;
 after action-definition prompt clarification and validation-feedback
-retries, validation scored 66.4% (107 cases) and the final test rerun
+retries, validation scored 631.8% (107 cases) and the final test rerun
 scored 48.5% exact with 55.3% human routing for USD 0.0200. This is a
 live model result on a synthetic benchmark, not real-world accuracy, and
 it trails rule-only and hybrid repair by a wide margin.
@@ -205,7 +205,7 @@ claim ledger in sync with the recorded artefacts.
 
 - Synthetic-benchmark scores (hybrid, ML) are ceilings on injected
   corruptions, not estimates of accuracy on natural conflict.
-- The natural-conflict benchmark is only 25/390 labelled; adjudication is the
+- The natural-conflict benchmark is only 124/390 labelled; adjudication is the
   critical path to any real-world repair claim.
 - No live Docker/PostgreSQL run has happened yet, and the first GitHub
   Actions run result is still unverified; both are recorded as
@@ -236,13 +236,13 @@ copy: `reports/claim_ledger.json`.
 | `ml-structured` | 100.0% | synthetic-ceiling | `reports/ml_baseline_results.json` | Shows the synthetic benchmark is metadata-separable; the deterministic resolver, not the model, picks repair targets. |
 | `ml-text-only` | 56.3% | synthetic-ceiling | `reports/ml_baseline_results.json` | Titles/names carry little action signal; not a judgement on pretrained embeddings, which were not used. |
 | `ml-hard-ablation` | 90.3% | synthetic-ceiling | `reports/ml_baseline_results.json` | Remaining errors are identifier-error cases predicted as split; still a synthetic benchmark. |
-| `natural-conflicts` | 390 cases from a pool of 2,098; 25/390 labelled | partially-adjudicated | `reports/adjudication_status.json` | Batch 1 is AI-assisted human adjudication (AI pre-labels, human accept/change verification, 24 accepted / 1 changed). Coverage 6.4%, single adjudicator, kappa not measurable yet; no natural-conflict accuracy claim. |
+| `natural-conflicts` | 390 cases from a pool of 2,098; 124/390 labelled | partially-adjudicated | `reports/adjudication_status.json` | AI-assisted human adjudication (AI pre-labels/audit, human accept/change verification). Coverage 31.8%, single adjudicator, kappa not measurable yet; no natural-conflict accuracy claim. |
 | `downstream-qa-naive` | 40.1% over 2,081 questions | verified | `reports/downstream_qa_results.json` | Gold behaviour derives from assertion statuses and contested subjects are oversampled, so this is not a population rate or a factual-accuracy score. |
 | `downstream-qa-aware` | 100.0% | verified | `reports/downstream_qa_results.json` | Conformance by construction against status-derived gold; it measures answering/attribution behaviour, not truth. |
 | `rdf-shacl` | 1,521,787 triples, 0 SHACL violations | verified | `reports/rdf_validation_report.json` | SHACL conformance is structural validity of the export, not correctness of the underlying assertions. |
 | `misleading-evidence-hybrid` | 7.8% exact, 84.3% auto harmful | synthetic-stress | `reports/reliability_results.json` | Synthetic stress transform; shows provenance presence is not provenance truth. |
 | `reliability-aware-repair` | 66.7% exact, 100.0% human-routed, 0 auto-applied | synthetic-stress | `reports/reliability_results.json` | Hand-set priors/weights and synthetic corruptions; combined context+evidence corruption remains 0% exact but safely routed. |
-| `reliability-triage` | balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56 | unlabelled | `reports/reliability_triage_results.json` | Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 25/390. |
+| `reliability-triage` | balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56 | unlabelled | `reports/reliability_triage_results.json` | Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 124/390. |
 | `lexical-retrieval` | 94.4% / 0.908 | silver-labelled | `reports/embedding_results.json` | Silver labels from shared-identifier merge proposals; lexical feature hashing, not pretrained semantics or full-graph recall. |
 | `entity-resolution-audit` | 1,544 components, 1,403 merge proposals | verified | `reports/entity_resolution_results.json` | Verified inventory only; proposals are unreviewed and no merges have been applied. |
 | `postgres-api-parity` | 266,965 migration rows dry-run; 32,128 embedding rows dry-run | mock-tested | `reports/deployment_parity_results.json` | Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM. |

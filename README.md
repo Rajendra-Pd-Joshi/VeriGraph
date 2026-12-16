@@ -58,7 +58,7 @@ and limitation in the [claim ledger](reports/claim_ledger.json).
 | Live LLM-only baseline, gpt-4o-mini (test) | 48.5% exact, 55.3% human-routed, USD 0.0200 | live model, synthetic benchmark |
 | Stress ablations | ambiguous context 100.0% hybrid vs 0.0% rule-only; misleading evidence 7.8% hybrid vs 66.7% rule-only | synthetic stress test |
 | Reliability-aware repair (Step 6.28) | misleading evidence 66.7% exact, 100% human-routed, 0 auto-applied (hybrid: 7.8%, 84.3% auto harmful); clean 100.0% at unchanged 33.3% routing | synthetic stress test |
-| Natural-conflict benchmark | 390 cases from a 2,098-case pool; 25/390 labelled in AI-assisted batch 1 | partially adjudicated |
+| Natural-conflict benchmark | 390 cases from a 2,098-case pool; 124/390 labelled in AI-assisted batch 1 | partially adjudicated |
 | Reliability triage (Step 6.29) | 390 cases banded for adjudication: 165 balanced, 113 benign-variant candidates, 56 needs external evidence, 55 insufficient corroboration, 1 suggested leader; contested QA values ranked, never settled | unlabelled, no accuracy claimed |
 | Status-blind downstream consumer | 40.1% unsupported-claim rate over 2,081 questions | verified behaviour |
 | RDF export | 1,521,787 triples, 0 SHACL violations | verified |
@@ -162,7 +162,7 @@ technical report with claim ledger, an entity-resolution audit
 (identifier validation, duplicate components, non-destructive merge
 proposals), a blind adjudication workflow (stratified
 double-labelling, strict label import, per-category kappa; sheets blank,
-25/390 labelled after AI-assisted batch 1), and constraint C9 identifier canonicalisation (36
+124/390 labelled after AI-assisted batch 1), and constraint C9 identifier canonicalisation (36
 violations on a graph copy: 31 Unicode-dash DOIs, 2 malformed, 3
 collision groups; canonical store untouched), and component
 ablations with statistical analysis and stress scenarios (ambiguous
