@@ -276,7 +276,7 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             f"{_num(entity_resolution['components_by_tier']['merge_proposal'])} merge proposals",
             EVIDENCE_FILES["entity_resolution"],
             "verified",
-            "Verified inventory only; proposals are unreviewed and no merges have been applied.",
+            "Verified inventory; AI-assisted audit of 100-proposal sample with 54/54 flagged rows human-verified (Wilson 95% lower bound 93.4%); sampled-out rows unverified and no merges applied.",
         ),
         Claim(
             "postgres-api-parity",

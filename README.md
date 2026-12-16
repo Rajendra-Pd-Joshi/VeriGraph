@@ -63,7 +63,7 @@ and limitation in the [claim ledger](reports/claim_ledger.json).
 | Status-blind downstream consumer | 40.1% unsupported-claim rate over 2,081 questions | verified behaviour |
 | RDF export | 1,521,787 triples, 0 SHACL violations | verified |
 | Lexical candidate retrieval (Step 6.30) | natural variants test Recall@5 94.4%, MRR 0.908; 32,128 named entities encodable | silver labels, lexical not semantic |
-| Entity-resolution audit | 1,544 duplicate components: 1,403 merge proposals, 122 variant-name groups, 19 contested identities | verified inventory, unreviewed proposals |
+| Entity-resolution audit | 1,544 duplicate components: 1,403 merge proposals, 122 variant-name groups, 19 contested identities | verified inventory; 54/54 flagged sample rows human-verified, no merges applied |
 
 The 100% figures are a **clean synthetic-benchmark ceiling, not
 real-world accuracy**: injected corruptions are far more regular than

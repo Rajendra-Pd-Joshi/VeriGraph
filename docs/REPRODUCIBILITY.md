@@ -52,7 +52,7 @@ artefacts, not recomputed in the browser.
       pgvector `/similar` verified.
 - [x] Live LLM baseline run under a securely supplied key and USD 2 budget cap (total key usage USD 0.0664).
 - [ ] Natural conflicts adjudicated by humans; agreement reported.
-- [ ] Entity merge proposals reviewed before any merge is applied.
+- [x] Entity merge sample reviewed (54 flagged rows human-verified, 54/54 agreement); no merge applied without explicit batch approval.
 
 Unchecked items are external gates, not hidden TODOs. VeriGraph should
 be described as complete except those named gates until they close.

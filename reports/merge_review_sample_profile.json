@@ -1,0 +1,46 @@
+{
+  "method": "AI-assisted audit of a 100-proposal stratified sample; project owner human-verified the 54 flagged rows (all 19 contested identities, all 20 variant-name proposals, all non-approve suggestions, high/medium-risk rows and a 15-row low-risk sample). Sampled-out rows are not human-verified.",
+  "sample_size": 100,
+  "sample_composition": {
+    "contested_identity": 19,
+    "merge_proposal": 61,
+    "merge_proposal_variant_name": 20,
+    "Researcher": 72,
+    "Venue": 25,
+    "Work": 3
+  },
+  "audit_suggestions": {
+    "approve_merge": 95,
+    "reject_merge": 3,
+    "contested": 2,
+    "insufficient_evidence": 0
+  },
+  "audit_risk": {
+    "low": 69,
+    "medium": 26,
+    "high": 5
+  },
+  "human_verified": {
+    "rows": 54,
+    "agreement": 54,
+    "agreement_rate": 1.0,
+    "wilson_95_lower_bound": 0.9336,
+    "decisions": {
+      "approve_merge": 49,
+      "reject_merge": 3,
+      "contested": 2
+    },
+    "tiers": {
+      "contested_identity": 19,
+      "merge_proposal_variant_name": 20,
+      "merge_proposal": 15
+    },
+    "types": {
+      "Researcher": 44,
+      "Venue": 10,
+      "Work": 0
+    }
+  },
+  "interpretation": "On the human-verified flagged subset, audit suggestions matched owner judgement 54/54; Wilson 95% lower bound 93.4%. This is agreement on a risk-enriched subset, not a population merge-precision estimate for all 1,403 proposals, and sampled-out low-risk rows remain unverified. No merges were applied.",
+  "merges_applied": 0
+}

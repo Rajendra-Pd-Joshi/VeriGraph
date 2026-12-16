@@ -49,7 +49,7 @@ Claim ledger status counts: live-synthetic 1, mock-tested 1, not-run 1, partiall
 ## External gates / not done
 
 - **Natural-conflict adjudication** (partially-adjudicated): Continue adjudication batches and add a second adjudicator for kappa; currently 124/390 labelled (31.8%), AI-assisted batches.
-- **Entity merge review** (review-gated): Review 1,403 merge proposals and 19 contested identities before applying any merge.
+- **Entity merge review** (review-gated): 100-proposal stratified sample audited; 54 flagged rows human-verified with 54/54 agreement. Remaining proposals and sampled-out rows are unverified; explicit batch approval is still required before applying any merge.
 - **Live Docker/PostgreSQL/pgvector** (not-run): Run Compose, migration --apply, embedding population and /similar on a Docker/PostgreSQL host.
 
 ## Safe CV / motivation wording

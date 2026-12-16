@@ -132,7 +132,7 @@
       "claim": "Entity-resolution duplicate components / merge proposals",
       "claim_id": "entity-resolution-audit",
       "evidence": "reports/entity_resolution_results.json",
-      "limitation": "Verified inventory only; proposals are unreviewed and no merges have been applied.",
+      "limitation": "Verified inventory; AI-assisted audit of 100-proposal sample with 54/54 flagged rows human-verified (Wilson 95% lower bound 93.4%); sampled-out rows unverified and no merges applied.",
       "status": "verified",
       "value": "1,544 components, 1,403 merge proposals"
     },
