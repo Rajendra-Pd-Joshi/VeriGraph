@@ -9,31 +9,55 @@
     body { margin: 0; background: #0b1020; color: #eef2ff; }
     main { max-width: 1120px; margin: auto; padding: 40px 20px 64px; }
     h1 { font-size: clamp(2.4rem, 7vw, 5rem); line-height: .95; margin: 0 0 16px; }
-    h2 { margin-top: 44px; }
+    h2 { margin-top: 48px; }
     .lead { font-size: 1.2rem; color: #c7d2fe; max-width: 820px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(170px,1fr)); gap: 14px; margin: 28px 0; }
     .card { background: #151c33; border: 1px solid #2b3763; border-radius: 16px; padding: 18px; }
     .value { font-size: 2rem; font-weight: 800; }
     .label, .muted { color: #aab6dd; }
+    .tablewrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; background: #11182e; }
-    th, td { text-align: left; padding: 12px; border-bottom: 1px solid #2b3763; vertical-align: top; }
-    select, button { font: inherit; padding: 10px 14px; border-radius: 10px; border: 1px solid #46579a; background: #1b2547; color: inherit; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #2b3763; vertical-align: top; }
+    select, button, input { font: inherit; padding: 10px 14px; border-radius: 10px; border: 1px solid #46579a; background: #1b2547; color: inherit; }
+    input { min-width: min(420px, 90vw); }
     pre { overflow: auto; background: #080d1a; padding: 16px; border-radius: 12px; white-space: pre-wrap; }
     .diff { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 14px; }
     .warn { border-left: 4px solid #fbbf24; padding-left: 14px; color: #fde68a; }
+    .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .82rem; border: 1px solid #46579a; }
+    .contested { color: #fca5a5; border-color: #b91c1c; }
+    .unknown { color: #fde68a; border-color: #b45309; }
+    .active { color: #86efac; border-color: #15803d; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 16px 0; }
+    .controls label { display: grid; gap: 6px; }
+    svg { width: 100%; height: auto; background: #080d1a; border-radius: 12px; }
     a { color: #93c5fd; }
   </style>
 </head>
 <body>
 <main>
-  <p class="muted">OpenAlex · Crossref · ROR</p>
+  <p class="muted">OpenAlex · Crossref · ROR · Wikidata</p>
   <h1>VeriGraph</h1>
-  <p class="lead">Provenance-aware heterogeneous data integration and knowledge-graph repair with constraint validation and human oversight.</p>
-  <section class="grid" id="stats"></section>
+  <p class="lead">Provenance-aware heterogeneous data integration and knowledge-graph repair with constraint validation and human oversight. Contested and unknown assertions are shown with their status and source — never merged into a single settled value.</p>
+  <section class="grid" id="stats" aria-label="Graph statistics"></section>
 
-  <h2>Results</h2>
-  <div id="results"></div>
-  <p class="warn">Hybrid 100% is a controlled-corruption ceiling under clean synthetic evidence, not real-world accuracy. LLM-only evaluation is pending.</p>
+  <h2>Graph explorer</h2>
+  <p class="muted">Static snapshot: full-graph counts, plus the most-contested subjects with their competing values and bounded neighbourhoods (<code>cites</code> edges excluded, truncation flagged). Full search over all entities runs through the read-only API (<code>/search</code>, <code>/entity</code>, <code>/neighbourhood</code>, <code>/contested</code>); the search below covers the shipped snapshot only.</p>
+  <div class="controls">
+    <label>Search snapshot <input id="explorer-search" type="search" placeholder="e.g. knowledge graph"></label>
+    <label>Contested subject <select id="explorer-select"></select></label>
+    <label>Edge predicate <select id="predicate-filter"><option value="">all predicates</option></select></label>
+    <label>Edge status <select id="status-filter">
+      <option value="">all statuses</option><option>active</option>
+      <option>contested</option><option>unknown</option></select></label>
+  </div>
+  <div id="explorer-detail"></div>
+  <h3>Neighbourhood</h3>
+  <div id="explorer-graph"></div>
+  <div class="tablewrap" id="explorer-edges"></div>
+
+  <h2>Evaluation dashboard</h2>
+  <p class="muted">Every number below is copied from the named report file by <code>scripts/build_explorer.py</code>; limitations travel with the panel. Nothing is recomputed in the browser.</p>
+  <div id="dashboard"></div>
 
   <h2>Repair review</h2>
   <label>Benchmark case <select id="case-select"></select></label>
@@ -44,31 +68,178 @@
   </div>
 
   <h2>Violation queue</h2>
-  <div id="violations"></div>
+  <div class="tablewrap" id="violations"></div>
 
   <h2>Method</h2>
-  <p>Fragmented scholarly records become assertion-level graph facts with source provenance. Deterministic constraints produce a ranked violation queue. A typed repair agent proposes evidence-backed repairs, a validator checks them, and ambiguous identity or affiliation repairs go to human review. The agent cannot write canonical graph facts directly.</p>
+  <p>Fragmented scholarly records become assertion-level graph facts with source provenance. Deterministic constraints produce a ranked violation queue. A typed repair agent proposes evidence-backed repairs, a validator checks them, and ambiguous identity or affiliation repairs go to human review. The agent cannot write canonical graph facts directly, and the explorer API is read-only.</p>
   <p><a href="https://github.com/Rajendra-Pd-Joshi/VeriGraph">Source code and reports on GitHub</a></p>
 </main>
 <script>
 const fmt = n => Number(n).toLocaleString('en-US');
-const pct = n => `${(n * 100).toFixed(1)}%`;
-fetch('demo-data.json').then(r => r.json()).then(data => {
-  const labels = {works:'Selected works',entities:'Graph entities',assertions:'Provenance assertions',violations:'Ranked violations',benchmark_cases:'Benchmark cases',human_review:'Human-review items'};
-  document.querySelector('#stats').innerHTML = Object.entries(data.stats).map(([k,v]) => `<article class="card"><div class="value">${fmt(v)}</div><div class="label">${labels[k]}</div></article>`).join('');
-  const methods = data.results.methods;
-  document.querySelector('#results').innerHTML = `<table><thead><tr><th>Method</th><th>Exact repair</th><th>Test split</th><th>Human routing</th></tr></thead><tbody>${Object.entries(methods).map(([name,m]) => `<tr><td>${name.replace('_','-')}</td><td>${pct(m.exact_repair_accuracy)}</td><td>${pct(m.by_split.test)}</td><td>${pct(m.human_routing_rate)}</td></tr>`).join('')}</tbody></table>`;
+const pct = n => n == null ? '—' : `${(n * 100).toFixed(1)}%`;
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const badge = s => `<span class="badge ${esc(s)}">${esc(s)}</span>`;
+const table = (head, rows) =>
+  `<div class="tablewrap"><table><thead><tr>${head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+async function loadJson(name) {
+  const r = await fetch(name);
+  if (!r.ok) throw new Error(name);
+  return r.json();
+}
+Promise.allSettled([loadJson('demo-data.json'), loadJson('explorer-data.json')])
+.then(([demoR, explorerR]) => {
+  const demo = demoR.status === 'fulfilled' ? demoR.value : null;
+  const explorer = explorerR.status === 'fulfilled' ? explorerR.value : null;
+  const stats = explorer ? {
+    entities: explorer.summary.entities,
+    assertions: explorer.summary.assertions,
+    contested_subjects: explorer.summary.contested_subjects,
+    contested: explorer.summary.statuses.contested,
+    unknown: explorer.summary.statuses.unknown,
+    benchmark_cases: demo?.stats?.benchmark_cases,
+  } : demo.stats;
+  const labels = {works:'Selected works',entities:'Graph entities',assertions:'Provenance assertions',
+    violations:'Ranked violations',benchmark_cases:'Benchmark cases',human_review:'Human-review items',
+    contested_subjects:'Contested subjects',contested:'Contested assertions',unknown:'Unknown assertions'};
+  document.querySelector('#stats').innerHTML = Object.entries(stats)
+    .filter(([,v]) => v != null)
+    .map(([k,v]) => `<article class="card"><div class="value">${fmt(v)}</div><div class="label">${esc(labels[k] || k)}</div></article>`).join('');
+  if (explorer) { renderExplorer(explorer); renderDashboard(explorer.dashboard); }
+  if (demo) renderDemo(demo);
+});
+function renderExplorer(explorer) {
+  const examples = explorer.contested_examples;
+  const select = document.querySelector('#explorer-select');
+  const search = document.querySelector('#explorer-search');
+  const predicateFilter = document.querySelector('#predicate-filter');
+  const statusFilter = document.querySelector('#status-filter');
+  const fillSelect = (list) => {
+    select.innerHTML = list.map(({example, index}) =>
+      `<option value="${index}">${esc(example.queue.canonical_name || example.queue.subject_id)} (${example.queue.contested_assertions} contested)</option>`).join('')
+      || '<option value="">no snapshot match</option>';
+  };
+  fillSelect(examples.map((example, index) => ({example, index})));
+  search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase();
+    const matches = examples.map((example, index) => ({example, index})).filter(({example}) =>
+      !q || JSON.stringify(example).toLowerCase().includes(q));
+    fillSelect(matches);
+    show();
+  });
+  const show = () => {
+    const example = examples[Number(select.value)];
+    const detailEl = document.querySelector('#explorer-detail');
+    const graphEl = document.querySelector('#explorer-graph');
+    const edgesEl = document.querySelector('#explorer-edges');
+    if (!example) { detailEl.textContent = 'No contested subject in the snapshot matches.'; graphEl.innerHTML=''; edgesEl.innerHTML=''; return; }
+    const {queue, detail, neighbourhood} = example;
+    const competing = queue.values.map(v =>
+      `<tr><td>${esc(v.predicate)}</td><td>${esc(v.literal_value ?? v.object_id)}</td><td>${esc(v.source)}</td><td>${badge('contested')}</td></tr>`);
+    const groups = detail.predicates.map(p =>
+      `<tr><td>${esc(p.predicate)}</td><td>${p.values.slice(0,4).map(esc).join('<br>')}${p.values.length>4?`<br><span class="muted">+${p.values.length-4} more</span>`:''}</td>` +
+      `<td>${Object.entries(p.statuses).map(([s,n])=>`${badge(s)} ${n}`).join(' ')}</td>` +
+      `<td>${Object.entries(p.sources).map(([s,n])=>`${esc(s)} ${n}`).join(', ')}</td></tr>`);
+    detailEl.innerHTML =
+      `<h3>${esc(queue.canonical_name || queue.subject_id)}</h3>` +
+      `<p class="muted">${esc(queue.entity_type)} · ${esc(queue.subject_id)} · ` +
+      `${detail.outgoing_total} outgoing / ${detail.incoming_total} incoming assertions` +
+      `${detail.truncated ? ' · assertion list truncated in snapshot' : ''}</p>` +
+      `<h4>Competing values (not merged)</h4>` +
+      table(['Predicate','Value','Source','Status'], competing) +
+      `<h4>All predicates</h4>` +
+      table(['Predicate','Values','Statuses','Sources'], groups);
+    const predicates = [...new Set(neighbourhood.edges.map(e => e.predicate))].sort();
+    const current = predicateFilter.value;
+    predicateFilter.innerHTML = '<option value="">all predicates</option>' +
+      predicates.map(p => `<option ${p===current?'selected':''}>${esc(p)}</option>`).join('');
+    const edges = neighbourhood.edges.filter(e =>
+      (!predicateFilter.value || e.predicate === predicateFilter.value) &&
+      (!statusFilter.value || e.status === statusFilter.value));
+    const nameOf = id => neighbourhood.nodes.find(n => n.entity_id === id)?.canonical_name || id;
+    edgesEl.innerHTML =
+      `<p class="muted">${edges.length} of ${neighbourhood.edges.length} neighbourhood edges shown` +
+      `${neighbourhood.truncated ? ' · neighbourhood truncated at node cap' : ''}` +
+      ` · excluded predicates: ${neighbourhood.excluded_predicates.map(esc).join(', ') || 'none'}</p>` +
+      table(['Subject','Predicate','Object','Status','Source'], edges.map(e =>
+        `<tr><td>${esc(nameOf(e.subject_id))}</td><td>${esc(e.predicate)}</td><td>${esc(nameOf(e.object_id))}</td><td>${badge(e.status)}</td><td>${esc(e.source)}</td></tr>`));
+    graphEl.innerHTML = neighbourhoodSvg(neighbourhood, new Set(edges.map(e => e.assertion_id)));
+  };
+  select.addEventListener('change', show);
+  predicateFilter.addEventListener('change', show);
+  statusFilter.addEventListener('change', show);
+  show();
+}
+function neighbourhoodSvg(hood, visibleEdgeIds) {
+  const W = 1060, H = 420, cx = W/2, cy = H/2;
+  const others = hood.nodes.filter(n => n.entity_id !== hood.root);
+  const pos = new Map([[hood.root, [cx, cy]]]);
+  others.forEach((n, i) => {
+    const angle = (2 * Math.PI * i) / Math.max(others.length, 1);
+    const radius = n.depth <= 1 ? 165 : 195;
+    pos.set(n.entity_id, [cx + radius * 2.4 * Math.cos(angle) * 0.62,
+                          cy + radius * Math.sin(angle)]);
+  });
+  const colour = {contested:'#f87171', unknown:'#fbbf24', active:'#475569'};
+  const lines = hood.edges.filter(e => visibleEdgeIds.has(e.assertion_id)).map(e => {
+    const [x1,y1] = pos.get(e.subject_id) || [cx,cy];
+    const [x2,y2] = pos.get(e.object_id) || [cx,cy];
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${colour[e.status]||'#475569'}" stroke-width="${e.status==='active'?1:2}"><title>${esc(e.predicate)} (${esc(e.status)}, ${esc(e.source)})</title></line>`;
+  }).join('');
+  const circles = hood.nodes.map(n => {
+    const [x,y] = pos.get(n.entity_id);
+    const root = n.entity_id === hood.root;
+    const label = (n.canonical_name || n.entity_id).slice(0, 34);
+    return `<g><circle cx="${x}" cy="${y}" r="${root?11:7}" fill="${root?'#93c5fd':'#1e293b'}" stroke="#93c5fd">` +
+      `<title>${esc(n.entity_type)}: ${esc(n.canonical_name || n.entity_id)}</title></circle>` +
+      `<text x="${x+10}" y="${y+4}" fill="#cbd5e1" font-size="11">${esc(label)}</text></g>`;
+  }).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Neighbourhood graph, ${hood.nodes.length} nodes, ${hood.edges.length} edges">${lines}${circles}</svg>`;
+}
+function renderDashboard(dashboard) {
+  const renderers = {
+    repair_benchmark: d => table(['Method','Cases','Exact repair','Human routing'],
+      Object.entries(d.methods).map(([name,m]) =>
+        `<tr><td>${esc(name)}</td><td>${fmt(m.cases)}</td><td>${pct(m.exact_repair_accuracy)}</td><td>${pct(m.human_routing_rate)}</td></tr>`)),
+    ml_baseline: d => table(['Configuration','Test exact repair'],
+      Object.entries(d.test_exact_repair_accuracy).map(([name,v]) =>
+        `<tr><td>${esc(name)}</td><td>${pct(v)}</td></tr>`)),
+    downstream_qa: d => table(['Strategy','Exact','Unsupported claims','Source-set recall'],
+      Object.entries(d.strategies).map(([name,s]) =>
+        `<tr><td>${esc(name)}</td><td>${pct(s.exact_accuracy)}</td><td>${pct(s.unsupported_claim_rate)}</td><td>${pct(s.mean_source_set_recall)}</td></tr>`)) +
+      `<p class="muted">${fmt(d.questions)} questions; gold behaviours ${esc(JSON.stringify(d.gold_behaviours))}</p>`,
+    rdf_shacl: d => `<p>${fmt(d.total_triples)} triples · ${fmt(d.entities_exported)} entities · ` +
+      `SHACL conforms: ${d.validation.conforms} · violations: ${fmt(d.validation.violations)}</p>`,
+    natural_conflicts: d => `<p>${fmt(d.cases)} sampled cases from a ${fmt(d.pool_cases)}-case pool · labelled: ${d.labelled}</p>` +
+      table(['Category','Cases'], Object.entries(d.cases_by_category).map(([k,v]) =>
+        `<tr><td>${esc(k)}</td><td>${fmt(v)}</td></tr>`)),
+  };
+  document.querySelector('#dashboard').innerHTML = dashboard.panels.map(panel =>
+    `<section class="card" style="margin:14px 0"><h3>${esc(panel.title)}</h3>` +
+    `<p class="muted">Source: <code>${esc(panel.source)}</code> · status: ${esc(panel.status)}</p>` +
+    (panel.status === 'ok' && renderers[panel.id] ? renderers[panel.id](panel.data)
+      : '<p class="warn">Report missing — no numbers shown rather than invented ones.</p>') +
+    (panel.limitations.length
+      ? `<ul>${panel.limitations.map(l => `<li class="muted">${esc(l)}</li>`).join('')}</ul>` : '') +
+    `</section>`).join('');
+}
+function renderDemo(data) {
   const select = document.querySelector('#case-select');
-  select.innerHTML = data.samples.map((c,i) => `<option value="${i}">${c.case_type.replaceAll('_',' ')}</option>`).join('');
+  select.innerHTML = data.samples.map((c,i) =>
+    `<option value="${i}">${esc(c.case_type.replaceAll('_',' '))}</option>`).join('');
   const show = () => {
     const c = data.samples[Number(select.value)];
-    document.querySelector('#corrupted').textContent = JSON.stringify({work:c.work.title, assertion:c.corrupted_assertion}, null, 2);
+    document.querySelector('#corrupted').textContent =
+      JSON.stringify({work:c.work.title, assertion:c.corrupted_assertion}, null, 2);
     document.querySelector('#repair').textContent = JSON.stringify(c.expected_repair, null, 2);
     document.querySelector('#evidence').textContent = JSON.stringify(c.evidence, null, 2);
   };
   select.addEventListener('change', show); show();
-  document.querySelector('#violations').innerHTML = `<table><thead><tr><th>Rank</th><th>Constraint</th><th>Severity</th><th>Explanation</th></tr></thead><tbody>${data.violations.map(v => `<tr><td>${v.rank}</td><td>${v.constraint_id}</td><td>${v.severity}</td><td>${v.explanation}</td></tr>`).join('')}</tbody></table>`;
-});
+  document.querySelector('#violations').innerHTML = table(
+    ['Rank','Constraint','Severity','Explanation'],
+    data.violations.map(v =>
+      `<tr><td>${v.rank}</td><td>${esc(v.constraint_id)}</td><td>${esc(v.severity)}</td><td>${esc(v.explanation)}</td></tr>`));
+}
 </script>
 </body>
 </html>
