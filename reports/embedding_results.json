@@ -1,0 +1,400 @@
+{
+  "candidate_pool_entities": 3047,
+  "components": 1522,
+  "database": "data/snapshots/verigraph-phase-a-20261215T180352Z/graph/verigraph.sqlite",
+  "dimension": 384,
+  "evaluation": "verigraph-lexical-candidate-retrieval",
+  "excluded_contested_components": 19,
+  "graph_population": {
+    "dimension": 384,
+    "encoder": "signed feature hashing of word unigrams/bigrams and character 3-5-grams",
+    "external_credentials_required": false,
+    "model": "verigraph-lexical-hash-384-v1",
+    "pretrained": false,
+    "rows": 32128,
+    "sha256": "241d13038dcd9bd7077b71a08b8047b71395cc85a6b5f8ca674c48187dfb8a4a"
+  },
+  "leakage_controls": [
+    "Entity IDs and strong identifiers are excluded from encoded/query text.",
+    "Query entity is removed from its candidate pool (leave-one-entity-out).",
+    "Components are split as units; no component appears in multiple splits.",
+    "Exact-name components are transformed before querying and reported separately from natural variants.",
+    "Contested shared-identifier components are excluded."
+  ],
+  "limitations": [
+    "Silver labels come from shared strong identifiers in Step 6.24 merge proposals, not human adjudication; proposals remain unapplied.",
+    "The encoder is lexical feature hashing, not a pretrained semantic embedding model; synonyms and cross-language aliases are only captured when surface forms overlap.",
+    "Candidate pool is limited to entities already in merge-proposal components, so Recall@k is not full-graph candidate-generation recall.",
+    "Transformed exact-name queries are synthetic perturbations, reported separately and not treated as natural alias evidence.",
+    "Hash collisions at 384 dimensions can create false similarity; scores are ranking signals for review, not merge decisions."
+  ],
+  "model": "verigraph-lexical-hash-384-v1",
+  "queries": {
+    "natural_variant": 246,
+    "natural_variant:test": 54,
+    "natural_variant:train": 148,
+    "natural_variant:validation": 44,
+    "transformed_exact": 2801,
+    "transformed_exact:test": 544,
+    "transformed_exact:train": 1663,
+    "transformed_exact:validation": 594
+  },
+  "split_policy": "deterministic SHA-256 component split 60/20/20; encoder has no fitted parameters",
+  "tasks": {
+    "natural_variant": {
+      "all": {
+        "char_trigram_jaccard": {
+          "mean_rank": 1.2926829268292683,
+          "median_rank": 1.0,
+          "mrr": 0.9668655476877349,
+          "queries": 246,
+          "recall_at_1": 0.9552845528455285,
+          "recall_at_10": 0.991869918699187,
+          "recall_at_5": 0.991869918699187
+        },
+        "lexical_hash_384": {
+          "mean_rank": 1.9471544715447155,
+          "median_rank": 1.0,
+          "mrr": 0.9182633642461475,
+          "queries": 246,
+          "recall_at_1": 0.8983739837398373,
+          "recall_at_10": 0.9715447154471545,
+          "recall_at_5": 0.9552845528455285
+        },
+        "token_jaccard": {
+          "mean_rank": 2.2195121951219514,
+          "median_rank": 1.0,
+          "mrr": 0.911426944792626,
+          "queries": 246,
+          "recall_at_1": 0.8861788617886179,
+          "recall_at_10": 0.9634146341463414,
+          "recall_at_5": 0.9512195121951219
+        }
+      },
+      "test": {
+        "char_trigram_jaccard": {
+          "mean_rank": 1.1666666666666667,
+          "median_rank": 1.0,
+          "mrr": 0.9512345679012346,
+          "queries": 54,
+          "recall_at_1": 0.9259259259259259,
+          "recall_at_10": 1.0,
+          "recall_at_5": 1.0
+        },
+        "lexical_hash_384": {
+          "mean_rank": 1.7777777777777777,
+          "median_rank": 1.0,
+          "mrr": 0.9083938513677076,
+          "queries": 54,
+          "recall_at_1": 0.8888888888888888,
+          "recall_at_10": 0.9814814814814815,
+          "recall_at_5": 0.9444444444444444
+        },
+        "token_jaccard": {
+          "mean_rank": 1.8518518518518519,
+          "median_rank": 1.0,
+          "mrr": 0.9022051840679292,
+          "queries": 54,
+          "recall_at_1": 0.8703703703703703,
+          "recall_at_10": 0.9444444444444444,
+          "recall_at_5": 0.9444444444444444
+        }
+      },
+      "train": {
+        "char_trigram_jaccard": {
+          "mean_rank": 1.0810810810810811,
+          "median_rank": 1.0,
+          "mrr": 0.9801801801801802,
+          "queries": 148,
+          "recall_at_1": 0.972972972972973,
+          "recall_at_10": 1.0,
+          "recall_at_5": 1.0
+        },
+        "lexical_hash_384": {
+          "mean_rank": 2.1013513513513513,
+          "median_rank": 1.0,
+          "mrr": 0.9232286416109945,
+          "queries": 148,
+          "recall_at_1": 0.9054054054054054,
+          "recall_at_10": 0.9662162162162162,
+          "recall_at_5": 0.9594594594594594
+        },
+        "token_jaccard": {
+          "mean_rank": 2.27027027027027,
+          "median_rank": 1.0,
+          "mrr": 0.9127900169276476,
+          "queries": 148,
+          "recall_at_1": 0.8851351351351351,
+          "recall_at_10": 0.972972972972973,
+          "recall_at_5": 0.9594594594594594
+        }
+      },
+      "validation": {
+        "char_trigram_jaccard": {
+          "mean_rank": 2.159090909090909,
+          "median_rank": 1.0,
+          "mrr": 0.9412634408602151,
+          "queries": 44,
+          "recall_at_1": 0.9318181818181818,
+          "recall_at_10": 0.9545454545454546,
+          "recall_at_5": 0.9545454545454546
+        },
+        "lexical_hash_384": {
+          "mean_rank": 1.6363636363636365,
+          "median_rank": 1.0,
+          "mrr": 0.9136745607333843,
+          "queries": 44,
+          "recall_at_1": 0.8863636363636364,
+          "recall_at_10": 0.9772727272727273,
+          "recall_at_5": 0.9545454545454546
+        },
+        "token_jaccard": {
+          "mean_rank": 2.5,
+          "median_rank": 1.0,
+          "mrr": 0.9181596812278631,
+          "queries": 44,
+          "recall_at_1": 0.9090909090909091,
+          "recall_at_10": 0.9545454545454546,
+          "recall_at_5": 0.9318181818181818
+        }
+      }
+    },
+    "transformed_exact": {
+      "all": {
+        "char_trigram_jaccard": {
+          "mean_rank": 6.685469475187433,
+          "median_rank": 1.0,
+          "mrr": 0.8912880925365004,
+          "queries": 2801,
+          "recall_at_1": 0.867547304534095,
+          "recall_at_10": 0.9453766511960014,
+          "recall_at_5": 0.9253837915030346
+        },
+        "lexical_hash_384": {
+          "mean_rank": 8.540878257765083,
+          "median_rank": 1.0,
+          "mrr": 0.9010248520094746,
+          "queries": 2801,
+          "recall_at_1": 0.8721885041056765,
+          "recall_at_10": 0.9725098179221706,
+          "recall_at_5": 0.9496608354159228
+        },
+        "token_jaccard": {
+          "mean_rank": 6.651553016779721,
+          "median_rank": 1.0,
+          "mrr": 0.8882556888404821,
+          "queries": 2801,
+          "recall_at_1": 0.8507675830060693,
+          "recall_at_10": 0.9628704034273474,
+          "recall_at_5": 0.9368082827561585
+        }
+      },
+      "test": {
+        "char_trigram_jaccard": {
+          "mean_rank": 7.0036764705882355,
+          "median_rank": 1.0,
+          "mrr": 0.9111912169409683,
+          "queries": 544,
+          "recall_at_1": 0.8915441176470589,
+          "recall_at_10": 0.9540441176470589,
+          "recall_at_5": 0.9393382352941176
+        },
+        "lexical_hash_384": {
+          "mean_rank": 9.959558823529411,
+          "median_rank": 1.0,
+          "mrr": 0.9175263098830737,
+          "queries": 544,
+          "recall_at_1": 0.8933823529411765,
+          "recall_at_10": 0.9742647058823529,
+          "recall_at_5": 0.9613970588235294
+        },
+        "token_jaccard": {
+          "mean_rank": 6.270220588235294,
+          "median_rank": 1.0,
+          "mrr": 0.9102664806450875,
+          "queries": 544,
+          "recall_at_1": 0.8786764705882353,
+          "recall_at_10": 0.9650735294117647,
+          "recall_at_5": 0.9466911764705882
+        }
+      },
+      "train": {
+        "char_trigram_jaccard": {
+          "mean_rank": 6.708959711365003,
+          "median_rank": 1.0,
+          "mrr": 0.8723104450374237,
+          "queries": 1663,
+          "recall_at_1": 0.846662657847264,
+          "recall_at_10": 0.930847865303668,
+          "recall_at_5": 0.9079975947083584
+        },
+        "lexical_hash_384": {
+          "mean_rank": 9.157546602525557,
+          "median_rank": 1.0,
+          "mrr": 0.8851777788735307,
+          "queries": 1663,
+          "recall_at_1": 0.85207456404089,
+          "recall_at_10": 0.9687312086590499,
+          "recall_at_5": 0.9404690318701142
+        },
+        "token_jaccard": {
+          "mean_rank": 7.011425135297655,
+          "median_rank": 1.0,
+          "mrr": 0.8719490126436463,
+          "queries": 1663,
+          "recall_at_1": 0.8310282621767889,
+          "recall_at_10": 0.957907396271798,
+          "recall_at_5": 0.9266386049308478
+        }
+      },
+      "validation": {
+        "char_trigram_jaccard": {
+          "mean_rank": 6.328282828282828,
+          "median_rank": 1.0,
+          "mrr": 0.9261913385212375,
+          "queries": 594,
+          "recall_at_1": 0.9040404040404041,
+          "recall_at_10": 0.9781144781144782,
+          "recall_at_5": 0.9612794612794613
+        },
+        "lexical_hash_384": {
+          "mean_rank": 5.515151515151516,
+          "median_rank": 1.0,
+          "mrr": 0.9302788748071799,
+          "queries": 594,
+          "recall_at_1": 0.9090909090909091,
+          "recall_at_10": 0.9814814814814815,
+          "recall_at_5": 0.9646464646464646
+        },
+        "token_jaccard": {
+          "mean_rank": 5.993265993265993,
+          "median_rank": 1.0,
+          "mrr": 0.9137508601765633,
+          "queries": 594,
+          "recall_at_1": 0.8804713804713805,
+          "recall_at_10": 0.9747474747474747,
+          "recall_at_5": 0.9562289562289562
+        }
+      }
+    }
+  },
+  "test_by_entity_type": {
+    "natural_variant:Researcher": {
+      "char_trigram_jaccard": {
+        "mean_rank": 1.1875,
+        "median_rank": 1.0,
+        "mrr": 0.9451388888888889,
+        "queries": 48,
+        "recall_at_1": 0.9166666666666666,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      },
+      "lexical_hash_384": {
+        "mean_rank": 1.875,
+        "median_rank": 1.0,
+        "mrr": 0.896943082788671,
+        "queries": 48,
+        "recall_at_1": 0.875,
+        "recall_at_10": 0.9791666666666666,
+        "recall_at_5": 0.9375
+      },
+      "token_jaccard": {
+        "mean_rank": 1.9583333333333333,
+        "median_rank": 1.0,
+        "mrr": 0.8899808320764203,
+        "queries": 48,
+        "recall_at_1": 0.8541666666666666,
+        "recall_at_10": 0.9375,
+        "recall_at_5": 0.9375
+      }
+    },
+    "natural_variant:Venue": {
+      "char_trigram_jaccard": {
+        "mean_rank": 1.0,
+        "median_rank": 1.0,
+        "mrr": 1.0,
+        "queries": 6,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      },
+      "lexical_hash_384": {
+        "mean_rank": 1.0,
+        "median_rank": 1.0,
+        "mrr": 1.0,
+        "queries": 6,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      },
+      "token_jaccard": {
+        "mean_rank": 1.0,
+        "median_rank": 1.0,
+        "mrr": 1.0,
+        "queries": 6,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      }
+    },
+    "transformed_exact:Researcher": {
+      "char_trigram_jaccard": {
+        "mean_rank": 8.633663366336634,
+        "median_rank": 1.0,
+        "mrr": 0.9186905528236822,
+        "queries": 404,
+        "recall_at_1": 0.900990099009901,
+        "recall_at_10": 0.9579207920792079,
+        "recall_at_5": 0.943069306930693
+      },
+      "lexical_hash_384": {
+        "mean_rank": 12.638613861386139,
+        "median_rank": 1.0,
+        "mrr": 0.9430297253459723,
+        "queries": 404,
+        "recall_at_1": 0.9282178217821783,
+        "recall_at_10": 0.9801980198019802,
+        "recall_at_5": 0.9678217821782178
+      },
+      "token_jaccard": {
+        "mean_rank": 7.74009900990099,
+        "median_rank": 1.0,
+        "mrr": 0.9214921869277368,
+        "queries": 404,
+        "recall_at_1": 0.8985148514851485,
+        "recall_at_10": 0.9653465346534653,
+        "recall_at_5": 0.948019801980198
+      }
+    },
+    "transformed_exact:Venue": {
+      "char_trigram_jaccard": {
+        "mean_rank": 2.3,
+        "median_rank": 1.0,
+        "mrr": 0.8895502762508513,
+        "queries": 140,
+        "recall_at_1": 0.8642857142857143,
+        "recall_at_10": 0.9428571428571428,
+        "recall_at_5": 0.9285714285714286
+      },
+      "lexical_hash_384": {
+        "mean_rank": 2.2285714285714286,
+        "median_rank": 1.0,
+        "mrr": 0.8439307395472808,
+        "queries": 140,
+        "recall_at_1": 0.7928571428571428,
+        "recall_at_10": 0.9571428571428572,
+        "recall_at_5": 0.9428571428571428
+      },
+      "token_jaccard": {
+        "mean_rank": 2.0285714285714285,
+        "median_rank": 1.0,
+        "mrr": 0.8778722996580139,
+        "queries": 140,
+        "recall_at_1": 0.8214285714285714,
+        "recall_at_10": 0.9642857142857143,
+        "recall_at_5": 0.9428571428571428
+      }
+    }
+  },
+  "version": "0.1.0"
+}

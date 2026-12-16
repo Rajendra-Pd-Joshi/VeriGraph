@@ -17,10 +17,10 @@ promised in the specification (PostgreSQL + pgvector, Docker Compose):
   (``ON CONFLICT DO NOTHING``), then re-counts every table in PostgreSQL
   and refuses to report success unless counts match the source plan.
 
-Honesty constraints: no embedding encoder is wired up yet, so
-``entity_embeddings`` ships empty; the 384-dimension column is a schema
-decision (the common small-encoder size), not a populated index, and no
-semantic-search quality is claimed. The DSN is read only from the
+Honesty constraints: Step 6.30 provides a deterministic local lexical
+encoder for the 384-dimension column, but this module does not by itself
+prove live pgvector rows exist; population/verification is Step 6.31, and
+no pretrained semantic-search quality is claimed. The DSN is read only from the
 ``VERIGRAPH_DATABASE_URL`` environment variable; there is no default
 password anywhere in this module.
 """
