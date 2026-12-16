@@ -1,47 +1,118 @@
 {
   "accuracy_claimable": false,
-  "adjudicators": [
-    "adjudicator_a",
-    "adjudicator_b"
-  ],
+  "agreement_overall": {
+    "double_labelled": 0,
+    "kappa": null,
+    "observed_agreement": null
+  },
+  "batch1": {
+    "accept_rate": 0.96,
+    "accepted": 24,
+    "batch": "batch1_first_25_sheet_a",
+    "cases_reviewed": 25,
+    "changed": 1,
+    "changed_cases": [
+      {
+        "ai_label": "insufficient_evidence",
+        "case_id": "natural:1159c2615bf3fbe3c40e2a74",
+        "final_label": "not_a_conflict"
+      }
+    ],
+    "coverage_after": "25/390",
+    "coverage_fraction": 0.0641025641025641,
+    "date": "2026-12-16",
+    "final_labels": {
+      "both_acceptable": 13,
+      "first_correct": 1,
+      "insufficient_evidence": 5,
+      "not_a_conflict": 5,
+      "second_correct": 1
+    },
+    "kappa": "not measurable: no double-labelled overlap in batch 1",
+    "limitations": [
+      "AI pre-labels may anchor human verification; accept/change rate and method are disclosed.",
+      "Single adjudicator so far; no inter-annotator agreement yet.",
+      "Coverage is 6.4%; no natural-conflict accuracy claim from batch 1 alone."
+    ],
+    "method": "AI pre-labelled; Rajendra Prasad Joshi verified each case and recorded accept/change with verification notes"
+  },
   "cases": 390,
-  "labelled": 0,
-  "labelled_fraction": 0.0,
+  "coverage_by_category": {
+    "affiliation_unresolved": {
+      "cases": 60,
+      "final_labelled": 6,
+      "fraction": 0.1
+    },
+    "citation_temporal_anomaly": {
+      "cases": 13,
+      "final_labelled": 1,
+      "fraction": 0.07692307692307693
+    },
+    "inactive_institution_affiliation": {
+      "cases": 56,
+      "final_labelled": 4,
+      "fraction": 0.07142857142857142
+    },
+    "institution_inception_conflict": {
+      "cases": 60,
+      "final_labelled": 2,
+      "fraction": 0.03333333333333333
+    },
+    "institution_name_variant": {
+      "cases": 60,
+      "final_labelled": 4,
+      "fraction": 0.06666666666666667
+    },
+    "publication_year_conflict": {
+      "cases": 38,
+      "final_labelled": 1,
+      "fraction": 0.02631578947368421
+    },
+    "title_variant": {
+      "cases": 43,
+      "final_labelled": 1,
+      "fraction": 0.023255813953488372
+    },
+    "work_type_taxonomy": {
+      "cases": 60,
+      "final_labelled": 6,
+      "fraction": 0.1
+    }
+  },
+  "coverage_by_split": {
+    "test": {
+      "cases": 71,
+      "final_labelled": 8,
+      "fraction": 0.11267605633802817
+    },
+    "train": {
+      "cases": 228,
+      "final_labelled": 14,
+      "fraction": 0.06140350877192982
+    },
+    "validation": {
+      "cases": 91,
+      "final_labelled": 3,
+      "fraction": 0.03296703296703297
+    }
+  },
+  "disagreements_pending": [],
+  "final_labelled": 25,
+  "final_labels": {
+    "both_acceptable": 13,
+    "first_correct": 1,
+    "insufficient_evidence": 5,
+    "not_a_conflict": 5,
+    "second_correct": 1
+  },
+  "labelled_fraction": 0.0641025641025641,
   "limitations": [
     "Agreement is computed on the double-labelled overlap only.",
     "Single-adjudicator consensus is final by design, not verified truth.",
     "No accuracy may be quoted until disagreements are resolved and coverage is reported alongside it.",
-    "Assignment sheets are blank; no human labels exist yet."
+    "AI pre-labels may anchor human verification; accept/change rate and method are disclosed.",
+    "Single adjudicator so far; no inter-annotator agreement yet.",
+    "Coverage is 6.4%; no natural-conflict accuracy claim from batch 1 alone."
   ],
-  "load": {
-    "adjudicator_a": 249,
-    "adjudicator_b": 258
-  },
-  "overlap_by_category": {
-    "affiliation_unresolved": 18,
-    "citation_temporal_anomaly": 4,
-    "inactive_institution_affiliation": 17,
-    "institution_inception_conflict": 18,
-    "institution_name_variant": 18,
-    "publication_year_conflict": 11,
-    "title_variant": 13,
-    "work_type_taxonomy": 18
-  },
-  "overlap_cases": 117,
-  "overlap_fraction": 0.3,
-  "sheets": [
-    {
-      "adjudicator": "adjudicator_a",
-      "path": "data/adjudication/assignment_adjudicator_a.csv",
-      "rows": 249,
-      "sha256": "2fd1a418e2974b9152e32632a7266ff8c667d0f564803d25e86e287f4260d6fa"
-    },
-    {
-      "adjudicator": "adjudicator_b",
-      "path": "data/adjudication/assignment_adjudicator_b.csv",
-      "rows": 258,
-      "sha256": "7b87cae011d25d302886a8cb0c3de5e02803114fd00eee1cba1fe424511e8244"
-    }
-  ],
-  "step": "6.25"
+  "method": "AI pre-labelled; Rajendra Prasad Joshi verified each case and recorded accept/change with verification notes"
 }

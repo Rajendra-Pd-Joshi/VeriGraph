@@ -24,7 +24,7 @@ class FinalAuditTests(unittest.TestCase):
         self.assertIn("Complete except named external gates", text)
         self.assertIn("Safe CV / motivation wording", text)
         self.assertIn("Unsafe wording", text)
-        self.assertIn("0/390 labelled", text)
+        self.assertIn("25/390 labelled", text)
 
 
 if __name__ == "__main__":

@@ -34,6 +34,7 @@ EVIDENCE_FILES = {
     "embeddings": "reports/embedding_results.json",
     "deployment_parity": "reports/deployment_parity_results.json",
     "entity_resolution": "reports/entity_resolution_results.json",
+    "adjudication_status": "reports/adjudication_status.json",
     "llm_evaluation": "reports/llm_evaluation_results.json",
 }
 
@@ -47,7 +48,7 @@ FORBIDDEN_PHRASES = (
     "state-of-the-art",
 )
 
-STATUSES = ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated", "live-synthetic")
+STATUSES = ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated", "live-synthetic", "partially-adjudicated")
 
 
 @dataclass(frozen=True)
@@ -189,11 +190,14 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             "natural-conflicts",
             "Natural-conflict benchmark cases published for adjudication",
             f"{_num(natural['cases'])} cases from a pool of "
-            f"{_num(natural['pool_cases'])}",
-            EVIDENCE_FILES["natural_manifest"],
-            "unlabelled",
-            "Unlabelled: no repair accuracy may be quoted on this "
-            "benchmark until human adjudication is complete.",
+            f"{_num(natural['pool_cases'])}; "
+            f"{evidence['adjudication_status']['final_labelled']}/390 labelled",
+            EVIDENCE_FILES["adjudication_status"],
+            "partially-adjudicated",
+            "Batch 1 is AI-assisted human adjudication (AI pre-labels, "
+            "human accept/change verification, 24 accepted / 1 changed). "
+            "Coverage 6.4%, single adjudicator, kappa not measurable yet; "
+            "no natural-conflict accuracy claim.",
         ),
         Claim(
             "downstream-qa-naive",
@@ -253,7 +257,7 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             ", ".join(f"{name} {count}" for name, count in triage["triage"]["bands"].items()),
             EVIDENCE_FILES["reliability_triage"],
             "unlabelled",
-            "0/390 cases labelled; bands order adjudication and do not establish accuracy or settle contested values.",
+            "Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 25/390.",
         ),
         Claim(
             "lexical-retrieval",
@@ -497,14 +501,14 @@ corruption remains
 exact, but is fully routed rather than auto-applied. These are synthetic
 stress results with hand-set policy constants, not real-world accuracy.
 
-### 4.4 Natural conflicts and reliability triage (unlabelled)
+### 4.4 Natural conflicts and reliability triage (partially adjudicated)
 
 {_num(natural['cases'])} natural cross-source conflicts were sampled
 from a pool of {_num(natural['pool_cases'])} across eight categories
 (title/year variants, affiliation resolution, institution inception and
 name variants, work-type taxonomy, citation temporal anomalies, inactive
 institutions), with an adjudication guide for human labelling. These
-cases are **unlabelled**: no repair accuracy may be quoted on them
+cases are **mostly unlabelled** (25/390 after batch 1): no repair accuracy may be quoted on them
 until adjudication is complete. This is the benchmark that would
 support a real-world claim, and it is deliberately not claimed yet.
 Step 6.29 bands the cases for adjudication ({", ".join(f"{name} {count}" for name, count in triage['triage']['bands'].items())})
@@ -575,7 +579,7 @@ claim ledger in sync with the recorded artefacts.
 
 - Synthetic-benchmark scores (hybrid, ML) are ceilings on injected
   corruptions, not estimates of accuracy on natural conflict.
-- The natural-conflict benchmark is unlabelled; adjudication is the
+- The natural-conflict benchmark is only 25/390 labelled; adjudication is the
   critical path to any real-world repair claim.
 - No live Docker/PostgreSQL run has happened yet, and the first GitHub
   Actions run result is still unverified; both are recorded as

@@ -1,0 +1,31 @@
+{
+  "accept_rate": 0.96,
+  "accepted": 24,
+  "batch": "batch1_first_25_sheet_a",
+  "cases_reviewed": 25,
+  "changed": 1,
+  "changed_cases": [
+    {
+      "ai_label": "insufficient_evidence",
+      "case_id": "natural:1159c2615bf3fbe3c40e2a74",
+      "final_label": "not_a_conflict"
+    }
+  ],
+  "coverage_after": "25/390",
+  "coverage_fraction": 0.0641025641025641,
+  "date": "2026-12-16",
+  "final_labels": {
+    "both_acceptable": 13,
+    "first_correct": 1,
+    "insufficient_evidence": 5,
+    "not_a_conflict": 5,
+    "second_correct": 1
+  },
+  "kappa": "not measurable: no double-labelled overlap in batch 1",
+  "limitations": [
+    "AI pre-labels may anchor human verification; accept/change rate and method are disclosed.",
+    "Single adjudicator so far; no inter-annotator agreement yet.",
+    "Coverage is 6.4%; no natural-conflict accuracy claim from batch 1 alone."
+  ],
+  "method": "AI pre-labelled; Rajendra Prasad Joshi verified each case and recorded accept/change with verification notes"
+}

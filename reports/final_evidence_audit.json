@@ -52,10 +52,11 @@
     "live-synthetic": 1,
     "mock-tested": 1,
     "not-run": 1,
+    "partially-adjudicated": 1,
     "silver-labelled": 1,
     "synthetic-ceiling": 5,
     "synthetic-stress": 2,
-    "unlabelled": 2,
+    "unlabelled": 1,
     "verified": 7
   },
   "claims": [
@@ -117,10 +118,10 @@
     },
     {
       "claim_id": "natural-conflicts",
-      "evidence": "data/natural_conflicts/manifest.json",
-      "limitation": "Unlabelled: no repair accuracy may be quoted on this benchmark until human adjudication is complete.",
-      "status": "unlabelled",
-      "value": "390 cases from a pool of 2,098"
+      "evidence": "reports/adjudication_status.json",
+      "limitation": "Batch 1 is AI-assisted human adjudication (AI pre-labels, human accept/change verification, 24 accepted / 1 changed). Coverage 6.4%, single adjudicator, kappa not measurable yet; no natural-conflict accuracy claim.",
+      "status": "partially-adjudicated",
+      "value": "390 cases from a pool of 2,098; 25/390 labelled"
     },
     {
       "claim_id": "downstream-qa-naive",
@@ -160,7 +161,7 @@
     {
       "claim_id": "reliability-triage",
       "evidence": "reports/reliability_triage_results.json",
-      "limitation": "0/390 cases labelled; bands order adjudication and do not establish accuracy or settle contested values.",
+      "limitation": "Bands order adjudication and do not establish accuracy or settle contested values; batch 1 coverage is 25/390.",
       "status": "unlabelled",
       "value": "balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56"
     },
@@ -220,8 +221,8 @@
     },
     {
       "gate": "Natural-conflict adjudication",
-      "next_action": "Human adjudicators label cases; currently 0.0% labelled.",
-      "status": "unlabelled"
+      "next_action": "Continue adjudication batches and add a second adjudicator for kappa; currently 25/390 labelled (6.4%), AI-assisted batch 1.",
+      "status": "partially-adjudicated"
     },
     {
       "gate": "Entity merge review",
@@ -239,7 +240,7 @@
     "Built VeriGraph, a provenance-aware scholarly knowledge-graph repair prototype integrating OpenAlex, Crossref, ROR and Wikidata into 96,696 entities and 161,595 assertions.",
     "Implemented assertion-level provenance, deterministic constraints, LangGraph human interrupt/resume, reliability/corroboration-aware abstention, RDF/SHACL export and a 9-panel evidence dashboard.",
     "On a 600-case controlled-corruption benchmark, hybrid repair reached 100% exact repair with 33.3% human routing (synthetic ceiling, not real-world accuracy); reliability-aware abstention recovered misleading-evidence exact repair from 7.8% to 66.7% with full human routing in synthetic stress tests.",
-    "Published a 390-case natural-conflict benchmark for adjudication (currently unlabelled) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants)."
+    "Published a 390-case natural-conflict benchmark for adjudication (25/390 labelled in AI-assisted batch 1) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants)."
   ],
   "unsafe_wording": [
     "100% accurate knowledge-graph repair / production-ready autonomous repair.",

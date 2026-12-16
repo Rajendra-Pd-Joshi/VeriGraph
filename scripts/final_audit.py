@@ -20,6 +20,7 @@ def build_audit() -> dict:
     claims = _load("reports/claim_ledger.json")["claims"]
     deployment = _load("reports/deployment_parity_results.json")
     triage = _load("reports/reliability_triage_results.json")
+    adjudication = _load("reports/adjudication_status.json")
     return {
         "audit": "verigraph-final-evidence-audit",
         "version": "0.1.0",
@@ -64,8 +65,8 @@ def build_audit() -> dict:
              "next_action": "Workflow added manually at commit 8e73641; verify the first Actions run result before claiming CI green."},
             {"gate": "GitHub Pages refresh", "status": "externally-gated",
              "next_action": "Independently verify the refreshed 9-panel demo and headline stats on GitHub Pages."},
-            {"gate": "Natural-conflict adjudication", "status": "unlabelled",
-             "next_action": f"Human adjudicators label cases; currently {triage['adjudication']['labelled_fraction']:.1%} labelled."},
+            {"gate": "Natural-conflict adjudication", "status": "partially-adjudicated",
+             "next_action": f"Continue adjudication batches and add a second adjudicator for kappa; currently {adjudication['final_labelled']}/390 labelled ({adjudication['labelled_fraction']:.1%}), AI-assisted batch 1."},
             {"gate": "Entity merge review", "status": "review-gated",
              "next_action": "Review 1,403 merge proposals and 19 contested identities before applying any merge."},
             {"gate": "Live Docker/PostgreSQL/pgvector", "status": deployment["live_postgres"]["status"],
@@ -76,7 +77,7 @@ def build_audit() -> dict:
             "Built VeriGraph, a provenance-aware scholarly knowledge-graph repair prototype integrating OpenAlex, Crossref, ROR and Wikidata into 96,696 entities and 161,595 assertions.",
             "Implemented assertion-level provenance, deterministic constraints, LangGraph human interrupt/resume, reliability/corroboration-aware abstention, RDF/SHACL export and a 9-panel evidence dashboard.",
             "On a 600-case controlled-corruption benchmark, hybrid repair reached 100% exact repair with 33.3% human routing (synthetic ceiling, not real-world accuracy); reliability-aware abstention recovered misleading-evidence exact repair from 7.8% to 66.7% with full human routing in synthetic stress tests.",
-            "Published a 390-case natural-conflict benchmark for adjudication (currently unlabelled) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants).",
+            "Published a 390-case natural-conflict benchmark for adjudication (25/390 labelled in AI-assisted batch 1) and silver-labelled lexical candidate retrieval (Recall@5 94.4%, MRR 0.908 on natural variants).",
         ],
         "unsafe_wording": [
             "100% accurate knowledge-graph repair / production-ready autonomous repair.",
@@ -133,7 +134,7 @@ Claim ledger status counts: {counts}. LLM spend: USD {audit['llm_spend_usd']}.
 - Hybrid 100% is a controlled-corruption synthetic ceiling.
 - Reliability recovery is a synthetic stress result with hand-set policy.
 - Lexical retrieval labels are silver labels; encoder is not pretrained.
-- Natural conflicts are 0/390 labelled; triage is not accuracy.
+- Natural conflicts are 25/390 labelled (AI-assisted batch 1); triage is not accuracy.
 - PostgreSQL parity is fake-connection/dry-run tested, not live-verified.
 - Downstream provenance-aware perfection is by construction.
 
