@@ -1,4 +1,4 @@
-# Deployment: PostgreSQL/pgvector + Docker Compose (Step 6.21)
+# Deployment: PostgreSQL/pgvector + Docker Compose (Steps 6.21/6.31)
 
 ## Surfaces
 
@@ -10,8 +10,8 @@
      `deploy/db/init/001_schema.sql` on first start, data in the
      `verigraph-pgdata` volume, bound to `127.0.0.1` only.
    - `api`: the read-only FastAPI explorer (`Dockerfile`, non-root user,
-     read-only filesystem, healthcheck), serving a SQLite graph mounted
-     read-only at `/data/verigraph.sqlite`.
+     read-only filesystem, healthcheck), using the PostgreSQL backend by
+     default in Compose. SQLite remains an explicit fallback backend.
 
 ## Run
 
@@ -21,7 +21,15 @@ cp .env.example .env        # set POSTGRES_PASSWORD locally; never commit .env
 docker compose up --build
 curl http://127.0.0.1:8000/health
 curl "http://127.0.0.1:8000/search?q=knowledge%20graph"
+curl "http://127.0.0.1:8000/similar?entity_id=<entity-id>&limit=10"
 ```
+
+Backend selection is explicit:
+
+- `VERIGRAPH_BACKEND=postgres` + `VERIGRAPH_DATABASE_URL` for PostgreSQL.
+- `VERIGRAPH_BACKEND=sqlite` + `VERIGRAPH_DATABASE` for the local graph.
+
+There is no silent fallback from PostgreSQL to SQLite.
 
 Compose refuses to start if `POSTGRES_PASSWORD` is unset — there is no
 default credential anywhere in the package, and a test asserts that.
@@ -37,6 +45,14 @@ PYTHONPATH=src python scripts/migrate_to_postgres.py \
 VERIGRAPH_DATABASE_URL=postgresql://verigraph:<password>@127.0.0.1:5432/verigraph \
   PYTHONPATH=src python scripts/migrate_to_postgres.py \
   --sqlite data/snapshots/<snapshot>/graph/verigraph.sqlite --apply
+```
+
+Embedding population is separate and idempotent:
+
+```bash
+PYTHONPATH=src python scripts/populate_embeddings.py   --sqlite data/snapshots/<snapshot>/graph/verigraph.sqlite --dry-run
+VERIGRAPH_DATABASE_URL=postgresql://verigraph:<password>@127.0.0.1:5432/verigraph   PYTHONPATH=src python scripts/populate_embeddings.py   --sqlite data/snapshots/<snapshot>/graph/verigraph.sqlite --apply
+PYTHONPATH=src python scripts/verify_deployment.py   --sqlite data/snapshots/<snapshot>/graph/verigraph.sqlite
 ```
 
 The copy runs in foreign-key order, is idempotent
@@ -63,21 +79,18 @@ the SQLite tables it adds:
 
 ## Limitations (honest status)
 
-- **The API still reads SQLite.** PostgreSQL is the migration target and
-  schema, not yet the explorer's backend; wiring the explorer queries to
-  PostgreSQL is the next deployment step, and no latency or scale claim
-  is made for either store beyond the local SQLite timings in
-  `reports/EXPLORER_PROFILE.md`.
-- **`entity_embeddings` ships empty.** No encoder is wired up; 384 is a
-  schema choice (common small-encoder size), not a populated index, and
-  no semantic-search quality is claimed. `similar_entities_sql()` is
-  parameterised and tested as SQL, not as retrieval quality.
+- **Live Docker/PostgreSQL is still not verified in the build VM.**
+  Docker and `psql` were unavailable and no PostgreSQL DSN was present
+  during Step 6.31, so `docker compose up`, migration `--apply`,
+  embedding population and pgvector `/similar` remain externally gated.
+  Recorded status: `reports/deployment_parity_results.json`.
+- **Parity tests are not deployment proof.** Fake-connection tests verify
+  placeholder translation, JSONB shaping, `ILIKE`, read-only intent and
+  upsert SQL; they do not prove schema initialisation, HNSW behaviour,
+  startup ordering, or latency.
+- **Embeddings are lexical, not pretrained semantics.** Step 6.30's
+  384-dimension signed-hash encoder can populate `entity_embeddings`
+  without credentials, but retrieval quality is surface-form similarity.
 - **Not load-tested, not hardened for the public internet.** Ports bind
   to localhost, there is no TLS, auth, rate limiting or backup story;
   this is a reproducible local/research deployment package.
-- Docker was not available in the build VM for this step, so the package
-  is verified by static invariant tests (pinned images, non-root,
-  healthchecks, no committed credential, schema sync) and by the
-  migration dry-run against the real graph — not by a live
-  `docker compose up`. First live run should re-check `db` init and the
-  `--apply` count verification.

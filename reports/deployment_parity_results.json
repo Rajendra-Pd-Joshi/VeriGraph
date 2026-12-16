@@ -1,0 +1,149 @@
+{
+  "embedding_plan": {
+    "dimension": 384,
+    "encoder": "signed feature hashing of word unigrams/bigrams and character 3-5-grams",
+    "external_credentials_required": false,
+    "mode": "dry-run",
+    "model": "verigraph-lexical-hash-384-v1",
+    "pretrained": false,
+    "rows": 32128,
+    "sha256": "241d13038dcd9bd7077b71a08b8047b71395cc85a6b5f8ca674c48187dfb8a4a",
+    "source": "data/snapshots/verigraph-phase-a-20261215T180352Z/graph/verigraph.sqlite",
+    "writes": 0
+  },
+  "environment": {
+    "database_url_present": false,
+    "docker_cli": false,
+    "psql_cli": false
+  },
+  "evaluation": "verigraph-postgres-api-parity",
+  "limitations": [
+    "Live Docker/PostgreSQL remains unverified unless live_postgres.status is verified in this artefact.",
+    "Fake-connection parity tests do not prove pgvector index behaviour or deployment startup.",
+    "SQLite similar-entity search encodes named entities locally and is a correctness path, not a scale/latency claim.",
+    "PostgreSQL similar-entity quality inherits the lexical-hash limitations from Step 6.30.",
+    "No load test, TLS, authentication, rate limiting, or backup verification is claimed."
+  ],
+  "live_postgres": {
+    "detail": "No VERIGRAPH_DATABASE_URL was present in the runtime, so no live PostgreSQL connection, migration apply, embedding population, or pgvector query was executed.",
+    "status": "not-run"
+  },
+  "migration_plan": {
+    "embedding_dimension": 384,
+    "tables": {
+      "assertions": {
+        "present": true,
+        "rows": 161595,
+        "sha256": "960a515e9538c0e40add5907281ef72b7488927c47104e55c10a7f5581f39f18"
+      },
+      "constraints": {
+        "present": true,
+        "rows": 8,
+        "sha256": "696d53278af215d2f283896219dd93dbe9aa2f6a0dcd86063f38342ea73be455"
+      },
+      "entities": {
+        "present": true,
+        "rows": 96696,
+        "sha256": "35f4232c158ed26f85aa11c4480f6b72161d2b3e9170c208bf11f10646170828"
+      },
+      "graph_versions": {
+        "present": true,
+        "rows": 1,
+        "sha256": "6d224cc3167e2e00104fa176017afc306baa7dc1ffcb8bfdf8850704a73f0043"
+      },
+      "provenance_activities": {
+        "present": true,
+        "rows": 4,
+        "sha256": "3c2b9bf5b31d1303e8ee25d28ecc3b0ac963db326c3c83b57e2d38b720740db4"
+      },
+      "repair_proposals": {
+        "present": true,
+        "rows": 600,
+        "sha256": "ca22e8a13a39c840cbc25b8b7e56b1d59c51fe403f81818bb374b710badfcccf"
+      },
+      "review_queue": {
+        "present": true,
+        "rows": 200,
+        "sha256": "1fa6a73a4a5a820c26714c8bcc7977b53a65ff73d57261102ca2ba6367c049b2"
+      },
+      "source_records": {
+        "present": true,
+        "rows": 6499,
+        "sha256": "06f6ef3467c3965fbdfea5c8f17169df43fa6d4a466e48641ed8caeb25bd770d"
+      },
+      "violations": {
+        "present": true,
+        "rows": 1362,
+        "sha256": "ff0a28370b7a23e37fc57bb4f5c165b2e3e4d8e25d6ae2409eeadb87c6f6d523"
+      }
+    },
+    "total_rows": 266965
+  },
+  "sqlite_backend": {
+    "search_results": 5,
+    "similar_results": 5,
+    "similar_seed_present": true,
+    "summary": {
+      "assertions": 161595,
+      "contested_subjects": 801,
+      "entities": 96696,
+      "entity_types": {
+        "AffiliationString": 1144,
+        "Funder": 790,
+        "Institution": 14929,
+        "Researcher": 9309,
+        "Topic": 547,
+        "Venue": 1172,
+        "WikidataEntity": 1653,
+        "Work": 67152
+      },
+      "predicates": {
+        "affiliated_with": 6109,
+        "affiliation_string": 3028,
+        "authored_by": 9510,
+        "candidate_institution": 11249,
+        "cites": 79524,
+        "country_code": 1702,
+        "country_qid": 1699,
+        "doi": 1766,
+        "established": 1631,
+        "funded_by": 1764,
+        "has_topic": 3600,
+        "headquarters_qid": 828,
+        "inception": 1633,
+        "instance_of_qid": 3528,
+        "language": 1200,
+        "name": 1701,
+        "official_website": 2220,
+        "parent_organisation_qid": 572,
+        "publication_date": 1200,
+        "publication_year": 1996,
+        "published_in": 1942,
+        "publisher": 800,
+        "relationship_child": 8165,
+        "relationship_parent": 564,
+        "relationship_predecessor": 73,
+        "relationship_related": 2984,
+        "relationship_successor": 21,
+        "same_as": 1655,
+        "status": 1701,
+        "title": 2001,
+        "wikidata_description": 1598,
+        "wikidata_label": 1630,
+        "work_type": 2001
+      },
+      "sources": {
+        "crossref": 801,
+        "openalex": 1200,
+        "ror": 2845,
+        "wikidata": 1653
+      },
+      "statuses": {
+        "active": 145554,
+        "contested": 1764,
+        "unknown": 14277
+      }
+    }
+  },
+  "version": "0.1.0"
+}

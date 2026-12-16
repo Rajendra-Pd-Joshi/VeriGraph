@@ -1,12 +1,12 @@
-# VeriGraph read-only API image (Step 6.21).
-# The API serves the SQLite graph mounted read-only at /data and the
-# evaluation reports at /app/reports; PostgreSQL/pgvector runs as the
-# separate `db` service in docker-compose.yml (migration target).
+# VeriGraph read-only API image (Steps 6.21/6.31).
+# Compose selects the PostgreSQL backend; SQLite remains an explicit
+# fallback via VERIGRAPH_BACKEND=sqlite and /data/verigraph.sqlite.
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/src \
+    VERIGRAPH_BACKEND=sqlite \
     VERIGRAPH_DATABASE=/data/verigraph.sqlite \
     VERIGRAPH_REPORTS=/app/reports \
     VERIGRAPH_DATA=/app/data
@@ -14,7 +14,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 WORKDIR /app
 
 # Dependencies first for layer caching; only what the API imports.
-RUN pip install --no-cache-dir "fastapi>=0.115" "uvicorn>=0.30" "psycopg[binary]>=3.2"
+RUN pip install --no-cache-dir "fastapi>=0.115" "uvicorn>=0.30" "psycopg[binary]>=3.2" "numpy>=1.26"
 
 COPY src/ /app/src/
 COPY reports/ /app/reports/
