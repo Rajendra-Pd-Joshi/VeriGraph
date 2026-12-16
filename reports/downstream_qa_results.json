@@ -1,0 +1,352 @@
+{
+  "evaluation": "verigraph-downstream-qa",
+  "gold_behaviours": {
+    "abstain": 200,
+    "answer": 1600,
+    "flag_contested": 281
+  },
+  "leave_one_source_out": {
+    "publication_year:predict_from_crossref_score_openalex": {
+      "exact_value_agreement": 0.9522613065326633,
+      "normalized_agreement": 0.9522613065326633,
+      "share_flagged_contested_in_store": 0.04773869346733668,
+      "works_scored": 796
+    },
+    "publication_year:predict_from_openalex_score_crossref": {
+      "exact_value_agreement": 0.9522613065326633,
+      "normalized_agreement": 0.9522613065326633,
+      "share_flagged_contested_in_store": 0.04773869346733668,
+      "works_scored": 796
+    },
+    "title:predict_from_crossref_score_openalex": {
+      "exact_value_agreement": 0.9438202247191011,
+      "normalized_agreement": 0.9712858926342073,
+      "share_flagged_contested_in_store": 0.05368289637952559,
+      "works_scored": 801
+    },
+    "title:predict_from_openalex_score_crossref": {
+      "exact_value_agreement": 0.9438202247191011,
+      "normalized_agreement": 0.9712858926342073,
+      "share_flagged_contested_in_store": 0.05368289637952559,
+      "works_scored": 801
+    }
+  },
+  "limitations": [
+    "Gold behaviour/values derive from assertion statuses in the store; this measures downstream answering and attribution behaviour, not factual truth against the external world.",
+    "Contested subjects are oversampled, so overall rates are not population rates over the graph; read by_type for structure.",
+    "Leave-one-source-out agreement is cross-source consistency; both sources can share an upstream error.",
+    "No LLM answering is evaluated here (no API key in runtime); strategies are deterministic consumers of the store."
+  ],
+  "question_ids_sha256": "0796b74f8d85c545097e2620bbba9218c4413334a0b13f4c58d3aecd3a17da65",
+  "questions": 2081,
+  "seed": "verigraph-downstream-qa-v1",
+  "strategies": {
+    "naive_first": {
+      "behaviour_accuracy": 0.7688611244593945,
+      "by_type": {
+        "affiliation_of_researcher": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "authors_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "candidate_institution_for_affiliation": {
+          "behaviour_accuracy": 0.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 0.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": null,
+          "mean_value_f1": 0.0,
+          "questions": 200,
+          "unsupported_claim_rate": 1.0
+        },
+        "country_of_institution": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "doi_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 0.57,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "publication_year_of_work": {
+          "behaviour_accuracy": 0.8403361344537815,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 0.8403361344537815,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 0.67,
+          "mean_value_f1": 0.8403361344537815,
+          "questions": 238,
+          "unsupported_claim_rate": 0.15966386554621848
+        },
+        "title_of_work": {
+          "behaviour_accuracy": 0.823045267489712,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 0.823045267489712,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 0.67,
+          "mean_value_f1": 0.823045267489712,
+          "questions": 243,
+          "unsupported_claim_rate": 0.17695473251028807
+        },
+        "venue_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "work_type_of_work": {
+          "behaviour_accuracy": 0.5,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 0.5,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 0.5,
+          "questions": 400,
+          "unsupported_claim_rate": 0.5
+        }
+      },
+      "citation_coverage": 1.0,
+      "exact_accuracy": 0.7688611244593945,
+      "mean_citation_precision": 1.0,
+      "mean_source_set_recall": 0.86375,
+      "mean_value_f1": 0.7688611244593945,
+      "questions": 2081,
+      "unsupported_claim_rate": 0.40095003518648836
+    },
+    "no_citation": {
+      "behaviour_accuracy": 1.0,
+      "by_type": {
+        "affiliation_of_researcher": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "authors_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "candidate_institution_for_affiliation": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": null,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "country_of_institution": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "doi_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "publication_year_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 238,
+          "unsupported_claim_rate": 0.0
+        },
+        "title_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 243,
+          "unsupported_claim_rate": 0.0
+        },
+        "venue_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "work_type_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": 0.0,
+          "mean_value_f1": 1.0,
+          "questions": 400,
+          "unsupported_claim_rate": 0.0
+        }
+      },
+      "citation_coverage": 0.0,
+      "exact_accuracy": 1.0,
+      "mean_citation_precision": null,
+      "mean_source_set_recall": 0.0,
+      "mean_value_f1": 1.0,
+      "questions": 2081,
+      "unsupported_claim_rate": 0.0
+    },
+    "provenance_aware": {
+      "behaviour_accuracy": 1.0,
+      "by_type": {
+        "affiliation_of_researcher": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "authors_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "candidate_institution_for_affiliation": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 0.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": null,
+          "mean_source_set_recall": null,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "country_of_institution": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "doi_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "publication_year_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 238,
+          "unsupported_claim_rate": 0.0
+        },
+        "title_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 243,
+          "unsupported_claim_rate": 0.0
+        },
+        "venue_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 200,
+          "unsupported_claim_rate": 0.0
+        },
+        "work_type_of_work": {
+          "behaviour_accuracy": 1.0,
+          "citation_coverage": 1.0,
+          "exact_accuracy": 1.0,
+          "mean_citation_precision": 1.0,
+          "mean_source_set_recall": 1.0,
+          "mean_value_f1": 1.0,
+          "questions": 400,
+          "unsupported_claim_rate": 0.0
+        }
+      },
+      "citation_coverage": 0.9038923594425757,
+      "exact_accuracy": 1.0,
+      "mean_citation_precision": 1.0,
+      "mean_source_set_recall": 1.0,
+      "mean_value_f1": 1.0,
+      "questions": 2081,
+      "unsupported_claim_rate": 0.0
+    }
+  },
+  "version": "0.1.0"
+}
