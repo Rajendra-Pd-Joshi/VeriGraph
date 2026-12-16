@@ -1,0 +1,47 @@
+{
+  "accuracy_claimable": false,
+  "adjudicators": [
+    "adjudicator_a",
+    "adjudicator_b"
+  ],
+  "cases": 390,
+  "labelled": 0,
+  "labelled_fraction": 0.0,
+  "limitations": [
+    "Agreement is computed on the double-labelled overlap only.",
+    "Single-adjudicator consensus is final by design, not verified truth.",
+    "No accuracy may be quoted until disagreements are resolved and coverage is reported alongside it.",
+    "Assignment sheets are blank; no human labels exist yet."
+  ],
+  "load": {
+    "adjudicator_a": 249,
+    "adjudicator_b": 258
+  },
+  "overlap_by_category": {
+    "affiliation_unresolved": 18,
+    "citation_temporal_anomaly": 4,
+    "inactive_institution_affiliation": 17,
+    "institution_inception_conflict": 18,
+    "institution_name_variant": 18,
+    "publication_year_conflict": 11,
+    "title_variant": 13,
+    "work_type_taxonomy": 18
+  },
+  "overlap_cases": 117,
+  "overlap_fraction": 0.3,
+  "sheets": [
+    {
+      "adjudicator": "adjudicator_a",
+      "path": "data/adjudication/assignment_adjudicator_a.csv",
+      "rows": 249,
+      "sha256": "2fd1a418e2974b9152e32632a7266ff8c667d0f564803d25e86e287f4260d6fa"
+    },
+    {
+      "adjudicator": "adjudicator_b",
+      "path": "data/adjudication/assignment_adjudicator_b.csv",
+      "rows": 258,
+      "sha256": "7b87cae011d25d302886a8cb0c3de5e02803114fd00eee1cba1fe424511e8244"
+    }
+  ],
+  "step": "6.25"
+}

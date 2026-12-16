@@ -1,46 +1,146 @@
 # VeriGraph
 
-Provenance-aware heterogeneous data integration and knowledge-graph repair with constraint validation and human oversight.
+Provenance-aware heterogeneous data integration and knowledge-graph repair
+with constraint validation and human oversight.
 
-VeriGraph integrates fragmented scholarly records into a versioned knowledge graph, detects inconsistent assertions, proposes evidence-backed repairs with an LLM agent, validates those repairs deterministically, routes ambiguous cases to a human, and measures whether the hybrid system is more correct than rule-only or LLM-only alternatives.
+VeriGraph integrates fragmented scholarly records from **OpenAlex,
+Crossref, ROR and Wikidata** into a versioned assertion graph, detects
+inconsistent assertions with explicit constraints, proposes
+evidence-backed repairs, validates them deterministically, routes
+ambiguous cases to a human instead of guessing, and measures each part
+against recorded benchmarks. Contested values stay visible with their
+sources; nothing is silently overwritten.
 
-## Locked delivery phases
+**Live demo:** https://rajendra-pd-joshi.github.io/VeriGraph/ ·
+**Technical report:** [docs/TECHNICAL_REPORT.md](docs/TECHNICAL_REPORT.md) ·
+**Claim ledger:** [reports/claim_ledger.json](reports/claim_ledger.json)
 
-### Phase A — application evidence
+## Architecture
 
-- Sources: OpenAlex, Crossref and ROR
-- Bounded scholarly cohort with reproducible snapshot manifests
-- Assertion-level PostgreSQL store with provenance
-- Focused identity, type, temporal and provenance constraints
-- Controlled-corruption benchmark
-- Rule-only, LLM-only and hybrid baselines
-- LangGraph repair agent with typed tools and human review
-- Minimal deployed read-only demo and one honest results table
+```text
+OpenAlex ─┐
+Crossref ─┤  snapshot fetchers (manifest + SHA-256 per artefact)
+ROR ──────┤
+Wikidata ─┘
+          ▼
+Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
+  entities · assertions with status/confidence/provenance ·
+  constraints · violations · repair proposals · human review queue
+          ├─► Constraint engine (identity, type, temporal, provenance)
+          ├─► LangGraph repair workflow: get_context → get_evidence →
+          │   submit_proposal → validate_proposal → auto-accept
+          │   candidate | human-review interrupt (checkpointed)
+          ├─► OpenRouter gateway + guardrails + DeepEval suite
+          │   (built and mock-tested; no live calls yet)
+          ├─► RDF export + SHACL validation (reified assertions)
+          ├─► Entity-resolution audit (identifier validation,
+          │   duplicate components, merge proposals — never auto-merge)
+          └─► Read-only explorer API + static dashboard demo
+```
 
-### Phase B — post-submission depth
+Invariants: the repair agent never writes directly to the canonical
+graph; every active assertion requires provenance; ambiguous or
+high-risk repairs require human review.
 
-- Wikidata, natural conflicts, embedding/ML baseline and full ablations
-- SHACL/RDF validation and downstream QA
-- Graph explorer, query view, evaluation dashboard and technical report
+## Results
 
-Phase B is proposed direction until built and evaluated. No result is claimed without a recorded run.
+All numbers are generated from recorded artefacts; each carries a status
+and limitation in the [claim ledger](reports/claim_ledger.json).
 
-## Guardrails
+| Result | Value | Status |
+|---|---:|---|
+| Integrated graph | 96,696 entities, 161,595 assertions (1,764 contested, 801 contested subjects) | verified |
+| Hybrid repair, 600-case controlled-corruption benchmark | 100.0% exact, 33.3% routed to humans | synthetic ceiling |
+| Rule-only repair, same benchmark | 83.3% exact | synthetic ceiling |
+| ML baseline, structured features / text only (test) | 100.0% / 56.3% exact | synthetic ceiling |
+| Natural-conflict benchmark | 390 cases from a 2,098-case pool | unlabelled |
+| Status-blind downstream consumer | 40.1% unsupported-claim rate over 2,081 questions | verified behaviour |
+| RDF export | 1,521,787 triples, 0 SHACL violations | verified |
+| Entity-resolution audit | 1,544 duplicate components: 1,525 merge proposals, 19 contested identities | verified inventory, unreviewed proposals |
 
-- The repair agent never writes directly to the canonical graph.
-- Ambiguous or high-risk repairs require human review.
-- Every active assertion requires provenance.
-- Crossref abstracts are excluded from redistributed benchmark data by default.
-- ORCID is optional validation only; the benchmark does not depend on ORCID-only data.
+The 100% figures are a **clean synthetic-benchmark ceiling, not
+real-world accuracy**: injected corruptions are far more regular than
+natural cross-source conflict, and the ML ablation shows the benchmark
+is metadata-separable. The natural-conflict benchmark is published for
+human adjudication and no accuracy is claimed on it yet.
 
-## Current status
+## Limitations
 
-Step 6.13: real LangGraph `StateGraph` with conditional routing, checkpointing and human-review interrupt/resume processed 600 cases. Live demo: https://rajendra-pd-joshi.github.io/VeriGraph/
+- No live LLM-only/hybrid baseline yet: the OpenRouter gateway,
+  guardrails and DeepEval suite are mock-tested only.
+- Docker Compose + PostgreSQL/pgvector package is verified by tests and
+  a deterministic migration dry-run (266,965 rows); a live
+  `docker compose up` and `--apply` copy are still owed, entity
+  embeddings ship empty, and the API still reads SQLite.
+- CI passes every command locally but has not executed on GitHub yet.
+- One bounded scholarly cohort; downstream gold derives from assertion
+  statuses with contested subjects oversampled.
 
-## Local checks
+## Quickstart
 
 ```bash
-PYTHONPATH=src python3 -m unittest discover -s tests -v
-PYTHONPATH=src python3 scripts/fetch_openalex_snapshot.py --dry-run
-OPENALEX_API_KEY=... PYTHONPATH=src python3 scripts/fetch_openalex_snapshot.py
+python3 -m venv .venv && .venv/bin/pip install -r requirements-ci.txt
+PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
+PYTHONPATH=src .venv/bin/python scripts/check_project.py
+PYTHONPATH=src .venv/bin/python scripts/build_technical_report.py --check
 ```
+
+Optional live paths need credentials supplied through the environment
+(never committed): `OPENALEX_API_KEY` for snapshot fetching and
+`OPENROUTER_API_KEY` for the model gateway. See
+[docs/MODEL_GATEWAY.md](docs/MODEL_GATEWAY.md) and
+[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+## Repository map
+
+- `src/verigraph/` — connectors, assertion store, constraints, repair
+  agent (LangGraph), gateway/guardrails, benchmarks, explorer API,
+  RDF export, PostgreSQL migration, report/claim-ledger generation.
+- `scripts/` — snapshot fetchers, benchmark builders, evaluators,
+  `check_project.py` gate, `build_technical_report.py`.
+- `data/benchmark/`, `data/natural_conflicts/` — committed benchmark
+  cases with SHA-256 manifests. Raw source snapshots stay out of Git.
+- `docs/` — design notes per subsystem plus the generated
+  [technical report](docs/TECHNICAL_REPORT.md) and static demo.
+- `reports/` — per-step profiles, machine-readable results and the
+  claim ledger.
+- `deploy/`, `docker-compose.yml`, `Dockerfile` — PostgreSQL/pgvector
+  deployment package.
+
+## Documentation
+
+- [Technical report](docs/TECHNICAL_REPORT.md) — architecture, results,
+  limitations, claim ledger, safe wording.
+- [Phase A scope](docs/PHASE_A_SCOPE.md) ·
+  [Assertion store](docs/ASSERTION_STORE.md) ·
+  [Constraints](docs/CONSTRAINTS.md) ·
+  [Benchmark](docs/BENCHMARK.md) ·
+  [Natural conflicts](docs/NATURAL_CONFLICTS.md) ·
+  [Adjudication guide](docs/ADJUDICATION_GUIDE.md) ·
+  [Adjudication workflow](docs/ADJUDICATION_WORKFLOW.md)
+- [ML baseline](docs/ML_BASELINE.md) ·
+  [Downstream QA](docs/DOWNSTREAM_QA.md) ·
+  [RDF/SHACL](docs/RDF_SHACL.md) ·
+  [Explorer](docs/EXPLORER.md) ·
+  [Model gateway](docs/MODEL_GATEWAY.md)
+- [Entity resolution](docs/ENTITY_RESOLUTION.md) ·
+  [Deployment](docs/DEPLOYMENT.md) ·
+  [CI/reproducibility](docs/CI_REPRODUCIBILITY.md) ·
+  [Data licences](docs/DATA_LICENCES.md) ·
+  [Security](SECURITY.md)
+
+## Status
+
+Steps 6.1–6.26 built step by step: cohort snapshots, assertion store,
+constraints, controlled-corruption benchmark, rule/hybrid repair,
+LangGraph workflow with human interrupt/resume, public demo, Wikidata
+expansion, OpenRouter gateway, natural-conflict benchmark, ML baseline
+and ablations, RDF/SHACL, downstream QA, graph explorer/dashboard,
+PostgreSQL/Docker package, CI/security hardening, evidence-generated
+technical report with claim ledger, an entity-resolution audit
+(identifier validation, duplicate components, non-destructive merge
+proposals), a blind adjudication workflow (stratified
+double-labelling, strict label import, per-category kappa; sheets blank,
+0/390 labelled), and constraint C9 identifier canonicalisation (36
+violations on a graph copy: 31 Unicode-dash DOIs, 2 malformed, 3
+collision groups; canonical store untouched).
