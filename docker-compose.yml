@@ -1,0 +1,51 @@
+# VeriGraph deployment package (Step 6.21): PostgreSQL + pgvector and the
+# read-only API. Copy .env.example to .env and set POSTGRES_PASSWORD
+# locally; no credential is committed in this file.
+#
+#   docker compose up --build
+#   PYTHONPATH=src python scripts/migrate_to_postgres.py --sqlite <graph> --dry-run
+#   VERIGRAPH_DATABASE_URL=postgresql://verigraph:...@localhost:5432/verigraph \
+#     PYTHONPATH=src python scripts/migrate_to_postgres.py --sqlite <graph> --apply
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-verigraph}
+      POSTGRES_USER: ${POSTGRES_USER:-verigraph}
+      # Required, no default: compose fails fast if it is unset.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - verigraph-pgdata:/var/lib/postgresql/data
+      - ./deploy/db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-verigraph} -d $${POSTGRES_DB:-verigraph}"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  api:
+    build: .
+    environment:
+      VERIGRAPH_DATABASE: /data/verigraph.sqlite
+      # Available for the PostgreSQL-backed explorer; the current API
+      # still reads the mounted SQLite graph (see docs/DEPLOYMENT.md).
+      VERIGRAPH_DATABASE_URL: postgresql://${POSTGRES_USER:-verigraph}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-verigraph}
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    volumes:
+      # Host path to a built graph, mounted read-only. Override with
+      # VERIGRAPH_SQLITE=/abs/path/verigraph.sqlite in .env.
+      - ${VERIGRAPH_SQLITE:-./data/graph/verigraph.sqlite}:/data/verigraph.sqlite:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+
+volumes:
+  verigraph-pgdata:
