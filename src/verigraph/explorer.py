@@ -48,16 +48,28 @@ def _cap(limit: int, maximum: int = MAX_LIMIT) -> int:
     return max(1, min(int(limit), maximum))
 
 
-def _entity(row: sqlite3.Row) -> dict[str, Any]:
+def _entity(row: Any) -> dict[str, Any]:
+    identifiers = row["identifiers_json"]
+    if isinstance(identifiers, str):
+        identifiers = json.loads(identifiers or "{}")
     return {
         "entity_id": row["entity_id"],
         "entity_type": row["entity_type"],
         "canonical_name": row["canonical_name"],
-        "identifiers": json.loads(row["identifiers_json"] or "{}"),
+        "identifiers": identifiers or {},
     }
 
 
-def graph_summary(connection: sqlite3.Connection) -> dict[str, Any]:
+def _entity_columns(connection: Any) -> str:
+    identifiers = (
+        "identifiers AS identifiers_json"
+        if getattr(connection, "dialect", "sqlite") == "postgres"
+        else "identifiers_json"
+    )
+    return f"entity_id, entity_type, canonical_name, {identifiers}"
+
+
+def graph_summary(connection: Any) -> dict[str, Any]:
     def counts(sql: str) -> dict[str, int]:
         return {row[0]: row[1] for row in connection.execute(sql)}
 
@@ -89,7 +101,7 @@ def graph_summary(connection: sqlite3.Connection) -> dict[str, Any]:
 
 
 def search_entities(
-    connection: sqlite3.Connection,
+    connection: Any,
     query: str,
     *,
     entity_type: str | None = None,
@@ -101,9 +113,11 @@ def search_entities(
         return []
     escaped = text.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
     pattern = f"%{escaped}%"
+    like = "ILIKE" if getattr(connection, "dialect", "sqlite") == "postgres" else "LIKE"
     sql = (
-        "SELECT * FROM entities WHERE (canonical_name LIKE ? ESCAPE '\\' "
-        "OR entity_id LIKE ? ESCAPE '\\')"
+        f"SELECT {_entity_columns(connection)} FROM entities "
+        f"WHERE (canonical_name {like} ? ESCAPE '\\' "
+        f"OR entity_id {like} ? ESCAPE '\\')"
     )
     params: list[Any] = [pattern, pattern]
     if entity_type:
@@ -120,7 +134,7 @@ def search_entities(
 
 
 def _assertions(
-    connection: sqlite3.Connection, where: str, params: list[Any], limit: int
+    connection: Any, where: str, params: list[Any], limit: int
 ) -> list[dict[str, Any]]:
     rows = connection.execute(
         "SELECT a.assertion_id, a.subject_id, a.predicate, a.object_id, "
@@ -147,10 +161,11 @@ def _assertions(
 
 
 def entity_detail(
-    connection: sqlite3.Connection, entity_id: str, *, limit: int = MAX_LIMIT
+    connection: Any, entity_id: str, *, limit: int = MAX_LIMIT
 ) -> dict[str, Any] | None:
     row = connection.execute(
-        "SELECT * FROM entities WHERE entity_id = ?", (entity_id,)
+        f"SELECT {_entity_columns(connection)} FROM entities WHERE entity_id = ?",
+        (entity_id,),
     ).fetchone()
     if row is None:
         return None
@@ -193,7 +208,7 @@ def entity_detail(
 
 
 def neighbourhood(
-    connection: sqlite3.Connection,
+    connection: Any,
     entity_id: str,
     *,
     depth: int = 1,
@@ -224,7 +239,9 @@ def neighbourhood(
         for current in frontier:
             if current not in nodes:
                 row = connection.execute(
-                    "SELECT * FROM entities WHERE entity_id = ?", (current,)
+                    f"SELECT {_entity_columns(connection)} FROM entities "
+                    "WHERE entity_id = ?",
+                    (current,),
                 ).fetchone()
                 if row is not None:
                     nodes[current] = {**_entity(row), "depth": level}
@@ -270,7 +287,9 @@ def neighbourhood(
         for endpoint in (edge["subject_id"], edge["object_id"]):
             if endpoint not in nodes:
                 row = connection.execute(
-                    "SELECT * FROM entities WHERE entity_id = ?", (endpoint,)
+                    f"SELECT {_entity_columns(connection)} FROM entities "
+                    "WHERE entity_id = ?",
+                    (endpoint,),
                 ).fetchone()
                 if row is not None:
                     nodes[endpoint] = {**_entity(row), "depth": depth}
@@ -285,7 +304,7 @@ def neighbourhood(
 
 
 def contested_queue(
-    connection: sqlite3.Connection, *, limit: int = 25
+    connection: Any, *, limit: int = 25
 ) -> list[dict[str, Any]]:
     """Subjects with contested assertions, most-contested first."""
     rows = connection.execute(
@@ -401,6 +420,72 @@ def evaluation_dashboard(reports_dir: Path, data_dir: Path | None = None) -> dic
         },
         [] if natural is None else natural.get("limitations", []),
     )
+    reliability = _load(reports_dir / "reliability_results.json")
+    panel(
+        "reliability", "Source reliability + corroboration (6.28)",
+        "reports/reliability_results.json",
+        None if reliability is None else {
+            "cases": reliability.get("cases"),
+            "scenarios": {
+                name: {
+                    method: {
+                        key: values.get(key)
+                        for key in ("exact_accuracy", "human_routing_rate",
+                                    "auto_harmful_rate")
+                    }
+                    for method, values in scenario.get("methods", {}).items()
+                    if method in {"full_hybrid", "reliability_aware", "rule_only"}
+                }
+                for name, scenario in reliability.get("scenarios", {}).items()
+            },
+        },
+        [] if reliability is None else reliability.get("limitations", []),
+    )
+
+    triage = _load(reports_dir / "reliability_triage_results.json")
+    panel(
+        "reliability_triage", "Natural-conflict reliability triage (6.29, unlabelled)",
+        "reports/reliability_triage_results.json",
+        None if triage is None else {
+            "cases": triage.get("cases"),
+            "accuracy_claimable": triage.get("accuracy_claimable"),
+            "adjudication": triage.get("adjudication"),
+            "triage": triage.get("triage"),
+            "downstream_qa": triage.get("downstream_qa"),
+        },
+        [] if triage is None else triage.get("limitations", []),
+    )
+
+    embeddings = _load(reports_dir / "embedding_results.json")
+    panel(
+        "lexical_embeddings", "Lexical-hash candidate retrieval (6.30)",
+        "reports/embedding_results.json",
+        None if embeddings is None else {
+            "model": embeddings.get("model"),
+            "dimension": embeddings.get("dimension"),
+            "candidate_pool_entities": embeddings.get("candidate_pool_entities"),
+            "graph_rows": embeddings.get("graph_population", {}).get("rows"),
+            "natural_variant_test": embeddings.get("tasks", {})
+                .get("natural_variant", {}).get("test", {}),
+            "transformed_exact_test": embeddings.get("tasks", {})
+                .get("transformed_exact", {}).get("test", {}),
+        },
+        [] if embeddings is None else embeddings.get("limitations", []),
+    )
+
+    deployment = _load(reports_dir / "deployment_parity_results.json")
+    panel(
+        "deployment_parity", "PostgreSQL / API parity (6.31)",
+        "reports/deployment_parity_results.json",
+        None if deployment is None else {
+            "migration_rows": deployment.get("migration_plan", {}).get("total_rows"),
+            "embedding_rows": deployment.get("embedding_plan", {}).get("rows"),
+            "environment": deployment.get("environment"),
+            "live_postgres": deployment.get("live_postgres"),
+        },
+        [] if deployment is None else deployment.get("limitations", []),
+    )
+
     return {"panels": panels}
 
 

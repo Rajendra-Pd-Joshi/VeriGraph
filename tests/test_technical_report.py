@@ -32,7 +32,7 @@ class ClaimLedgerTests(unittest.TestCase):
             self.assertTrue((ROOT / claim.evidence).is_file(), claim.claim_id)
             self.assertIn(
                 claim.status,
-                ("verified", "synthetic-ceiling", "unlabelled", "not-run"),
+                ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated"),
             )
             self.assertTrue(claim.limitation.strip(), claim.claim_id)
 
@@ -57,7 +57,8 @@ class ClaimLedgerTests(unittest.TestCase):
     def test_ledger_serialises_with_rule(self):
         payload = ledger_as_dict(self.claims)
         self.assertEqual(len(payload["claims"]), len(self.claims))
-        self.assertIn("synthetic-ceiling", payload["rule"])
+        self.assertIn("silver-labelled", payload["rule"])
+        self.assertIn("mock-tested", payload["rule"])
 
 
 class TechnicalReportTests(unittest.TestCase):

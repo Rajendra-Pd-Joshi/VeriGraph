@@ -30,7 +30,7 @@ ROR ──────┤
 Wikidata ─┘
           │
           ▼
-Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
+Assertion store (SQLite/PostgreSQL backends; pgvector lexical vectors)
   entities · assertions(subject, predicate, object/value, status,
   confidence, source, activity) · constraints · violations ·
   repair proposals · human review queue
@@ -44,6 +44,8 @@ Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
           ├─► Model gateway (OpenRouter, guardrails, DeepEval suite)
           │     built and mock-tested; no live calls yet
           ├─► RDF export + SHACL shapes (reified assertions)
+          ├─► Reliability/corroboration + conflict-aware abstention
+          ├─► Lexical-hash candidate retrieval (384d, non-pretrained)
           └─► Read-only explorer API + static dashboard demo
 ```
 
@@ -105,7 +107,27 @@ together drops structured performance to
 Exact-repair credit includes the deterministic target resolver; the
 model predicts only the repair action.
 
-### 4.3 Natural conflicts (unlabelled)
+### 4.3 Stress ablations and source reliability
+
+Step 6.27 stress tests exposed the central failure: under misleading
+provenance evidence, hybrid exact repair falls to
+7.8%
+with 84.3%
+auto-harmful repairs. Step 6.28 adds source-reliability scoring,
+cross-channel corroboration and conflict-aware abstention. On the same
+synthetic misleading-evidence scenario it recovers
+66.7%
+exact repair with
+100.0%
+human routing and no auto-applied repairs. Clean performance remains
+100.0%
+at unchanged routing. Combined ambiguous-context plus misleading-evidence
+corruption remains
+0.0%
+exact, but is fully routed rather than auto-applied. These are synthetic
+stress results with hand-set policy constants, not real-world accuracy.
+
+### 4.4 Natural conflicts and reliability triage (unlabelled)
 
 390 natural cross-source conflicts were sampled
 from a pool of 2,098 across eight categories
@@ -115,8 +137,15 @@ institutions), with an adjudication guide for human labelling. These
 cases are **unlabelled**: no repair accuracy may be quoted on them
 until adjudication is complete. This is the benchmark that would
 support a real-world claim, and it is deliberately not claimed yet.
+Step 6.29 bands the cases for adjudication (balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56)
+and ranks contested downstream values without settling them; labelled
+fraction remains 0.0%.
 
-### 4.4 LLM path (not run live)
+### 4.5 Lexical candidate retrieval
+
+Step 6.30 adds a deterministic 384-dimension signed lexical-hash encoder. On natural variant-name test queries it reaches Recall@5 94.4% and MRR 0.908 over a 3,047-entity silver-labelled candidate pool. 32,128 named graph entities are encodable for pgvector. This is surface-form retrieval for review, not pretrained semantic embedding quality or full-graph recall.
+
+### 4.6 LLM path (not run live)
 
 An OpenRouter gateway with model fallbacks, temperature-0 calls,
 input/output guardrails and a DeepEval suite is implemented and tested
@@ -157,8 +186,12 @@ assertion correctness). A PostgreSQL/pgvector schema, an idempotent
 SQLite-to-PostgreSQL migration with a deterministic dry-run plan, and a
 Docker Compose package (database + non-root read-only API) are verified
 by invariant tests; a live Compose run and the `--apply` copy are still
-owed, entity embeddings ship empty (no encoder yet), and the API still
-reads SQLite. CI (read-only permissions, no secrets, pinned
+owed. Step 6.31 implements shared SQLite/PostgreSQL API backends,
+`/similar`, and idempotent embedding population; recorded dry-runs cover
+266,965 migration rows and
+32,128 embedding rows, but live
+PostgreSQL status is not-run because the
+build VM had no Docker, `psql`, or DSN. CI (read-only permissions, no secrets, pinned
 dependencies, secret scan, benchmark SHA-256 verification, full test
 suite, Compose/Docker job) passes every command locally but has not
 executed on GitHub yet. `scripts/check_project.py` is the local gate;
@@ -172,7 +205,10 @@ claim ledger in sync with the recorded artefacts.
 - The natural-conflict benchmark is unlabelled; adjudication is the
   critical path to any real-world repair claim.
 - No live LLM baseline, no live Docker/PostgreSQL run, and no GitHub
-  Actions run have happened yet; each is recorded as `not-run`.
+  Actions run have happened yet; each is recorded as `not-run` or
+  externally gated in the ledger.
+- Lexical retrieval uses silver labels and surface-form similarity; it is
+  not a pretrained semantic model and does not authorise merges.
 - One bounded cohort from four sources; no claim about other domains,
   languages or larger-scale behaviour.
 - Downstream gold derives from assertion statuses, and contested
@@ -201,9 +237,15 @@ copy: `reports/claim_ledger.json`.
 | `downstream-qa-naive` | 40.1% over 2,081 questions | verified | `reports/downstream_qa_results.json` | Gold behaviour derives from assertion statuses and contested subjects are oversampled, so this is not a population rate or a factual-accuracy score. |
 | `downstream-qa-aware` | 100.0% | verified | `reports/downstream_qa_results.json` | Conformance by construction against status-derived gold; it measures answering/attribution behaviour, not truth. |
 | `rdf-shacl` | 1,521,787 triples, 0 SHACL violations | verified | `reports/rdf_validation_report.json` | SHACL conformance is structural validity of the export, not correctness of the underlying assertions. |
-| `llm-only-baseline` | not run | not-run | `docs/MODEL_GATEWAY.md` | Gateway, guardrails and DeepEval suite are built and mock-tested; no live model calls have run because no API key was present in the build runtime. |
-| `live-deployment` | not run | not-run | `docs/DEPLOYMENT.md` | Schema, migration dry-run and Compose package are verified by tests; no live `docker compose up` or `--apply` copy has run yet, and entity embeddings ship empty. |
-| `ci-on-github` | not run | not-run | `docs/CI_REPRODUCIBILITY.md` | Every CI command passes locally; the workflow itself has not executed on GitHub yet. |
+| `misleading-evidence-hybrid` | 7.8% exact, 84.3% auto harmful | synthetic-stress | `reports/reliability_results.json` | Synthetic stress transform; shows provenance presence is not provenance truth. |
+| `reliability-aware-repair` | 66.7% exact, 100.0% human-routed, 0 auto-applied | synthetic-stress | `reports/reliability_results.json` | Hand-set priors/weights and synthetic corruptions; combined context+evidence corruption remains 0% exact but safely routed. |
+| `reliability-triage` | balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56 | unlabelled | `reports/reliability_triage_results.json` | 0/390 cases labelled; bands order adjudication and do not establish accuracy or settle contested values. |
+| `lexical-retrieval` | 94.4% / 0.908 | silver-labelled | `reports/embedding_results.json` | Silver labels from shared-identifier merge proposals; lexical feature hashing, not pretrained semantics or full-graph recall. |
+| `entity-resolution-audit` | 1,544 components, 1,403 merge proposals | verified | `reports/entity_resolution_results.json` | Verified inventory only; proposals are unreviewed and no merges have been applied. |
+| `postgres-api-parity` | 266,965 migration rows dry-run; 32,128 embedding rows dry-run | mock-tested | `reports/deployment_parity_results.json` | Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM. |
+| `llm-only-baseline` | not run | not-run | `docs/MODEL_GATEWAY.md` | Gateway, guardrails and DeepEval suite are built and mock-tested; no live model calls have run because no API key was present in the build runtime. Externally gated on a securely supplied key and budget confirmation. |
+| `live-deployment` | not run | not-run | `docs/DEPLOYMENT.md` | Backend parity, migration dry-run, embedding population code and Compose package are verified by tests/dry-runs; no live `docker compose up`, migration `--apply`, embedding population, or pgvector query has run yet. |
+| `ci-on-github` | not run | not-run | `docs/CI_REPRODUCIBILITY.md` | Every CI command passes locally; the workflow file cannot be published by the GitHub integration and has not executed on GitHub yet. Externally gated on manual workflow addition. |
 
 ## 9. Safe wording
 
@@ -215,7 +257,9 @@ human review through a checkpointed LangGraph workflow; on a
 600-case controlled-corruption benchmark the
 hybrid repairer reaches the synthetic ceiling while routing a third of
 cases to humans, and a 390-case natural-conflict
-benchmark is published for adjudication."
+benchmark is published for adjudication, with reliability triage and
+lexical candidate retrieval used only to prioritise human review."
 
-Not yet: any real-world repair accuracy, any live LLM comparison, and
-any claim that the Docker/PostgreSQL deployment or GitHub CI has run.
+Not yet: any real-world repair accuracy, any live LLM comparison, any
+adjudicated natural-conflict accuracy, any applied entity merge, and any
+claim that the Docker/PostgreSQL deployment or GitHub CI has run.

@@ -56,7 +56,7 @@
   <div class="tablewrap" id="explorer-edges"></div>
 
   <h2>Evaluation dashboard</h2>
-  <p class="muted">Every number below is copied from the named report file by <code>scripts/build_explorer.py</code>; limitations travel with the panel. Nothing is recomputed in the browser.</p>
+  <p class="muted">Every number below is copied from the named report file by <code>scripts/build_explorer.py</code>, including Steps 6.28–6.31; limitations and not-run gates travel with the panel. Nothing is recomputed in the browser.</p>
   <div id="dashboard"></div>
 
   <h2>Repair review</h2>
@@ -213,6 +213,19 @@ function renderDashboard(dashboard) {
     natural_conflicts: d => `<p>${fmt(d.cases)} sampled cases from a ${fmt(d.pool_cases)}-case pool · labelled: ${d.labelled}</p>` +
       table(['Category','Cases'], Object.entries(d.cases_by_category).map(([k,v]) =>
         `<tr><td>${esc(k)}</td><td>${fmt(v)}</td></tr>`)),
+    reliability: d => table(['Scenario','Method','Exact','Human routing','Auto harmful'],
+      Object.entries(d.scenarios).flatMap(([scenario, methods]) =>
+        Object.entries(methods).map(([method,m]) =>
+          `<tr><td>${esc(scenario)}</td><td>${esc(method)}</td><td>${pct(m.exact_accuracy)}</td><td>${pct(m.human_routing_rate)}</td><td>${pct(m.auto_harmful_rate)}</td></tr>`))),
+    reliability_triage: d => `<p>${fmt(d.cases)} cases · accuracy claimable: ${d.accuracy_claimable} · labelled fraction: ${pct(d.adjudication.labelled_fraction)}</p>` +
+      table(['Band','Cases'], Object.entries(d.triage.bands || d.triage.band_counts || {}).map(([k,v]) =>
+        `<tr><td>${esc(k)}</td><td>${fmt(v)}</td></tr>`)),
+    lexical_embeddings: d => `<p><code>${esc(d.model)}</code> · ${fmt(d.dimension)} dimensions · ${fmt(d.graph_rows)} named entities encodable · candidate pool ${fmt(d.candidate_pool_entities)}</p>` +
+      table(['Task','Method','Queries','Recall@1','Recall@5','Recall@10','MRR'],
+        [['natural variant', d.natural_variant_test], ['transformed exact', d.transformed_exact_test]]
+          .flatMap(([task, methods]) => Object.entries(methods).map(([method,m]) =>
+            `<tr><td>${esc(task)}</td><td>${esc(method)}</td><td>${fmt(m.queries)}</td><td>${pct(m.recall_at_1)}</td><td>${pct(m.recall_at_5)}</td><td>${pct(m.recall_at_10)}</td><td>${Number(m.mrr).toFixed(3)}</td></tr>`))),
+    deployment_parity: d => `<p>Migration dry-run rows: ${fmt(d.migration_rows)} · embedding rows: ${fmt(d.embedding_rows)} · live PostgreSQL: <strong>${esc(d.live_postgres.status)}</strong></p><p class="muted">${esc(d.live_postgres.detail)}</p>`,
   };
   document.querySelector('#dashboard').innerHTML = dashboard.panels.map(panel =>
     `<section class="card" style="margin:14px 0"><h3>${esc(panel.title)}</h3>` +

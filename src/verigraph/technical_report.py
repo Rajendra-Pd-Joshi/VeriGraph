@@ -28,6 +28,12 @@ EVIDENCE_FILES = {
     "downstream_qa": "reports/downstream_qa_results.json",
     "rdf_validation": "reports/rdf_validation_report.json",
     "explorer": "docs/explorer-data.json",
+    "ablations": "reports/ablation_results.json",
+    "reliability": "reports/reliability_results.json",
+    "reliability_triage": "reports/reliability_triage_results.json",
+    "embeddings": "reports/embedding_results.json",
+    "deployment_parity": "reports/deployment_parity_results.json",
+    "entity_resolution": "reports/entity_resolution_results.json",
 }
 
 # Phrases that would overclaim what the recorded evidence supports.
@@ -40,7 +46,7 @@ FORBIDDEN_PHRASES = (
     "state-of-the-art",
 )
 
-STATUSES = ("verified", "synthetic-ceiling", "unlabelled", "not-run")
+STATUSES = ("verified", "synthetic-ceiling", "synthetic-stress", "silver-labelled", "unlabelled", "mock-tested", "not-run", "externally-gated")
 
 
 @dataclass(frozen=True)
@@ -85,6 +91,11 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
     qa = evidence["downstream_qa"]
     natural = evidence["natural_manifest"]
     controlled = evidence["controlled_manifest"]
+    reliability = evidence["reliability"]["scenarios"]
+    triage = evidence["reliability_triage"]
+    embeddings = evidence["embeddings"]
+    deployment = evidence["deployment_parity"]
+    entity_resolution = evidence["entity_resolution"]
 
     claims = [
         Claim(
@@ -214,6 +225,64 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             "not correctness of the underlying assertions.",
         ),
         Claim(
+            "misleading-evidence-hybrid",
+            "Hybrid repair under misleading provenance evidence",
+            _pct(reliability["misleading_evidence"]["methods"]["full_hybrid"]["exact_accuracy"])
+            + " exact, "
+            + _pct(reliability["misleading_evidence"]["methods"]["full_hybrid"]["auto_harmful_rate"])
+            + " auto harmful",
+            EVIDENCE_FILES["reliability"],
+            "synthetic-stress",
+            "Synthetic stress transform; shows provenance presence is not provenance truth.",
+        ),
+        Claim(
+            "reliability-aware-repair",
+            "Reliability-aware repair under misleading provenance evidence",
+            _pct(reliability["misleading_evidence"]["methods"]["reliability_aware"]["exact_accuracy"])
+            + " exact, "
+            + _pct(reliability["misleading_evidence"]["methods"]["reliability_aware"]["human_routing_rate"])
+            + " human-routed, 0 auto-applied",
+            EVIDENCE_FILES["reliability"],
+            "synthetic-stress",
+            "Hand-set priors/weights and synthetic corruptions; combined context+evidence corruption remains 0% exact but safely routed.",
+        ),
+        Claim(
+            "reliability-triage",
+            "Natural-conflict reliability triage bands",
+            ", ".join(f"{name} {count}" for name, count in triage["triage"]["bands"].items()),
+            EVIDENCE_FILES["reliability_triage"],
+            "unlabelled",
+            "0/390 cases labelled; bands order adjudication and do not establish accuracy or settle contested values.",
+        ),
+        Claim(
+            "lexical-retrieval",
+            "Lexical-hash candidate retrieval, natural variants test Recall@5 / MRR",
+            _pct(embeddings["tasks"]["natural_variant"]["test"]["lexical_hash_384"]["recall_at_5"])
+            + " / "
+            + f"{embeddings['tasks']['natural_variant']['test']['lexical_hash_384']['mrr']:.3f}",
+            EVIDENCE_FILES["embeddings"],
+            "silver-labelled",
+            "Silver labels from shared-identifier merge proposals; lexical feature hashing, not pretrained semantics or full-graph recall.",
+        ),
+        Claim(
+            "entity-resolution-audit",
+            "Entity-resolution duplicate components / merge proposals",
+            f"{_num(entity_resolution['strong_identifier_components'])} components, "
+            f"{_num(entity_resolution['components_by_tier']['merge_proposal'])} merge proposals",
+            EVIDENCE_FILES["entity_resolution"],
+            "verified",
+            "Verified inventory only; proposals are unreviewed and no merges have been applied.",
+        ),
+        Claim(
+            "postgres-api-parity",
+            "SQLite/PostgreSQL API backend parity and embedding population code",
+            f"{_num(deployment['migration_plan']['total_rows'])} migration rows dry-run; "
+            f"{_num(deployment['embedding_plan']['rows'])} embedding rows dry-run",
+            EVIDENCE_FILES["deployment_parity"],
+            "mock-tested",
+            "Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM.",
+        ),
+        Claim(
             "llm-only-baseline",
             "Live LLM-only repair baseline (OpenRouter gateway)",
             "not run",
@@ -221,7 +290,8 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             "not-run",
             "Gateway, guardrails and DeepEval suite are built and "
             "mock-tested; no live model calls have run because no API "
-            "key was present in the build runtime.",
+            "key was present in the build runtime. Externally gated on a "
+            "securely supplied key and budget confirmation.",
         ),
         Claim(
             "live-deployment",
@@ -229,9 +299,10 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             "not run",
             "docs/DEPLOYMENT.md",
             "not-run",
-            "Schema, migration dry-run and Compose package are verified "
-            "by tests; no live `docker compose up` or `--apply` copy "
-            "has run yet, and entity embeddings ship empty.",
+            "Backend parity, migration dry-run, embedding population "
+            "code and Compose package are verified by tests/dry-runs; no "
+            "live `docker compose up`, migration `--apply`, embedding "
+            "population, or pgvector query has run yet.",
         ),
         Claim(
             "ci-on-github",
@@ -239,8 +310,9 @@ def build_claim_ledger(evidence: dict[str, dict]) -> list[Claim]:
             "not run",
             "docs/CI_REPRODUCIBILITY.md",
             "not-run",
-            "Every CI command passes locally; the workflow itself has "
-            "not executed on GitHub yet.",
+            "Every CI command passes locally; the workflow file cannot "
+            "be published by the GitHub integration and has not executed "
+            "on GitHub yet. Externally gated on manual workflow addition.",
         ),
     ]
     ids = [claim.claim_id for claim in claims]
@@ -255,7 +327,7 @@ def ledger_as_dict(claims: list[Claim]) -> dict:
         "version": "0.1.0",
         "rule": (
             "Quote a claim only with its status and limitation. "
-            "synthetic-ceiling, unlabelled and not-run claims must "
+            "Synthetic, silver-labelled, unlabelled, mock-tested and not-run claims must "
             "never be presented as real-world results."
         ),
         "claims": [asdict(claim) for claim in claims],
@@ -275,6 +347,10 @@ def render_report(evidence: dict[str, dict], claims: list[Claim]) -> str:
     qa = evidence["downstream_qa"]
     natural = evidence["natural_manifest"]
     controlled = evidence["controlled_manifest"]
+    reliability = evidence["reliability"]["scenarios"]
+    triage = evidence["reliability_triage"]
+    embeddings = evidence["embeddings"]
+    deployment = evidence["deployment_parity"]
     loso_title = qa["leave_one_source_out"][
         "title:predict_from_openalex_score_crossref"
     ]
@@ -320,7 +396,7 @@ ROR ──────┤
 Wikidata ─┘
           │
           ▼
-Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
+Assertion store (SQLite/PostgreSQL backends; pgvector lexical vectors)
   entities · assertions(subject, predicate, object/value, status,
   confidence, source, activity) · constraints · violations ·
   repair proposals · human review queue
@@ -334,6 +410,8 @@ Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
           ├─► Model gateway (OpenRouter, guardrails, DeepEval suite)
           │     built and mock-tested; no live calls yet
           ├─► RDF export + SHACL shapes (reified assertions)
+          ├─► Reliability/corroboration + conflict-aware abstention
+          ├─► Lexical-hash candidate retrieval (384d, non-pretrained)
           └─► Read-only explorer API + static dashboard demo
 ```
 
@@ -395,7 +473,27 @@ together drops structured performance to
 Exact-repair credit includes the deterministic target resolver; the
 model predicts only the repair action.
 
-### 4.3 Natural conflicts (unlabelled)
+### 4.3 Stress ablations and source reliability
+
+Step 6.27 stress tests exposed the central failure: under misleading
+provenance evidence, hybrid exact repair falls to
+{_pct(reliability['misleading_evidence']['methods']['full_hybrid']['exact_accuracy'])}
+with {_pct(reliability['misleading_evidence']['methods']['full_hybrid']['auto_harmful_rate'])}
+auto-harmful repairs. Step 6.28 adds source-reliability scoring,
+cross-channel corroboration and conflict-aware abstention. On the same
+synthetic misleading-evidence scenario it recovers
+{_pct(reliability['misleading_evidence']['methods']['reliability_aware']['exact_accuracy'])}
+exact repair with
+{_pct(reliability['misleading_evidence']['methods']['reliability_aware']['human_routing_rate'])}
+human routing and no auto-applied repairs. Clean performance remains
+{_pct(reliability['clean']['methods']['reliability_aware']['exact_accuracy'])}
+at unchanged routing. Combined ambiguous-context plus misleading-evidence
+corruption remains
+{_pct(reliability['combined_ambiguous_misleading']['methods']['reliability_aware']['exact_accuracy'])}
+exact, but is fully routed rather than auto-applied. These are synthetic
+stress results with hand-set policy constants, not real-world accuracy.
+
+### 4.4 Natural conflicts and reliability triage (unlabelled)
 
 {_num(natural['cases'])} natural cross-source conflicts were sampled
 from a pool of {_num(natural['pool_cases'])} across eight categories
@@ -405,8 +503,15 @@ institutions), with an adjudication guide for human labelling. These
 cases are **unlabelled**: no repair accuracy may be quoted on them
 until adjudication is complete. This is the benchmark that would
 support a real-world claim, and it is deliberately not claimed yet.
+Step 6.29 bands the cases for adjudication ({", ".join(f"{name} {count}" for name, count in triage['triage']['bands'].items())})
+and ranks contested downstream values without settling them; labelled
+fraction remains {_pct(triage['adjudication']['labelled_fraction'])}.
 
-### 4.4 LLM path (not run live)
+### 4.5 Lexical candidate retrieval
+
+Step 6.30 adds a deterministic 384-dimension signed lexical-hash encoder. On natural variant-name test queries it reaches Recall@5 {_pct(embeddings['tasks']['natural_variant']['test']['lexical_hash_384']['recall_at_5'])} and MRR {embeddings['tasks']['natural_variant']['test']['lexical_hash_384']['mrr']:.3f} over a {_num(embeddings['candidate_pool_entities'])}-entity silver-labelled candidate pool. {_num(embeddings['graph_population']['rows'])} named graph entities are encodable for pgvector. This is surface-form retrieval for review, not pretrained semantic embedding quality or full-graph recall.
+
+### 4.6 LLM path (not run live)
 
 An OpenRouter gateway with model fallbacks, temperature-0 calls,
 input/output guardrails and a DeepEval suite is implemented and tested
@@ -447,8 +552,12 @@ assertion correctness). A PostgreSQL/pgvector schema, an idempotent
 SQLite-to-PostgreSQL migration with a deterministic dry-run plan, and a
 Docker Compose package (database + non-root read-only API) are verified
 by invariant tests; a live Compose run and the `--apply` copy are still
-owed, entity embeddings ship empty (no encoder yet), and the API still
-reads SQLite. CI (read-only permissions, no secrets, pinned
+owed. Step 6.31 implements shared SQLite/PostgreSQL API backends,
+`/similar`, and idempotent embedding population; recorded dry-runs cover
+{_num(deployment['migration_plan']['total_rows'])} migration rows and
+{_num(deployment['embedding_plan']['rows'])} embedding rows, but live
+PostgreSQL status is {deployment['live_postgres']['status']} because the
+build VM had no Docker, `psql`, or DSN. CI (read-only permissions, no secrets, pinned
 dependencies, secret scan, benchmark SHA-256 verification, full test
 suite, Compose/Docker job) passes every command locally but has not
 executed on GitHub yet. `scripts/check_project.py` is the local gate;
@@ -462,7 +571,10 @@ claim ledger in sync with the recorded artefacts.
 - The natural-conflict benchmark is unlabelled; adjudication is the
   critical path to any real-world repair claim.
 - No live LLM baseline, no live Docker/PostgreSQL run, and no GitHub
-  Actions run have happened yet; each is recorded as `not-run`.
+  Actions run have happened yet; each is recorded as `not-run` or
+  externally gated in the ledger.
+- Lexical retrieval uses silver labels and surface-form similarity; it is
+  not a pretrained semantic model and does not authorise merges.
 - One bounded cohort from four sources; no claim about other domains,
   languages or larger-scale behaviour.
 - Downstream gold derives from assertion statuses, and contested
@@ -491,10 +603,12 @@ human review through a checkpointed LangGraph workflow; on a
 {_num(controlled['cases'])}-case controlled-corruption benchmark the
 hybrid repairer reaches the synthetic ceiling while routing a third of
 cases to humans, and a {_num(natural['cases'])}-case natural-conflict
-benchmark is published for adjudication."
+benchmark is published for adjudication, with reliability triage and
+lexical candidate retrieval used only to prioritise human review."
 
-Not yet: any real-world repair accuracy, any live LLM comparison, and
-any claim that the Docker/PostgreSQL deployment or GitHub CI has run.
+Not yet: any real-world repair accuracy, any live LLM comparison, any
+adjudicated natural-conflict accuracy, any applied entity merge, and any
+claim that the Docker/PostgreSQL deployment or GitHub CI has run.
 """
     forbidden = check_forbidden(report)
     if forbidden:

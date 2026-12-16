@@ -97,10 +97,58 @@
       "value": "1,521,787 triples, 0 SHACL violations"
     },
     {
+      "claim": "Hybrid repair under misleading provenance evidence",
+      "claim_id": "misleading-evidence-hybrid",
+      "evidence": "reports/reliability_results.json",
+      "limitation": "Synthetic stress transform; shows provenance presence is not provenance truth.",
+      "status": "synthetic-stress",
+      "value": "7.8% exact, 84.3% auto harmful"
+    },
+    {
+      "claim": "Reliability-aware repair under misleading provenance evidence",
+      "claim_id": "reliability-aware-repair",
+      "evidence": "reports/reliability_results.json",
+      "limitation": "Hand-set priors/weights and synthetic corruptions; combined context+evidence corruption remains 0% exact but safely routed.",
+      "status": "synthetic-stress",
+      "value": "66.7% exact, 100.0% human-routed, 0 auto-applied"
+    },
+    {
+      "claim": "Natural-conflict reliability triage bands",
+      "claim_id": "reliability-triage",
+      "evidence": "reports/reliability_triage_results.json",
+      "limitation": "0/390 cases labelled; bands order adjudication and do not establish accuracy or settle contested values.",
+      "status": "unlabelled",
+      "value": "balanced_conflict 165, benign_variant_candidate 113, corroborated_leader 1, insufficient_corroboration 55, needs_external_evidence 56"
+    },
+    {
+      "claim": "Lexical-hash candidate retrieval, natural variants test Recall@5 / MRR",
+      "claim_id": "lexical-retrieval",
+      "evidence": "reports/embedding_results.json",
+      "limitation": "Silver labels from shared-identifier merge proposals; lexical feature hashing, not pretrained semantics or full-graph recall.",
+      "status": "silver-labelled",
+      "value": "94.4% / 0.908"
+    },
+    {
+      "claim": "Entity-resolution duplicate components / merge proposals",
+      "claim_id": "entity-resolution-audit",
+      "evidence": "reports/entity_resolution_results.json",
+      "limitation": "Verified inventory only; proposals are unreviewed and no merges have been applied.",
+      "status": "verified",
+      "value": "1,544 components, 1,403 merge proposals"
+    },
+    {
+      "claim": "SQLite/PostgreSQL API backend parity and embedding population code",
+      "claim_id": "postgres-api-parity",
+      "evidence": "reports/deployment_parity_results.json",
+      "limitation": "Fake-connection parity and dry-runs only; live Docker/PostgreSQL/pgvector remains not-run in the build VM.",
+      "status": "mock-tested",
+      "value": "266,965 migration rows dry-run; 32,128 embedding rows dry-run"
+    },
+    {
       "claim": "Live LLM-only repair baseline (OpenRouter gateway)",
       "claim_id": "llm-only-baseline",
       "evidence": "docs/MODEL_GATEWAY.md",
-      "limitation": "Gateway, guardrails and DeepEval suite are built and mock-tested; no live model calls have run because no API key was present in the build runtime.",
+      "limitation": "Gateway, guardrails and DeepEval suite are built and mock-tested; no live model calls have run because no API key was present in the build runtime. Externally gated on a securely supplied key and budget confirmation.",
       "status": "not-run",
       "value": "not run"
     },
@@ -108,7 +156,7 @@
       "claim": "Live Docker Compose / PostgreSQL deployment",
       "claim_id": "live-deployment",
       "evidence": "docs/DEPLOYMENT.md",
-      "limitation": "Schema, migration dry-run and Compose package are verified by tests; no live `docker compose up` or `--apply` copy has run yet, and entity embeddings ship empty.",
+      "limitation": "Backend parity, migration dry-run, embedding population code and Compose package are verified by tests/dry-runs; no live `docker compose up`, migration `--apply`, embedding population, or pgvector query has run yet.",
       "status": "not-run",
       "value": "not run"
     },
@@ -116,12 +164,12 @@
       "claim": "GitHub Actions CI run",
       "claim_id": "ci-on-github",
       "evidence": "docs/CI_REPRODUCIBILITY.md",
-      "limitation": "Every CI command passes locally; the workflow itself has not executed on GitHub yet.",
+      "limitation": "Every CI command passes locally; the workflow file cannot be published by the GitHub integration and has not executed on GitHub yet. Externally gated on manual workflow addition.",
       "status": "not-run",
       "value": "not run"
     }
   ],
   "ledger": "verigraph-claim-ledger",
-  "rule": "Quote a claim only with its status and limitation. synthetic-ceiling, unlabelled and not-run claims must never be presented as real-world results.",
+  "rule": "Quote a claim only with its status and limitation. Synthetic, silver-labelled, unlabelled, mock-tested and not-run claims must never be presented as real-world results.",
   "version": "0.1.0"
 }
