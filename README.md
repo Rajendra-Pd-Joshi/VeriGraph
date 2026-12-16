@@ -23,7 +23,7 @@ Crossref ─┤  snapshot fetchers (manifest + SHA-256 per artefact)
 ROR ──────┤
 Wikidata ─┘
           ▼
-Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
+Assertion store (SQLite/PostgreSQL backends; pgvector + lexical encoder)
   entities · assertions with status/confidence/provenance ·
   constraints · violations · repair proposals · human review queue
           ├─► Constraint engine (identity, type, temporal, provenance)
@@ -35,6 +35,8 @@ Assertion store (SQLite; PostgreSQL/pgvector schema packaged)
           ├─► RDF export + SHACL validation (reified assertions)
           ├─► Entity-resolution audit (identifier validation,
           │   duplicate components, merge proposals — never auto-merge)
+          ├─► Lexical-hash embeddings (384d, local, non-pretrained)
+          │   candidate retrieval for review — never auto-merge
           └─► Read-only explorer API + static dashboard demo
 ```
 
@@ -59,6 +61,7 @@ and limitation in the [claim ledger](reports/claim_ledger.json).
 | Reliability triage (Step 6.29) | 390 cases banded for adjudication: 165 balanced, 113 benign-variant candidates, 56 needs external evidence, 55 insufficient corroboration, 1 suggested leader; contested QA values ranked, never settled | unlabelled, no accuracy claimed |
 | Status-blind downstream consumer | 40.1% unsupported-claim rate over 2,081 questions | verified behaviour |
 | RDF export | 1,521,787 triples, 0 SHACL violations | verified |
+| Lexical candidate retrieval (Step 6.30) | natural variants test Recall@5 94.4%, MRR 0.908; 32,128 named entities encodable | silver labels, lexical not semantic |
 | Entity-resolution audit | 1,544 duplicate components: 1,403 merge proposals, 122 variant-name groups, 19 contested identities | verified inventory, unreviewed proposals |
 
 The 100% figures are a **clean synthetic-benchmark ceiling, not
@@ -73,8 +76,10 @@ human adjudication and no accuracy is claimed on it yet.
   guardrails and DeepEval suite are mock-tested only.
 - Docker Compose + PostgreSQL/pgvector package is verified by tests and
   a deterministic migration dry-run (266,965 rows); a live
-  `docker compose up` and `--apply` copy are still owed, entity
-  embeddings ship empty, and the API still reads SQLite.
+  `docker compose up`, migration `--apply`, embedding population and
+  pgvector `/similar` are still live-unverified; Step 6.31 implements
+  backend parity and population code, but the build VM had no Docker,
+  `psql`, or PostgreSQL DSN.
 - CI passes every command locally but has not executed on GitHub yet.
 - Provenance presence is not provenance truth: misleading-evidence stress
   drops hybrid exact repair to 7.8%. Step 6.28 corroboration recovers
@@ -137,6 +142,7 @@ Optional live paths need credentials supplied through the environment
   [Explorer](docs/EXPLORER.md) ·
   [Model gateway](docs/MODEL_GATEWAY.md)
 - [Entity resolution](docs/ENTITY_RESOLUTION.md) ·
+  [Lexical embeddings](docs/EMBEDDINGS.md) ·
   [Deployment](docs/DEPLOYMENT.md) ·
   [CI/reproducibility](docs/CI_REPRODUCIBILITY.md) ·
   [Data licences](docs/DATA_LICENCES.md) ·
@@ -144,7 +150,7 @@ Optional live paths need credentials supplied through the environment
 
 ## Status
 
-Steps 6.1–6.29 built step by step: cohort snapshots, assertion store,
+Steps 6.1–6.33 built locally; complete except named external gates step by step: cohort snapshots, assertion store,
 constraints, controlled-corruption benchmark, rule/hybrid repair,
 LangGraph workflow with human interrupt/resume, public demo, Wikidata
 expansion, OpenRouter gateway, natural-conflict benchmark, ML baseline
@@ -162,4 +168,13 @@ context, evidence dropout, misleading evidence), and source-reliability
 scoring with cross-channel corroboration and conflict-aware abstention,
 and reliability triage of the unlabelled natural conflicts plus
 support-ranked downstream QA (contested values ranked, never settled;
-no natural-conflict accuracy claimed).
+no natural-conflict accuracy claimed), and deterministic 384-dimension
+lexical-hash embeddings with leave-one-entity-out candidate-retrieval
+evaluation (silver labels; not a pretrained semantic model), and
+SQLite/PostgreSQL API backend parity with idempotent embedding
+population (live Docker/PostgreSQL still gated), and a 9-panel
+evidence dashboard/report refresh carrying limitations with every number,
+related-work positioning, reproducibility checklist and final evidence
+audit. See [completion status](docs/COMPLETION_STATUS.md),
+[related work](docs/RELATED_WORK.md) and
+[reproducibility](docs/REPRODUCIBILITY.md).

@@ -1,0 +1,57 @@
+# Reproducibility and release checklist (Step 6.33)
+
+## Reproduce locally
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e ".[dev]"
+PYTHONPATH=src:. .venv/bin/python -m unittest discover -s tests -q
+PYTHONPATH=src .venv/bin/python scripts/check_project.py
+PYTHONPATH=src .venv/bin/python scripts/build_technical_report.py --check
+PYTHONPATH=src .venv/bin/python scripts/final_audit.py --check
+```
+
+Recorded evidence lives in `reports/*.json` and `reports/*PROFILE.md`.
+The public demo payload is regenerated with `scripts/build_explorer.py`
+and `scripts/refresh_demo.py`; dashboard values are copied from report
+artefacts, not recomputed in the browser.
+
+## Data and licences
+
+- OpenAlex: CC0. ROR: CC0. Wikidata: CC0.
+- Crossref bibliographic metadata is reused without redistributing
+  abstracts by default.
+- ORCID Public API is non-commercial and is not a benchmark dependency.
+- Raw snapshots and local graph databases are excluded from Git; source
+  manifests, queries, timestamps and checksums are recorded instead.
+- Source APIs can change. A fresh source pull is a new snapshot, not a
+  bit-identical reproduction of the recorded graph.
+
+## Benchmark integrity
+
+- Controlled corruption: 600 cases, SHA-256 verified by project gate.
+- Natural conflicts: 390 published cases from a 2,098-case pool,
+  SHA-256 verified by project gate, 0/390 labelled.
+- Synthetic and silver-labelled metrics must keep their status and
+  limitation whenever quoted.
+
+## Release checklist
+
+- [x] Full unit suite passes locally.
+- [x] Project gate: benchmark hashes, JSON reports, ignore rules and
+      secret scan pass locally.
+- [x] Technical report and claim ledger regenerate deterministically.
+- [x] Demo JSON parses and JavaScript syntax checks locally.
+- [x] README, related work, deployment, embeddings and completion
+      status document limitations and gates.
+- [ ] Queued Step 6.30–6.33 commits approved and pushed in order.
+- [ ] GitHub Pages rebuild verified after push.
+- [ ] `.github/workflows/ci.yml` added manually and Actions run green.
+- [ ] Live Docker/PostgreSQL migration, embedding population and
+      pgvector `/similar` verified.
+- [ ] Live LLM baseline run under a securely supplied key and budget.
+- [ ] Natural conflicts adjudicated by humans; agreement reported.
+- [ ] Entity merge proposals reviewed before any merge is applied.
+
+Unchecked items are external gates, not hidden TODOs. VeriGraph should
+be described as complete except those named gates until they close.
